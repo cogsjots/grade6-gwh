@@ -503,6 +503,49 @@ Said to whom? Said to elephant.
 * **ಆನೆಗೆ** (Ānege) – to the elephant
 * **ಹೇಳಿತು** (Hēḷitu) – said
 
+
+--
+
+###### ಯಾರು ಯಾರಿಗೆ ಹೇಳಿದರು
+
+### ೩. “ಆಗ ನಾವೆಲ್ಲಾ ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ”
+
+###### Āga nāvellā jajji hōguttēve
+
+note:
+
+##### Then we will all get crushed
+
+* **ಆಗ** (Āga) – then
+* **ನಾವೆಲ್ಲಾ** (Nāvellā) – we all
+* **ಜಜ್ಜಿ** (Jajji) – crushed
+* **ಹೋಗುತ್ತೇವೆ** (Hōguttēve) – we will go / we will become
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ಯಾರು ಹೇಳಿದರು? ಜಿಂಕೆ ಹೇಳಿತು.
+
+### ಯಾರಿಗೆ ಹೇಳಿದರು? ಆನೆಗೆ ಹೇಳಿತು.
+
+note:
+
+##### Yāru hēḷidaru? Jiṅke hēḷitu.
+
+Who said? Deer said.
+
+##### Yārige hēḷidaru? Ānege hēḷitu.
+
+Said to whom? Said to elephant.
+
+* **ಯಾರು** (Yāru) – who
+* **ಯಾರಿಗೆ** (Yārige) – to whom
+* **ಹೇಳಿದರು** (Hēḷidaru) – said
+* **ಜಿಂಕೆ** (Jiṅke) – deer
+* **ಆನೆಗೆ** (Ānege) – to the elephant
+* **ಹೇಳಿತು** (Hēḷitu) – said
+
+
 ---
 
 ## ಕೆಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿನ ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
@@ -937,6 +980,414 @@ note:
 * **ಬಂದಾಗ** (bandāga) – When it comes
 * **ಉಪಾಯ** (upaaya) – Plan / Solution / Trick
 * **ಯೋಚಿಸು** (yōchisu) – Think
+
+---
+
+## ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ
+
+༻༺
+
+#### Fill in the blanks
+
+note:
+
+#### Biṭṭa sthala tumbiri
+
+* **ಬಿಟ್ಟ** (Biṭṭa) – Left out / Blank / Missing
+* **ಸ್ಥಳ** (sthala) – Space / Place
+* **ತುಂಬಿರಿ** (tumbiri) – Fill
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧. ವ್ಯಂಜನ + ಸ್ವರ = ______
+
+note:
+
+#### Vyañjana + svara = ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧. ವ್ಯಂಜನ + ಸ್ವರ = <u>ಗುಣಿತಾಕ್ಷರ</u><!-- .element class="fragment highlight-blue" -->
+
+*guṇitākṣara* / **syllabic alphabet / consonant-vowel combination**
+
+note:
+
+#### Vyañjana + svara = guṇitākṣara.
+
+Consonant + Vowel = Syllabic Alphabet.
+
+* ವ್ಯಂಜನ (vyañjana) – consonant
+* ಸ್ವರ (svara) – vowel
+* *ಗುಣಿತಾಕ್ಷರ* (guṇitākṣara) – **syllabic alphabet / consonant-vowel combination**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೨. ‘ಅ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
+
+note:
+
+#### ‘A’ svarada saṅkētada hesaru ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೨. ‘ಅ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ತಲೆಕಟ್ಟು</u><!-- .element class="fragment highlight-blue" -->
+
+*talekaṭṭu* / **the top stroke / header stroke of a letter**
+
+note:
+
+#### ‘A’ svarada saṅkētada hesaru talekaṭṭu.
+
+The name of the symbol for the vowel 'A' is Talekattu.
+
+* ‘ಅ’ ಸ್ವರದ (‘a’ svarada) – of the vowel 'A'
+* ಸಂಕೇತದ (saṅkētada) – of the symbol
+* ಹೆಸರು (hesaru) – name
+* *ತಲೆಕಟ್ಟು* (talekaṭṭu) – **top stroke / header stroke**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೩. ‘ಈ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
+
+note:
+
+#### ‘Ī’ svarada saṅkētada hesaru ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೩. ‘ಈ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ಗುಡಿಸು ದೀರ್ಘ</u><!-- .element class="fragment highlight-blue" -->
+
+*guḍisu dīrgha* / **the long 'ee' vowel sign**
+
+note:
+
+#### ‘Ī’ svarada saṅkētada hesaru guḍisu dīrgha.
+
+The name of the symbol for the vowel 'Ī' is Gudisu Dirgha.
+
+* ‘ಈ’ ಸ್ವರದ (‘ī’ svarada) – of the vowel 'Ī'
+* ಸಂಕೇತದ (saṅkētada) – of the symbol
+* ಹೆಸರು (hesaru) – name
+* *ಗುಡಿಸು ದೀರ್ಘ* (guḍisu dīrgha) – **long 'ee' vowel sign**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೪. ‘ಐ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
+
+note:
+
+#### ‘Ai’ svarada saṅkētada hesaru ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೪. ‘ಐ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ಐತ್ವ</u><!-- .element class="fragment highlight-blue" -->
+
+*aitva* / **the 'ai' vowel sign**
+
+note:
+
+#### ‘Ai’ svarada saṅkētada hesaru aitva.
+
+The name of the symbol for the vowel 'Ai' is Aitva.
+
+* ‘ಐ’ ಸ್ವರದ (‘ai’ svarada) – of the vowel 'Ai'
+* ಸಂಕೇತದ (saṅkētada) – of the symbol
+* ಹೆಸರು (hesaru) – name
+* *ಐತ್ವ* (aitva) – **'ai' vowel sign**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೫. ‘ಒ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
+
+note:
+
+#### ‘O’ svarada saṅkētada hesaru ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೫. ‘ಒ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ಒತ್ವ</u><!-- .element class="fragment highlight-blue" -->
+
+*otva* / **the short 'o' vowel sign**
+
+note:
+
+#### ‘O’ svarada saṅkētada hesaru otva.
+
+The name of the symbol for the vowel 'O' is Otva.
+
+* ‘ಒ’ ಸ್ವರದ (‘o’ svarada) – of the vowel 'O'
+* ಸಂಕೇತದ (saṅkētada) – of the symbol
+* ಹೆಸರು (hesaru) – name
+* *ಒತ್ವ* (otva) – **short 'o' vowel sign**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೬. ‘ಕಾಡು’ ಪದದ ಅರ್ಥ ______
+
+note:
+
+#### ‘Kāḍu’ padada artha ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೬. ‘ಕಾಡು’ ಪದದ ಅರ್ಥ <u>ಅರಣ್ಯ</u><!-- .element class="fragment highlight-blue" -->
+
+*araṇya* / **forest**
+
+note:
+
+#### ‘Kāḍu’ padada artha araṇya.
+
+The meaning of the word 'Kāḍu' is forest.
+
+* ‘ಕಾಡು’ (‘kāḍu’) – forest / woods
+* ಪದದ (padada) – of the word
+* ಅರ್ಥ (artha) – meaning
+* *ಅರಣ್ಯ* (araṇya) – **forest**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೭. ‘ಮಾರ್ಗ’ ಪದದ ಅರ್ಥ ______
+
+note:
+
+#### ‘Mārga’ padada artha ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೭. ‘ಮಾರ್ಗ’ ಪದದ ಅರ್ಥ <u>ದಾರಿ</u><!-- .element class="fragment highlight-blue" -->
+
+*dāri* / **way / path**
+
+note:
+
+#### ‘Mārga’ padada artha dāri.
+
+The meaning of the word 'Mārga' is way/path.
+
+* ‘ಮಾರ್ಗ’ (‘mārga’) – path / route
+* ಪದದ (padada) – of the word
+* ಅರ್ಥ (artha) – meaning
+* *ದಾರಿ* (dāri) – **way / path**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೮. ‘ಆಕಾಶ’ ಪದದ ಅರ್ಥ ______
+
+note:
+
+#### ‘Ākāśa’ padada artha ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೮. ‘ಆಕಾಶ’ ಪದದ ಅರ್ಥ <u>ಆಗಸ</u><!-- .element class="fragment highlight-blue" -->
+
+*āgasa* / **sky**
+
+note:
+
+#### ‘Ākāśa’ padada artha āgasa.
+
+The meaning of the word 'Ākāśa' is sky.
+
+* ‘ಆಕಾಶ’ (‘ākāśa’) – sky
+* ಪದದ (padada) – of the word
+* ಅರ್ಥ (artha) – meaning
+* *ಆಗಸ* (āgasa) – **sky**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೯. ‘Fear’ ಪದದ ಕನ್ನಡ ಅರ್ಥ ______
+
+note:
+
+#### ‘Fear’ padada kannaḍa artha ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೯. ‘Fear’ ಪದದ ಕನ್ನಡ ಅರ್ಥ <u>ಭಯ</u><!-- .element class="fragment highlight-blue" -->
+
+*bhaya* / **fear**
+
+note:
+
+#### ‘Fear’ padada kannaḍa artha bhaya.
+
+The Kannada meaning of the word 'Fear' is fear.
+
+* ‘Fear’ – fear
+* ಪದದ (padada) – of the word
+* ಕನ್ನಡ (kannaḍa) – Kannada
+* ಅರ್ಥ (artha) – meaning
+* *ಭಯ* (bhaya) – **fear**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೦. ‘Pit’ ಪದದ ಕನ್ನಡ ಅರ್ಥ ______
+
+note:
+
+#### ‘Pit’ padada kannaḍa artha ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೦. ‘Pit’ ಪದದ ಕನ್ನಡ ಅರ್ಥ <u>ಹೊಂಡ</u><!-- .element class="fragment highlight-blue" -->
+
+*hoṇḍa* / **pit / ditch**
+
+note:
+
+#### ‘Pit’ padada kannaḍa artha hoṇḍa.
+
+The Kannada meaning of the word 'Pit' is pit.
+
+* ‘Pit’ – pit
+* ಪದದ (padada) – of the word
+* ಕನ್ನಡ (kannaḍa) – Kannada
+* ಅರ್ಥ (artha) – meaning
+* *ಹೊಂಡ* (hoṇḍa) – **pit / ditch**
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೧. ಜಿಂಕೆಯು ______ ಓಡಿ ಬರುತ್ತಿತ್ತು.
+
+note:
+
+#### Jiṅkeyu ______ ōḍi baruttittu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೧. ಜಿಂಕೆಯು <u>ಕಾಡಿನಲ್ಲಿ</u><!-- .element class="fragment highlight-blue" --> ಓಡಿ ಬರುತ್ತಿತ್ತು.
+
+*kāḍinalli* / **in the forest**
+
+note:
+
+#### Jiṅkeyu kāḍinalli ōḍi baruttittu.
+
+The deer came running in the forest.
+
+* ಜಿಂಕೆಯು (jiṅkeyu) – the deer
+* *ಕಾಡಿನಲ್ಲಿ* (kāḍinalli) – **in the forest**
+* ಓಡಿ (ōḍi) – running
+* ಬರುತ್ತಿತ್ತು (baruttittu) – was coming
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೨. ಆನೆಯು ಜಿಂಕೆಯನ್ನು ______ ಎಂದು ಕೇಳಿತು.
+
+note:
+
+#### Āneyu jiṅkeyannu ______ endu kēḷitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೨. ಆನೆಯು ಜಿಂಕೆಯನ್ನು <u>“ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ”</u><!-- .element class="fragment highlight-blue" --> ಎಂದು ಕೇಳಿತು.
+
+*“nīnu ēke hoṇḍadalliruve”* / **“Why are you in the pit?”**
+
+note:
+
+#### Āneyu jiṅkeyannu “nīnu ēke hoṇḍadalliruve” endu kēḷitu.
+
+The elephant asked the deer, “Why are you in the pit?”.
+
+* ಆನೆಯು (āneyu) – the elephant
+* ಜಿಂಕೆಯನ್ನು (jiṅkeyannu) – to the deer
+* *“ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ”* (“nīnu ēke hoṇḍadalliruve”) – **“Why are you in the pit?”**
+* ಎಂದು (endu) – thus / saying
+* ಕೇಳಿತು (kēḷitu) – asked
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೩. ವ್ಯಂಜನ + ವ್ಯಂಜನ = ______
+
+note:
+
+#### Vyañjana + vyañjana = ______
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೩. ವ್ಯಂಜನ + ವ್ಯಂಜನ = <u>ಒತ್ತಕ್ಷರ</u><!-- .element class="fragment highlight-blue" -->
+
+*ottakṣara* / **conjunct consonant / subscript consonant**
+
+note:
+
+#### Vyañjana + vyañjana = ottakṣara.
+
+Consonant + Consonant = Conjunct Consonant.
+
+* ವ್ಯಂಜನ (vyañjana) – consonant
+* ವ್ಯಂಜನ (vyañjana) – consonant
+* *ಒತ್ತಕ್ಷರ* (ottakṣara) – **conjunct consonant / subscript consonant**
+
 
 ---
 <!-- .slide: data-background-gradient="linear-gradient(to right, #ec4899, #ef4444, #eab308)" -->
