@@ -37,7 +37,7 @@ note:
 Greed
 
 note:
-### Durāse
+### Duraase
 
 ---
 ## ಪದಗಳ ಅರ್ಥ
@@ -74,9 +74,9 @@ note:
 |  |  |  |
 | --- | --- | --- |
 | ೧ | ಕುರುಬ | kuruba |
-| ೨ | ರುಚಿ | ruci |
+| ೨ | ರುಚಿ | ruchi |
 | ೩ | ಬಂಧುಗಳು | bandhugalu |
-| ೪ | ಕಾಡು | kāḍu |
+| ೪ | ಕಾಡು | kaaḍu |
 | ೫ | ಊರು | ūru |
 
 --
@@ -95,10 +95,10 @@ note:
 
 |  |  |  |
 | --- | --- | --- |
-| ೧ | kuruba | kuri sākuvavanu |
-| ೨ | ruci | savi |
+| ೧ | kuruba | kuri saakuvavanu |
+| ೨ | ruchi | savi |
 | ೩ | bandhugalu | neṇṭaru |
-| ೪ | kāḍu | vana |
+| ೪ | kaaḍu | vana |
 | ೫ | ūru | haḷḷi |
 
 --
@@ -124,7 +124,7 @@ note:
 | ೬ | ಚರ್ಮ | carma |
 | ೭ | ಹುಲಿ | huli |
 | ೮ | ತೋಳ | tōḷa |
-| ೯ | ಉಪಾಯ | upāya |
+| ೯ | ಉಪಾಯ | upaaya |
 | ೧೦ | ಧರಿಸು | dharisu |
 
 --
@@ -159,8 +159,8 @@ note:
 |  |  |  |
 | --- | --- | --- |
 | ೧೧ | ಕುರಿ | kuri |
-| ೧೨ | ದುರಾಸೆ | durāse |
-| ೧೩ | ಆಳು | āḷu |
+| ೧೨ | ದುರಾಸೆ | duraase |
+| ೧೩ | ಆಳು | aaḷu |
 | ೧೪ | ವೇಷ | vēṣa |
 
 --
@@ -191,13 +191,13 @@ note:
 
 ### ೧. ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ ಏನಿತ್ತು?
 
-###### Kāḍina pakkadalli ēnittu?
+###### Kaaḍina pakkadalli ēnittu?
 
 note:
 
 #### What was next to the forest?
 
-* ಕಾಡಿನ (kāḍina) – of the forest
+* ಕಾಡಿನ (kaaḍina) – of the forest
 * ಪಕ್ಕದಲ್ಲಿ (pakkadalli) – next to / beside
 * ಏನಿತ್ತು (ēnittu) – what was there
 
@@ -210,11 +210,11 @@ note:
 
 note:
 
-##### Kāḍina pakkadalli ēnittu?
+##### Kaaḍina pakkadalli ēnittu?
 
 What was next to the forest?
 
-##### Kāḍina pakkadalli ondu ūru ittu.
+##### Kaaḍina pakkadalli ondu ūru ittu.
 
 There was a village next to the forest.
 
@@ -228,16 +228,16 @@ There was a village next to the forest.
 
 ### ೨. ನೂರಾರು ಕುರಿಗಳನ್ನು ಯಾರು ಸಾಕಿದ್ದರು?
 
-###### Nūrāru kurigaḷannu yāru sākiddaru?
+###### Nūraaru kurigaḷannu yaaru saakiddaru?
 
 note:
 
 #### Who reared hundreds of sheep?
 
-* ನೂರಾರು (nūrāru) – hundreds of
+* ನೂರಾರು (nūraaru) – hundreds of
 * ಕುರಿಗಳನ್ನು (kurigaḷannu) – sheep
-* ಯಾರು (yāru) – who
-* ಸಾಕಿದ್ದರು (sākiddaru) – had reared / kept
+* ಯಾರು (yaaru) – who
+* ಸಾಕಿದ್ದರು (saakiddaru) – had reared / kept
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -248,16 +248,16 @@ note:
 
 note:
 
-##### Nūrāru kurigaḷannu yāru sākiddaru?
+##### Nūraaru kurigaḷannu yaaru saakiddaru?
 
 Who reared hundreds of sheep?
 
-##### Nūrāru kurigaḷannu kurubanobba sākiddanu.
+##### Nūraaru kurigaḷannu kurubanobba saakiddanu.
 
 A shepherd reared hundreds of sheep.
 
 * ಕುರುಬನೊಬ್ಬ (kurubanobba) – a shepherd
-* ಸಾಕಿದ್ದನು (sākiddanu) – had reared / kept
+* ಸಾಕಿದ್ದನು (saakiddanu) – had reared / kept
 
 --
 
@@ -265,14 +265,14 @@ A shepherd reared hundreds of sheep.
 
 ### ೩. ತೋಳವು ಕಾಡಿನಲ್ಲಿ ಏನನ್ನು ನೋಡಿತು?
 
-###### Tōḷavu kāḍinalli ēnannu nōḍitu?
+###### Tōḷavu kaaḍinalli ēnannu nōḍitu?
 
 note:
 
 #### What did the wolf see in the forest?
 
 * ತೋಳವು (tōḷavu) – the wolf
-* ಕಾಡಿನಲ್ಲಿ (kāḍinalli) – in the forest
+* ಕಾಡಿನಲ್ಲಿ (kaaḍinalli) – in the forest
 * ಏನನ್ನು (ēnannu) – what
 * ನೋಡಿತು (nōḍitu) – saw
 
@@ -285,11 +285,11 @@ note:
 
 note:
 
-##### Tōḷavu kāḍinalli ēnannu nōḍitu?
+##### Tōḷavu kaaḍinalli ēnannu nōḍitu?
 
 What did the wolf see in the forest?
 
-##### Tōḷavu kāḍinalli kurigaḷannu nōḍitu.
+##### Tōḷavu kaaḍinalli kurigaḷannu nōḍitu.
 
 The wolf saw sheep in the forest.
 
@@ -301,7 +301,7 @@ The wolf saw sheep in the forest.
 
 ### ೪. ಕುರಿಯ ಚರ್ಮವನ್ನು ಯಾವುದು ಧರಿಸಿತು?
 
-###### Kuriya charmavannu yāvudu dharisitu?
+###### Kuriya charmavannu yaavudu dharisitu?
 
 note:
 
@@ -309,7 +309,7 @@ note:
 
 * ಕುರಿಯ (kuriya) – sheep's
 * ಚರ್ಮವನ್ನು (charmavannu) – skin
-* ಯಾವುದು (yāvudu) – which / what
+* ಯಾವುದು (yaavudu) – which / what
 * ಧರಿಸಿತು (dharisitu) – wore / put on
 
 --
@@ -321,7 +321,7 @@ note:
 
 note:
 
-##### Kuriya charmavannu yāvudu dharisitu?
+##### Kuriya charmavannu yaavudu dharisitu?
 
 What wore the sheep's skin?
 
@@ -337,7 +337,7 @@ The wolf wore the sheep's skin.
 
 ### ೫. ಕುರುಬನ ಮನೆಗೆ ಯಾರು ಬಂದರು?
 
-###### Kurubana manege yāru bandaru?
+###### Kurubana manege yaaru bandaru?
 
 note:
 
@@ -345,7 +345,7 @@ note:
 
 * ಕುರುಬನ (kurubana) – shepherd's
 * ಮನೆಗೆ (manege) – to the house
-* ಯಾರು (yāru) – who
+* ಯಾರು (yaaru) – who
 * ಬಂದರು (bandaru) – came
 
 --
@@ -357,15 +357,15 @@ note:
 
 note:
 
-##### Kurubana manege yāru bandaru?
+##### Kurubana manege yaaru bandaru?
 
 Who came to the shepherd's house?
 
-##### Kurubana manege ātana bandhugaḷu bandaru.
+##### Kurubana manege aatana bandhugaḷu bandaru.
 
 His relatives came to the shepherd's house.
 
-* ಆತನ (ātana) – his
+* ಆತನ (aatana) – his
 * ಬಂಧುಗಳು (bandhugaḷu) – relatives
 
 --
@@ -374,13 +374,13 @@ His relatives came to the shepherd's house.
 
 ### ೬. ದುರಾಸೆ ಗದ್ಯದ ನೀತಿ ಏನು?
 
-###### Durāse gadyada nīti ēnu?
+###### Duraase gadyada nīti ēnu?
 
 note:
 
 #### What is the moral of the prose 'Durase' (Greed)?
 
-* ದುರಾಸೆ (durāse) – greed
+* ದುರಾಸೆ (duraase) – greed
 * ಗದ್ಯದ (gadyada) – of the prose
 * ನೀತಿ (nīti) – moral
 * ಏನು (ēnu) – what
@@ -394,17 +394,17 @@ note:
 
 note:
 
-##### Durāse gadyada nīti ēnu?
+##### Duraase gadyada nīti ēnu?
 
 What is the moral of the prose 'Durase' (Greed)?
 
-##### Prayatna sāgali jambhabāradirali.
+##### Prayatna saagali jambhabaaradirali.
 
 Let the effort continue, let pride not enter.
 
 * ಪ್ರಯತ್ನ (prayatna) – effort
-* ಸಾಗಲಿ (sāgali) – let it go on / continue
-* ಜಂಭಬಾರದಿರಲಿ (jambhabāradirali) – let pride/arrogance not come
+* ಸಾಗಲಿ (saagali) – let it go on / continue
+* ಜಂಭಬಾರದಿರಲಿ (jambhabaaradirali) – let pride/arrogance not come
 
 ---
 
@@ -432,7 +432,7 @@ note:
 
 note:
 
-#### Kāḍu prāṇigaḷinda ______ baliyāgadante kāpāḍuttiddanu.
+#### Kaaḍu praaṇigaḷinda ______ baliyaagadante kaapaaḍuttiddanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -445,14 +445,14 @@ note:
 
 note:
 
-#### Kāḍu prāṇigaḷinda kurigaḷu baliyāgadante kāpāḍuttiddanu.
+#### Kaaḍu praaṇigaḷinda kurigaḷu baliyaagadante kaapaaḍuttiddanu.
 
 He was protecting the sheep from becoming victims to wild animals.
 
-* ಕಾಡು ಪ್ರಾಣಿಗಳಿಂದ (kāḍu prāṇigaḷinda) – from wild animals
+* ಕಾಡು ಪ್ರಾಣಿಗಳಿಂದ (kaaḍu praaṇigaḷinda) – from wild animals
 * *ಕುರಿಗಳು* (kurigaḷu) – **sheep**
-* ಬಲಿಯಾಗದಂತೆ (baliyāgadante) – without becoming victims
-* ಕಾಪಾಡುತ್ತಿದ್ದನು (kāpāḍuttiddanu) – he was protecting
+* ಬಲಿಯಾಗದಂತೆ (baliyaagadante) – without becoming victims
+* ಕಾಪಾಡುತ್ತಿದ್ದನು (kaapaaḍuttiddanu) – he was protecting
 
 --
 
@@ -462,7 +462,7 @@ He was protecting the sheep from becoming victims to wild animals.
 
 note:
 
-#### Hēgādarū māḍi ______ nōḍabēkendu tōḷa bayasuttittu.
+#### Hēgaadarū maaḍi ______ nōḍabēkendu tōḷa bayasuttittu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -471,16 +471,16 @@ note:
 
 ### ೨. ಹೇಗಾದರೂ ಮಾಡಿ <u>ಕುರಿಯ ರುಚಿ</u><!-- .element class="fragment highlight-blue" --> ನೋಡಬೇಕೆಂದು ತೋಳ ಬಯಸುತ್ತಿತ್ತು.
 
-*kuriya ruci* / **the taste of sheep**
+*kuriya ruchi* / **the taste of sheep**
 
 note:
 
-#### Hēgādarū māḍi kuriya ruci nōḍabēkendu tōḷa bayasuttittu.
+#### Hēgaadarū maaḍi kuriya ruchi nōḍabēkendu tōḷa bayasuttittu.
 
 The wolf desired to taste sheep meat somehow.
 
-* ಹೇಗಾದರೂ ಮಾಡಿ (hēgādarū māḍi) – somehow
-* *ಕುರಿಯ ರುಚಿ* (kuriya ruci) – **the taste of sheep**
+* ಹೇಗಾದರೂ ಮಾಡಿ (hēgaadarū maaḍi) – somehow
+* *ಕುರಿಯ ರುಚಿ* (kuriya ruchi) – **the taste of sheep**
 * ನೋಡಬೇಕೆಂದು (nōḍabēkendu) – to see / to taste
 * ತೋಳ (tōḷa) – wolf
 * ಬಯಸುತ್ತಿತ್ತು (bayasuttittu) – wished / desired
@@ -502,16 +502,16 @@ note:
 
 ### ೩. ತೋಳನಿಗೆ <u>ಉಪಾಯ</u><!-- .element class="fragment highlight-blue" -->ವೊಂದು ಹೊಳೆಯಿತು.
 
-*upāya* / **idea / trick**
+*upaaya* / **idea / trick**
 
 note:
 
-#### Tōḷanige upāyavondu hoḷeyitu.
+#### Tōḷanige upaayavondu hoḷeyitu.
 
 An idea struck the wolf.
 
 * ತೋಳನಿಗೆ (tōḷanige) – to the wolf
-* *ಉಪಾಯ* (upāya) – **idea / trick**
+* *ಉಪಾಯ* (upaaya) – **idea / trick**
 * ಒಂದು (ondu) – one
 * ಹೊಳೆಯಿತು (hoḷeyitu) – struck / flashed
 
@@ -523,7 +523,7 @@ An idea struck the wolf.
 
 note:
 
-#### Āḷu kattaleyalli kuri vēṣadallidda ______ hiḍidu tandu koydu hākidanu.
+#### aaḷu kattaleyalli kuri vēṣadallidda ______ hiḍidu tandu koydu haakidanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -536,17 +536,17 @@ note:
 
 note:
 
-#### Āḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu koydu hākidanu.
+#### aaḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu koydu haakidanu.
 
 In the dark, the servant caught the very wolf dressed as a sheep, brought it, and slaughtered it.
 
-* ಆಳು (āḷu) – servant
+* ಆಳು (aaḷu) – servant
 * ಕತ್ತಲೆಯಲ್ಲಿ (kattaleyalli) – in the dark
 * ಕುರಿ (kuri) – sheep
 * ವೇಷದಲ್ಲಿದ್ದ (vēṣadallidda) – which was disguised in
 * *ತೋಳನ್ನೇ* (tōḷannē) – **the wolf itself**
 * ಹಿಡಿದು ತಂದು (hiḍidu tandu) – caught and brought
-* ಕೊಯ್ದು ಹಾಕಿದನು (koydu hākidanu) – slaughtered
+* ಕೊಯ್ದು ಹಾಕಿದನು (koydu haakidanu) – slaughtered
 
 --
 
@@ -556,7 +556,7 @@ In the dark, the servant caught the very wolf dressed as a sheep, brought it, an
 
 note:
 
-#### Kāḍina pakkadalli ondu ______ ittu.
+#### Kaaḍina pakkadalli ondu ______ ittu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -569,11 +569,11 @@ note:
 
 note:
 
-#### Kāḍina pakkadalli ondu ūru ittu.
+#### Kaaḍina pakkadalli ondu ūru ittu.
 
 There was a village next to the forest.
 
-* ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ (kāḍina pakkadalli) – next to the forest
+* ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ (kaaḍina pakkadalli) – next to the forest
 * ಒಂದು (ondu) – one
 * *ಊರು* (ūru) – **town / village**
 * ಇತ್ತು (ittu) – was there
@@ -586,7 +586,7 @@ There was a village next to the forest.
 
 note:
 
-#### Alli obba ______ nūrāru kurigaḷannu sākikoṇḍiddanu.
+#### Alli obba ______ nūraaru kurigaḷannu saakikoṇḍiddanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -599,15 +599,15 @@ note:
 
 note:
 
-#### Alli obba kuruba nūrāru kurigaḷannu sākikoṇḍiddanu.
+#### Alli obba kuruba nūraaru kurigaḷannu saakikoṇḍiddanu.
 
 There, a shepherd was rearing hundreds of sheep.
 
 * ಅಲ್ಲಿ (alli) – there
 * ಒಬ್ಬ (obba) – one (person)
 * *ಕುರುಬ* (kuruba) – **shepherd**
-* ನೂರಾರು ಕುರಿಗಳನ್ನು (nūrāru kurigaḷannu) – hundreds of sheep
-* ಸಾಕಿಕೊಂಡಿದ್ದನು (sākikoṇḍiddanu) – was rearing / keeping
+* ನೂರಾರು ಕುರಿಗಳನ್ನು (nūraaru kurigaḷannu) – hundreds of sheep
+* ಸಾಕಿಕೊಂಡಿದ್ದನು (saakikoṇḍiddanu) – was rearing / keeping
 
 --
 
@@ -617,7 +617,7 @@ There, a shepherd was rearing hundreds of sheep.
 
 note:
 
-#### Kurubanu kurigaḷannu ______ prāṇigaḷinda kāpāḍuttiddanu.
+#### Kurubanu kurigaḷannu ______ praaṇigaḷinda kaapaaḍuttiddanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -626,19 +626,19 @@ note:
 
 ### ೭. ಕುರುಬನು ಕುರಿಗಳನ್ನು <u>ಕಾಡು</u><!-- .element class="fragment highlight-blue" --> ಪ್ರಾಣಿಗಳಿಂದ ಕಾಪಾಡುತ್ತಿದ್ದನು.
 
-*kāḍu* / **wild / forest**
+*kaaḍu* / **wild / forest**
 
 note:
 
-#### Kurubanu kurigaḷannu kāḍu prāṇigaḷinda kāpāḍuttiddanu.
+#### Kurubanu kurigaḷannu kaaḍu praaṇigaḷinda kaapaaḍuttiddanu.
 
 The shepherd was protecting the sheep from wild animals.
 
 * ಕುರುಬನು (kurubanu) – the shepherd
 * ಕುರಿಗಳನ್ನು (kurigaḷannu) – the sheep
-* *ಕಾಡು* (kāḍu) – **wild / forest**
-* ಪ್ರಾಣಿಗಳಿಂದ (prāṇigaḷinda) – from animals
-* ಕಾಪಾಡುತ್ತಿದ್ದನು (kāpāḍuttiddanu) – was protecting
+* *ಕಾಡು* (kaaḍu) – **wild / forest**
+* ಪ್ರಾಣಿಗಳಿಂದ (praaṇigaḷinda) – from animals
+* ಕಾಪಾಡುತ್ತಿದ್ದನು (kaapaaḍuttiddanu) – was protecting
 
 --
 
@@ -679,7 +679,7 @@ Once, a wolf saw the sheep.
 
 note:
 
-#### Tōḷavu hēgādarū māḍi kuriya ______ nōḍabēkendu bayasitu.
+#### Tōḷavu hēgaadarū maaḍi kuriya ______ nōḍabēkendu bayasitu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -688,18 +688,18 @@ note:
 
 ### ೯. ತೋಳವು ಹೇಗಾದರೂ ಮಾಡಿ ಕುರಿಯ <u>ರುಚಿ</u><!-- .element class="fragment highlight-blue" --> ನೋಡಬೇಕೆಂದು ಬಯಸಿತು.
 
-*ruci* / **taste**
+*ruchi* / **taste**
 
 note:
 
-#### Tōḷavu hēgādarū māḍi kuriya ruci nōḍabēkendu bayasitu.
+#### Tōḷavu hēgaadarū maaḍi kuriya ruchi nōḍabēkendu bayasitu.
 
 The wolf desired to somehow taste the sheep.
 
 * ತೋಳವು (tōḷavu) – the wolf
-* ಹೇಗಾದರೂ ಮಾಡಿ (hēgādarū māḍi) – somehow or other
+* ಹೇಗಾದರೂ ಮಾಡಿ (hēgaadarū maaḍi) – somehow or other
 * ಕುರಿಯ (kuriya) – of the sheep
-* *ರುಚಿ* (ruci) – **taste**
+* *ರುಚಿ* (ruchi) – **taste**
 * ನೋಡಬೇಕೆಂದು ಬಯಸಿತು (nōḍabēkendu bayasitu) – wanted to experience / desired to taste
 
 --
@@ -751,17 +751,17 @@ note:
 
 ### ೧೧. ತೋಳನಿಗೆ ಒಂದು <u>ಉಪಾಯ</u><!-- .element class="fragment highlight-blue" --> ಹೊಳೆಯಿತು.
 
-*upāya* / **idea / trick**
+*upaaya* / **idea / trick**
 
 note:
 
-#### Tōḷanige ondu upāya hoḷeyitu.
+#### Tōḷanige ondu upaaya hoḷeyitu.
 
 An idea struck the wolf.
 
 * ತೋಳನಿಗೆ (tōḷanige) – to the wolf
 * ಒಂದು (ondu) – an / one
-* *ಉಪಾಯ* (upāya) – **idea / trick**
+* *ಉಪಾಯ* (upaaya) – **idea / trick**
 * ಹೊಳೆಯಿತು (hoḷeyitu) – struck / occurred
 
 --
@@ -863,7 +863,7 @@ The wolf entered the sheepfold.
 
 note:
 
-#### Ondu dina kurubana manege ātana ______ bandaru.
+#### Ondu dina kurubana manege aatana ______ bandaru.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -876,13 +876,13 @@ note:
 
 note:
 
-#### Ondu dina kurubana manege ātana bandhugaḷu bandaru.
+#### Ondu dina kurubana manege aatana bandhugaḷu bandaru.
 
 One day, the shepherd's relatives came to his house.
 
 * ಒಂದು ದಿನ (ondu dina) – one day
 * ಕುರುಬನ ಮನೆಗೆ (kurubana manege) – to the shepherd's house
-* ಆತನ (ātana) – his
+* ಆತನ (aatana) – his
 * *ಬಂಧುಗಳು* (bandhugaḷu) – **relatives**
 * ಬಂದರು (bandaru) – came
 
@@ -894,7 +894,7 @@ One day, the shepherd's relatives came to his house.
 
 note:
 
-#### Kurubanu ______ ūṭakkāgi siddhate māḍidanu.
+#### Kurubanu ______ ūṭakkaagi siddhate maaḍidanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -907,14 +907,14 @@ note:
 
 note:
 
-#### Kurubanu bharjari ūṭakkāgi siddhate māḍidanu.
+#### Kurubanu bharjari ūṭakkaagi siddhate maaḍidanu.
 
 The shepherd made preparations for a grand meal.
 
 * ಕುರುಬನು (kurubanu) – the shepherd
 * *ಭರ್ಜರಿ* (bharjari) – **grand / sumptuous**
-* ಊಟಕ್ಕಾಗಿ (ūṭakkāgi) – for the meal
-* ಸಿದ್ಧತೆ ಮಾಡಿದನು (siddhate māḍidanu) – made preparations
+* ಊಟಕ್ಕಾಗಿ (ūṭakkaagi) – for the meal
+* ಸಿದ್ಧತೆ ಮಾಡಿದನು (siddhate maaḍidanu) – made preparations
 
 --
 
@@ -955,7 +955,7 @@ The shepherd asked to bring a plump sheep.
 
 note:
 
-#### Āḷu kattaleyalli kuriya vēṣadallidda ______ hiḍidu tandanu.
+#### aaḷu kattaleyalli kuriya vēṣadallidda ______ hiḍidu tandanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -968,11 +968,11 @@ note:
 
 note:
 
-#### Āḷu kattaleyalli kuriya vēṣadallidda tōḷavannu hiḍidu tandanu.
+#### aaḷu kattaleyalli kuriya vēṣadallidda tōḷavannu hiḍidu tandanu.
 
 In the dark, the servant caught and brought the wolf disguised as a sheep.
 
-* ಆಳು (āḷu) – servant
+* ಆಳು (aaḷu) – servant
 * ಕತ್ತಲೆಯಲ್ಲಿ (kattaleyalli) – in the dark
 * ಕುರಿಯ ವೇಷದಲ್ಲಿದ್ದ (kuriya vēṣadallidda) – disguised as a sheep
 * *ತೋಳವನ್ನು* (tōḷavannu) – **the wolf**
@@ -986,7 +986,7 @@ In the dark, the servant caught and brought the wolf disguised as a sheep.
 
 note:
 
-#### ______ tōḷavu tanna prāṇavannē kaḷedukoṇḍitu.
+#### ______ tōḷavu tanna praaṇavannē kaḷedukoṇḍitu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -995,17 +995,17 @@ note:
 
 ### ೧೯. <u>ದುರಾಸೆಯಿಂದ</u><!-- .element class="fragment highlight-blue" --> ತೋಳವು ತನ್ನ ಪ್ರಾಣವನ್ನೇ ಕಳೆದುಕೊಂಡಿತು.
 
-*durāseyinda* / **out of greed**
+*duraaseyinda* / **out of greed**
 
 note:
 
-#### Durāseyinda tōḷavu tanna prāṇavannē kaḷedukoṇḍitu.
+#### Duraaseyinda tōḷavu tanna praaṇavannē kaḷedukoṇḍitu.
 
 Out of greed, the wolf lost its very life.
 
-* *ದುರಾಸೆಯಿಂದ* (durāseyinda) – **out of greed**
+* *ದುರಾಸೆಯಿಂದ* (duraaseyinda) – **out of greed**
 * ತೋಳವು (tōḷavu) – the wolf
-* ತನ್ನ ಪ್ರಾಣವನ್ನೇ (tanna prāṇavannē) – its very life
+* ತನ್ನ ಪ್ರಾಣವನ್ನೇ (tanna praaṇavannē) – its very life
 * ಕಳೆದುಕೊಂಡಿತು (kaḷedukoṇḍitu) – lost
 
 ---
@@ -1018,10 +1018,10 @@ Out of greed, the wolf lost its very life.
 
 note:
 
-#### Keḷagina vākyagaḷallina sari / tappu gurutisi
+#### Keḷagina vaakyagaḷallina sari / tappu gurutisi
 
 * **ಕೆಳಗಿನ** (Keḷagina) – In the following
-* **ವಾಕ್ಯಗಳಲ್ಲಿನ** (vākyagaḷallina) – sentences
+* **ವಾಕ್ಯಗಳಲ್ಲಿನ** (vaakyagaḷallina) – sentences
 * **ಸರಿ** (sari) – Right / True
 * **ತಪ್ಪು** (tappu) – Wrong / False
 * **ಗುರುತಿಸಿ** (gurutisi) – Identify
@@ -1032,16 +1032,16 @@ note:
 
 ### ೧. ಕುರುಬನು ನೂರಾರು ಕುರಿಗಳನ್ನು ಸಾಕಿದ್ದನು.
 
-###### Kurubanu nūrāru kurigaḷannu sākiddanu.
+###### Kurubanu nūraaru kurigaḷannu saakiddanu.
 
 note:
 
 ##### 1. The shepherd had reared hundreds of sheep.
 
 * **ಕುರುಬನು** (Kurubanu) – shepherd
-* **ನೂರಾರು** (Nūrāru) – hundreds of
+* **ನೂರಾರು** (Nūraaru) – hundreds of
 * **ಕುರಿಗಳನ್ನು** (Kurigaḷannu) – sheep
-* **ಸಾಕಿದ್ದನು** (Sākiddanu) – had reared / kept
+* **ಸಾಕಿದ್ದನು** (Saakiddanu) – had reared / kept
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1090,7 +1090,7 @@ note:
 
 ### ೩. ಕುರುಬನ ಮನೆಗೆ ಆತನ ಬಂಧುಗಳು ಬರಲಿಲ್ಲ.
 
-###### Kurubana manege ātana bandhugaḷu baralilla.
+###### Kurubana manege aatana bandhugaḷu baralilla.
 
 note:
 
@@ -1098,7 +1098,7 @@ note:
 
 * **ಕುರುಬನ** (Kurubana) – shepherd's
 * **ಮನೆಗೆ** (Manege) – to house
-* **ಆತನ** (Ātana) – his
+* **ಆತನ** (aatana) – his
 * **ಬಂಧುಗಳು** (Bandhugaḷu) – relatives
 * **ಬರಲಿಲ್ಲ** (Baralilla) – did not come
 
@@ -1119,7 +1119,7 @@ note:
 
 ### ೪. ತೋಳವು ತನ್ನ ದುರಾಸೆಯಿಂದಾಗಿ ಪ್ರಾಣ ಕಳೆದುಕೊಳ್ಳಲಿಲ್ಲ.
 
-###### Tōḷavu tanna durāseyindāgi prāṇa kaḷedukoḷḷalilla.
+###### Tōḷavu tanna duraaseyindaagi praaṇa kaḷedukoḷḷalilla.
 
 note:
 
@@ -1127,8 +1127,8 @@ note:
 
 * **ತೋಳವು** (Tōḷavu) – the wolf
 * **ತನ್ನ** (Tanna) – its
-* **ದುರಾಸೆಯಿಂದಾಗಿ** (Durāseyindāgi) – because of greed
-* **ಪ್ರಾಣ** (Prāṇa) – life
+* **ದುರಾಸೆಯಿಂದಾಗಿ** (Duraaseyindaagi) – because of greed
+* **ಪ್ರಾಣ** (Praaṇa) – life
 * **ಕಳೆದುಕೊಳ್ಳಲಿಲ್ಲ** (Kaḷedukoḷḷalilla) – did not lose
 
 --
@@ -1146,7 +1146,7 @@ note:
 <!-- .slide: data-background-gradient="linear-gradient(to right, #ec4899, #ef4444, #eab308)" -->
 ## ದುರಾಸೆ 
 
-Durāse
+Duraase
 
 ༻༺
 
@@ -1171,9 +1171,9 @@ The following passages are for understanding.
 
 note:
 
-##### Kāḍina pakkadalli ondu ūru ittu.
+##### Kaaḍina pakkadalli ondu ūru ittu.
 
-* **ಕಾಡಿನ** (Kāḍina) – forest's
+* **ಕಾಡಿನ** (Kaaḍina) – forest's
 * **ಪಕ್ಕದಲ್ಲಿ** (Pakkadalli) – beside / next to
 * **ಒಂದು** (Ondu) – one / a
 * **ಊರು** (Ūru) – village / town
@@ -1189,14 +1189,14 @@ note:
 
 note:
 
-##### Alli kurubanobba nūrāru kurigaḷannu sākikkoṇḍu vāsisuttiddanu.
+##### Alli kurubanobba nūraaru kurigaḷannu saakikkoṇḍu vaasisuttiddanu.
 
 * **ಅಲ್ಲಿ** (Alli) – there
 * **ಕುರುಬನೊಬ್ಬ** (Kurubanobba) – a shepherd
-* **ನೂರಾರು** (Nūrāru) – hundreds of
+* **ನೂರಾರು** (Nūraaru) – hundreds of
 * **ಕುರಿಗಳನ್ನು** (Kurigaḷannu) – sheep (plural, object)
-* **ಸಾಕಿಕೊಂಡು** (Sākikkoṇḍu) – rearing / taking care of
-* **ವಾಸಿಸುತ್ತಿದ್ದನು** (Vāsisuttiddanu) – was living
+* **ಸಾಕಿಕೊಂಡು** (Saakikkoṇḍu) – rearing / taking care of
+* **ವಾಸಿಸುತ್ತಿದ್ದನು** (Vaasisuttiddanu) – was living
 
 --
 
@@ -1208,12 +1208,12 @@ note:
 
 note:
 
-##### Kāḍuprāṇigaḷinda kurigaḷu baliyāgadante kāpāḍuttiddanu.
+##### Kaaḍupraaṇigaḷinda kurigaḷu baliyaagadante kaapaaḍuttiddanu.
 
-* **ಕಾಡುಪ್ರಾಣಿಗಳಿಂದ** (Kāḍuprāṇigaḷinda) – from wild animals
+* **ಕಾಡುಪ್ರಾಣಿಗಳಿಂದ** (Kaaḍupraaṇigaḷinda) – from wild animals
 * **ಕುರಿಗಳು** (Kurigaḷu) – sheep
-* **ಬಲಿಯಾಗದಂತೆ** (Baliyāgadante) – so as not to become victims
-* **ಕಾಪಾಡುತ್ತಿದ್ದನು** (Kāpāḍuttiddanu) – was protecting
+* **ಬಲಿಯಾಗದಂತೆ** (Baliyaagadante) – so as not to become victims
+* **ಕಾಪಾಡುತ್ತಿದ್ದನು** (Kaapaaḍuttiddanu) – was protecting
 
 --
 
@@ -1242,11 +1242,11 @@ note:
 
 note:
 
-##### Hēgādarū māḍi kuriya ruci nōḍabēkendu bayasuttittu.
+##### Hēgaadarū maaḍi kuriya ruchi nōḍabēkendu bayasuttittu.
 
-* **ಹೇಗಾದರೂ ಮಾಡಿ** (Hēgādarū māḍi) – somehow or other
+* **ಹೇಗಾದರೂ ಮಾಡಿ** (Hēgaadarū maaḍi) – somehow or other
 * **ಕುರಿಯ** (Kuriya) – sheep's
-* **ರುಚಿ** (Ruci) – taste
+* **ರುಚಿ** (Ruchi) – taste
 * **ನೋಡಬೇಕೆಂದು** (Nōḍabēkendu) – wanting to taste/try
 * **ಬಯಸುತ್ತಿತ್ತು** (Bayasuttittu) – was wishing / desiring
 
@@ -1281,11 +1281,11 @@ note:
 
 note:
 
-##### Āga tōḷanige upāyavondu hoḷeyitu.
+##### aaga tōḷanige upaayavondu hoḷeyitu.
 
-* **ಆಗ** (Āga) – then
+* **ಆಗ** (aaga) – then
 * **ತೋಳನಿಗೆ** (Tōḷanige) – to the wolf
-* **ಉಪಾಯವೊಂದು** (Upāyavondu) – an idea / plan
+* **ಉಪಾಯವೊಂದು** (Upaayavondu) – an idea / plan
 * **ಹೊಳೆಯಿತು** (Hoḷeyitu) – flashed / struck
 
 --
@@ -1298,13 +1298,13 @@ note:
 
 note:
 
-##### Pratidina ondondu kuriyannu tindu hāyāgi irabahudendu yōchisitu.
+##### Pratidina ondondu kuriyannu tindu haayaagi irabahudendu yōchisitu.
 
 * **ಪ್ರತಿದಿನ** (Pratidina) – every day
 * **ಒಂದೊಂದು** (Ondondu) – one by one / each
 * **ಕುರಿಯನ್ನು** (Kuriyannu) – sheep (object)
 * **ತಿಂದು** (Tindu) – having eaten / eating
-* **ಹಾಯಾಗಿ** (Hāyāgi) – comfortably / peacefully
+* **ಹಾಯಾಗಿ** (Haayaagi) – comfortably / peacefully
 * **ಇರಬಹುದೆಂದು** (Irabahudendu) – thinking that it could remain/be
 * **ಯೋಚಿಸಿತು** (Yōchisitu) – thought
 
@@ -1336,13 +1336,13 @@ note:
 
 note:
 
-##### Andu rātri kurubana manege ātana bandhugaḷu bandaru.
+##### Andu raatri kurubana manege aatana bandhugaḷu bandaru.
 
 * **ಅಂದು** (Andu) – that
-* **ರಾತ್ರಿ** (Rātri) – night
+* **ರಾತ್ರಿ** (Raatri) – night
 * **ಕುರುಬನ** (Kurubana) – shepherd's
 * **ಮನೆಗೆ** (Manege) – to the house
-* **ಆತನ** (Ātana) – his
+* **ಆತನ** (aatana) – his
 * **ಬಂಧುಗಳು** (Bandhugaḷu) – relatives
 * **ಬಂದರು** (Bandaru) – came
 
@@ -1356,15 +1356,15 @@ note:
 
 note:
 
-##### Bharjari autaṇakkāgi kurubanu kobbida kuriyondannu taralu āḷige hēḷidanu.
+##### Bharjari autaṇakkaagi kurubanu kobbida kuriyondannu taralu aaḷige hēḷidanu.
 
 * **ಭರ್ಜರಿ** (Bharjari) – grand / lavish
-* **ಔತಣಕ್ಕಾಗಿ** (Autaṇakkāgi) – for the feast
+* **ಔತಣಕ್ಕಾಗಿ** (Autaṇakkaagi) – for the feast
 * **ಕುರುಬನು** (Kurubanu) – the shepherd
 * **ಕೊಬ್ಬಿದ** (Kobbida) – fat / plump
 * **ಕುರಿಯೊಂದನ್ನು** (Kuriyondannu) – a sheep (object)
 * **ತರಲು** (Taralu) – to bring
-* **ಆಳಿಗೆ** (Āḷige) – to the servant
+* **ಆಳಿಗೆ** (aaḷige) – to the servant
 * **ಹೇಳಿದನು** (Hēḷidanu) – told
 
 --
@@ -1377,9 +1377,9 @@ note:
 
 note:
 
-##### Āḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu kattarisidanu.
+##### aaḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu kattarisidanu.
 
-* **ಆಳು** (Āḷu) – servant
+* **ಆಳು** (aaḷu) – servant
 * **ಕತ್ತಲೆಯಲ್ಲಿ** (Kattaleyalli) – in the darkness
 * **ಕುರಿ** (Kuri) – sheep
 * **ವೇಷದಲ್ಲಿದ್ದ** (Vēṣadallidda) – disguised in / wearing the garb
@@ -1398,11 +1398,11 @@ note:
 
 note:
 
-##### Tōḷavu durāseyinda prāṇavannē kaḷedukoṇḍitu.
+##### Tōḷavu duraaseyinda praaṇavannē kaḷedukoṇḍitu.
 
 * **ತೋಳವು** (Tōḷavu) – wolf
-* **ದುರಾಸೆಯಿಂದ** (Durāseyinda) – due to greed
-* **ಪ್ರಾಣವನ್ನೇ** (Prāṇavannē) – life itself
+* **ದುರಾಸೆಯಿಂದ** (Duraaseyinda) – due to greed
+* **ಪ್ರಾಣವನ್ನೇ** (Praaṇavannē) – life itself
 * **ಕಳೆದುಕೊಂಡಿತು** (Kaḷedukoṇḍitu) – lost
 
 --
@@ -1415,12 +1415,12 @@ note:
 
 note:
 
-##### "Yatna sāliralu jaya bāradirali."
+##### "Yatna saaliralu jaya baaradirali."
 
 * **ಯತ್ನ** (Yatna) – effort / endeavor
-* **ಸಾಲಿರಲು** (Sāliralu) – if sufficient / adequate
+* **ಸಾಲಿರಲು** (Saaliralu) – if sufficient / adequate
 * **ಜಯ** (Jaya) – victory / success
-* **ಬಾರದಿರಲಿ** (Bāradirali) – let it not fail to arrive
+* **ಬಾರದಿರಲಿ** (Baaradirali) – let it not fail to arrive
 
 --
 
@@ -1432,12 +1432,12 @@ note:
 
 note:
 
-##### “Prayatna sāgali jambha bāradirali “
+##### “Prayatna saagali jambha baaradirali “
 
 * **ಪ್ರಯತ್ನ** (Prayatna) – effort / attempt
-* **ಸಾಗಲಿ** (Sāgali) – let it go on / continue
+* **ಸಾಗಲಿ** (Saagali) – let it go on / continue
 * **ಜಂಭ** (Jambha) – vanity / pride / arrogance
-* **ಬಾರದಿರಲಿ** (Bāradirali) – let it not come / enter
+* **ಬಾರದಿರಲಿ** (Baaradirali) – let it not come / enter
 
 
 ---
@@ -1463,10 +1463,10 @@ Word Meanings
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಕಾಡು | Kāḍu |
+| ೧. | ಕಾಡು | Kaaḍu |
 | ೨. | ಹೊಂಡ | Hoṇḍa |
-| ೩. | ಮಾರ್ಗ | Mārga |
-| ೪. | ಆಕಾಶ | Ākāśa |
+| ೩. | ಮಾರ್ಗ | Maarga |
+| ೪. | ಆಕಾಶ | aakaaśa |
 | ೫. | ಭಯ | Bhaya |
 | ೬. | ಪ್ರಯತ್ನ | Prayatna |
 
@@ -1494,8 +1494,8 @@ Word Meanings
 | --- | --- | --- | --- | --- |
 | ೧. | Forest | ವನ | Vana | Jungle/Woods |
 | ೨. | Pit | ಗುಂಡಿ | Guṇḍi | Hole |
-| ೩. | Path/Way | ದಾರಿ | Dāri | Road/Route |
-| ೪. | Sky | ಆಗಸ | Āgasa | Sky |
+| ೩. | Path/Way | ದಾರಿ | Daari | Road/Route |
+| ೪. | Sky | ಆಗಸ | aagasa | Sky |
 | ೫. | Fear | ಹೆದರಿಕೆ | Hedarike | Fright |
 | ೬. | Effort | ಯತ್ನ | Yatna | Attempt |
 
@@ -1544,7 +1544,7 @@ Where was the deer running?
 The deer was running in the forest.
 
 * ಜಿಂಕೆಯು (jinkeyu) – the deer
-* ಕಾಡಿನಲ್ಲಿ (kāḍinalli) – in the forest
+* ಕಾಡಿನಲ್ಲಿ (kaaḍinalli) – in the forest
 * ಓಡಿ (ōḍi) – running
 * ಬರುತ್ತಿತ್ತು (baruttittu) – was coming / coming towards
 
@@ -1592,7 +1592,7 @@ The deer fell into a big pit.
 
 ### ೩. ಆನೆಯು ಜಿಂಕೆಯನ್ನು ಏನೆಂದು ಕೇಳಿತು?
 
-###### Āneyu jinkeyannu ēnendu kēḷitu?
+###### aaneyu jinkeyannu ēnendu kēḷitu?
 
 note:
 
@@ -1612,10 +1612,10 @@ note:
 
 note:
 
-##### Āneyu jinkeyannu ēnendu kēḷitu?
+##### aaneyu jinkeyannu ēnendu kēḷitu?
 What did the elephant ask the deer?
 
-##### Āneyu “nīnu ēke hoṇḍadalliruve?” endu kēḷitu.
+##### aaneyu “nīnu ēke hoṇḍadalliruve?” endu kēḷitu.
 The elephant asked, "Why are you in the pit?".
 
 * ನೀನು (nīnu) – you
@@ -1630,7 +1630,7 @@ The elephant asked, "Why are you in the pit?".
 
 ### ೪. ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಹೇಗೆ ಪಾರಾಯಿತು?
 
-###### Apayadallidda jinke hēge pārāyitu?
+###### Apayadallidda jinke hēge paaraayitu?
 
 note:
 
@@ -1639,7 +1639,7 @@ note:
 * ಅಪಾಯದಲ್ಲಿದ್ದ (apayadallidda) – that which was in danger
 * ಜಿಂಕೆ (jinke) – deer
 * ಹೇಗೆ (hēge) – how
-* ಪಾರಾಯಿತು (pārāyitu) – escaped
+* ಪಾರಾಯಿತು (paaraayitu) – escaped
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1649,19 +1649,19 @@ note:
 
 note:
 
-##### Apayadallidda jinke hēge pārāyitu?
+##### Apayadallidda jinke hēge paaraayitu?
 How did the deer in danger escape?
-##### Apayadallidda jinke upāyadinda pārāyitu.
+##### Apayadallidda jinke upaayadinda paaraayitu.
 The deer in danger escaped using a clever trick.
 
-* ಉಪಾಯದಿಂದ (upāyadinda) – with a plan / cleverly
-* ಪಾರಾಯಿತು (pārāyitu) – escaped
+* ಉಪಾಯದಿಂದ (upaayadinda) – with a plan / cleverly
+* ಪಾರಾಯಿತು (paaraayitu) – escaped
 
 --
 ###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
 ### ೫. ಜಿಂಕೆ ಮತ್ತು ಆನೆ ಕಥೆಯ ನೀತಿ ಏನು?
 
-###### Jinke mattu āne katheya nīti ēnu?
+###### Jinke mattu aane katheya nīti ēnu?
 
 note:
 
@@ -1669,7 +1669,7 @@ note:
 
 * ಜಿಂಕೆ (jinke) – deer
 * ಮತ್ತು (mattu) – and
-* ಆನೆ (āne) – elephant
+* ಆನೆ (aane) – elephant
 * ಕಥೆಯ (katheya) – of the story
 * ನೀತಿ (nīti) – moral
 * ಏನು (ēnu) – what
@@ -1682,17 +1682,17 @@ note:
 
 note:
 
-##### Jinke mattu āne katheya nīti ēnu?
+##### Jinke mattu aane katheya nīti ēnu?
 
 What is the moral of the story of the deer and the elephant?
 
-##### Apāya bandāga upāyadinda yōchisu.
+##### Apaaya bandaaga upaayadinda yōchisu.
 
 When danger comes, think cleverly.
 
-* ಅಪಾಯ (apāya) – danger
-* ಬಂದಾಗ (bandāga) – when it comes
-* ಉಪಾಯದಿಂದ (upāyadinda) – with a plan / cleverly
+* ಅಪಾಯ (apaaya) – danger
+* ಬಂದಾಗ (bandaaga) – when it comes
+* ಉಪಾಯದಿಂದ (upaayadinda) – with a plan / cleverly
 * ಯೋಚಿಸು (yōchisu) – think
 
 --
@@ -1701,7 +1701,7 @@ When danger comes, think cleverly.
 
 ### ೬. ಹೊಂಡದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಆನೆಗೆ ಏನೆಂದು ಹೇಳಿತು?
 
-###### Hoṇḍadallidda jinke ānege ēnendu hēḷitu?
+###### Hoṇḍadallidda jinke aanege ēnendu hēḷitu?
 
 note:
 
@@ -1709,7 +1709,7 @@ note:
 
 * ಹೊಂಡದಲ್ಲಿದ್ದ (hoṇḍadallidda) – that which was in the pit
 * ಜಿಂಕೆ (jinke) – deer
-* ಆನೆಗೆ (ānege) – to the elephant
+* ಆನೆಗೆ (aanege) – to the elephant
 * ಏನೆಂದು (ēnendu) – what
 * ಹೇಳಿತು (hēḷitu) – said
 
@@ -1722,23 +1722,23 @@ note:
 
 note:
 
-##### Hoṇḍadallidda jinke ānege ēnendu hēḷitu?
+##### Hoṇḍadallidda jinke aanege ēnendu hēḷitu?
 
 What did the deer in the pit tell the elephant?
 
-##### Jinkeyu ānege "Ākāśavu keḷage bīḷuvudante! Āga nāvellā jajji hōguttēve. Adarinda pārāgalu nānu hoṇḍadalli kuḷitiddēne" endu hēḷitu.
+##### Jinkeyu aanege "aakaaśavu keḷage bīḷuvudante! aaga naavellaa jajji hōguttēve. Adarinda paaraagalu naanu hoṇḍadalli kuḷitiddēne" endu hēḷitu.
 
 The deer told the elephant, "Apparently the sky is falling down! Then we will all get crushed. To escape from that, I am sitting in the pit."
 
-* ಆಕಾಶವು (ākāśavu) – the sky
+* ಆಕಾಶವು (aakaaśavu) – the sky
 * ಕೆಳಗೆ (keḷage) – down
 * ಬೀಳುವುದಂತೆ (bīḷuvudante) – apparently falling
-* ಆಗ (āga) – then
-* ನಾವೆಲ್ಲಾ (nāvellā) – all of us
+* ಆಗ (aaga) – then
+* ನಾವೆಲ್ಲಾ (naavellaa) – all of us
 * ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ (jajji hōguttēve) – will get crushed
 * ಅದರಿಂದ (adarinda) – from that
-* ಪಾರಾಗಲು (pārāgalu) – to escape
-* ನಾನು (nānu) – I
+* ಪಾರಾಗಲು (paaraagalu) – to escape
+* ನಾನು (naanu) – I
 * ಹೊಂಡದಲ್ಲಿ (hoṇḍadalli) – in the pit
 * ಕುಳಿತಿದ್ದೇನೆ (kuḷitiddēne) – am sitting
 
@@ -1752,8 +1752,8 @@ Who said what to whom??
 note:
 ### Yaaru yaarige hēḷidaru
 
-* **ಯಾರು** (Yāru) – who
-* **ಯಾರಿಗೆ** (Yārige) – to whom
+* **ಯಾರು** (Yaaru) – who
+* **ಯಾರಿಗೆ** (Yaarige) – to whom
 * **ಹೇಳಿದರು** (Hēḷidaru) – said
 
 --
@@ -1781,18 +1781,18 @@ note:
 
 note:
 
-##### Yāru hēḷidaru? Āne kēḷitu.
+##### Yaaru hēḷidaru? aane kēḷitu.
 
 Who said? Elephant asked.
 
-##### Yārige hēḷidaru? Jiṅkege kēḷitu.
+##### Yaarige hēḷidaru? Jiṅkege kēḷitu.
 
 Said to whom? Asked to deer.
 
-* **ಯಾರು** (Yāru) – who
-* **ಯಾರಿಗೆ** (Yārige) – to whom
+* **ಯಾರು** (Yaaru) – who
+* **ಯಾರಿಗೆ** (Yaarige) – to whom
 * **ಹೇಳಿದರು** (Hēḷidaru) – said
-* **ಆನೆ** (Āne) – elephant
+* **ಆನೆ** (aane) – elephant
 * **ಜಿಂಕೆಗೆ** (Jiṅkege) – to the deer
 * **ಕೇಳಿತು** (Kēḷitu) – asked
 
@@ -1802,13 +1802,13 @@ Said to whom? Asked to deer.
 
 ### ೨. “ಆಕಾಶವು ಕೆಳಗೆ ಬೀಳುವುದಂತೆ”
 
-###### Ākāśavu keḷage bīḷuvudante?
+###### aakaaśavu keḷage bīḷuvudante?
 
 note:
 
 ##### They say the sky is falling down
 
-* **ಆಕಾಶವು** (Ākāśavu) – sky
+* **ಆಕಾಶವು** (aakaaśavu) – sky
 * **ಕೆಳಗೆ** (Keḷage) – down
 * **ಬೀಳುವುದಂತೆ** (Bīḷuvudante) – it seems it is falling / they say it falls
 
@@ -1821,17 +1821,17 @@ note:
 
 note:
 
-##### Yāru hēḷidaru? Jiṅke hēḷitu.
+##### Yaaru hēḷidaru? Jiṅke hēḷitu.
 Who said? Deer said.
 
-##### Yārige hēḷidaru? Ānege hēḷitu.
+##### Yaarige hēḷidaru? aanege hēḷitu.
 Said to whom? Said to elephant.
 
-* **ಯಾರು** (Yāru) – who
-* **ಯಾರಿಗೆ** (Yārige) – to whom
+* **ಯಾರು** (Yaaru) – who
+* **ಯಾರಿಗೆ** (Yaarige) – to whom
 * **ಹೇಳಿದರು** (Hēḷidaru) – said
 * **ಜಿಂಕೆ** (Jiṅke) – deer
-* **ಆನೆಗೆ** (Ānege) – to the elephant
+* **ಆನೆಗೆ** (aanege) – to the elephant
 * **ಹೇಳಿತು** (Hēḷitu) – said
 
 
@@ -1841,14 +1841,14 @@ Said to whom? Said to elephant.
 
 ### ೩. “ಆಗ ನಾವೆಲ್ಲಾ ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ”
 
-###### Āga nāvellā jajji hōguttēve
+###### aaga naavellaa jajji hōguttēve
 
 note:
 
 ##### Then we will all get crushed
 
-* **ಆಗ** (Āga) – then
-* **ನಾವೆಲ್ಲಾ** (Nāvellā) – we all
+* **ಆಗ** (aaga) – then
+* **ನಾವೆಲ್ಲಾ** (Naavellaa) – we all
 * **ಜಜ್ಜಿ** (Jajji) – crushed
 * **ಹೋಗುತ್ತೇವೆ** (Hōguttēve) – we will go / we will become
 
@@ -1861,19 +1861,19 @@ note:
 
 note:
 
-##### Yāru hēḷidaru? Jiṅke hēḷitu.
+##### Yaaru hēḷidaru? Jiṅke hēḷitu.
 
 Who said? Deer said.
 
-##### Yārige hēḷidaru? Ānege hēḷitu.
+##### Yaarige hēḷidaru? aanege hēḷitu.
 
 Said to whom? Said to elephant.
 
-* **ಯಾರು** (Yāru) – who
-* **ಯಾರಿಗೆ** (Yārige) – to whom
+* **ಯಾರು** (Yaaru) – who
+* **ಯಾರಿಗೆ** (Yaarige) – to whom
 * **ಹೇಳಿದರು** (Hēḷidaru) – said
 * **ಜಿಂಕೆ** (Jiṅke) – deer
-* **ಆನೆಗೆ** (Ānege) – to the elephant
+* **ಆನೆಗೆ** (aanege) – to the elephant
 * **ಹೇಳಿತು** (Hēḷitu) – said
 
 
@@ -1885,10 +1885,10 @@ Said to whom? Said to elephant.
 #### Identify Right / Wrong in the following sentences
 
 note:
-#### Keḷagina vākyagaḷallina sari / tappugaḷannu gurutisi
+#### Keḷagina vaakyagaḷallina sari / tappugaḷannu gurutisi
 
 * **ಕೆಳಗಿನ** (Keḷagina) – In the following
-* **ವಾಕ್ಯಗಳಲ್ಲಿನ** (vākyagaḷallina) – sentences
+* **ವಾಕ್ಯಗಳಲ್ಲಿನ** (vaakyagaḷallina) – sentences
 * **ಸರಿ** (sari) – Right / True
 * **ತಪ್ಪುಗಳನ್ನು** (tappugaḷannu) – Wrongs / Mistakes
 * **ಗುರುತಿಸಿ** (gurutisi) – Identify
@@ -1927,7 +1927,7 @@ note:
 
 ### ೨. ಜಿಂಕೆಗೆ ಹೊಂಡದಿಂದ ಹೊರಬರಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
 
-###### Jiṅkege hoṇḍadinda horabaralu sādhyavāgalilla.
+###### Jiṅkege hoṇḍadinda horabaralu saadhyavaagalilla.
 
 note:
 
@@ -1936,7 +1936,7 @@ note:
 * **ಜಿಂಕೆಗೆ** (Jiṅkege) – to the deer
 * **ಹೊಂಡದಿಂದ** (Hoṇḍadinda) – from the pit
 * **ಹೊರಬರಲು** (Horabaralu) – to come out
-* **ಸಾಧ್ಯವಾಗಲಿಲ್ಲ** (Sādhyavāgalilla) – was not possible
+* **ಸಾಧ್ಯವಾಗಲಿಲ್ಲ** (Saadhyavaagalilla) – was not possible
 
 --
 <!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1955,15 +1955,15 @@ note:
 
 ### ೩. ಆನೆಯು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಮಾತನಾಡಿತು.
 
-###### Āneyu buddhivantikeyinda mātanāḍitu.
+###### aaneyu buddhivantikeyinda maatanaaḍitu.
 
 note:
 
 ##### 3. The elephant spoke wisely.
 
-* **ಆನೆಯು** (Āneyu) – the elephant
+* **ಆನೆಯು** (aaneyu) – the elephant
 * **ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ** (Buddhivantikeyinda) – with wisdom / wisely
-* **ಮಾತನಾಡಿತು** (Mātanāḍitu) – spoke
+* **ಮಾತನಾಡಿತು** (Maatanaaḍitu) – spoke
 
 --
 <!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1981,7 +1981,7 @@ note:
 
 ### ೪. ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಉಪಾಯದಿಂದ ಪಾರಾಗಲಿಲ್ಲ.
 
-###### Apayadallidda jiṅke upāyadinda pārāgalilla.
+###### Apayadallidda jiṅke upaayadinda paaraagalilla.
 
 note:
 
@@ -1989,8 +1989,8 @@ note:
 
 * **ಅಪಾಯದಲ್ಲಿದ್ದ** (Apayadallidda) – which was in danger
 * **ಜಿಂಕೆ** (Jiṅke) – deer
-* **ಉಪಾಯದಿಂದ** (Upāyadinda) – by a plan / clever trick
-* **ಪಾರಾಗಲಿಲ್ಲ** (Pārāgalilla) – did not escape
+* **ಉಪಾಯದಿಂದ** (Upaayadinda) – by a plan / clever trick
+* **ಪಾರಾಗಲಿಲ್ಲ** (Paaraagalilla) – did not escape
 
 --
 <!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2015,7 +2015,7 @@ note:
 #### Samaanaarthaka padagaḷu
 Write the synonyms
 
-* **ಸಮಾನಾರ್ಥಕ** (samānārthaka) – Synonyms
+* **ಸಮಾನಾರ್ಥಕ** (samaanaarthaka) – Synonyms
 * **ಪದಗಳನ್ನು** (padagaḷannu) – Words
 * **ಬರೆಯಿರಿ** (bareyiri) – Write
 
@@ -2032,13 +2032,13 @@ Write the synonyms
 
 note:
 
-#### Samānārthaka padagaḷu
+#### Samaanaarthaka padagaḷu
 
 Synonyms
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಆಕಾಶ | Ākāśa |
+| ೧. | ಆಕಾಶ | aakaaśa |
 | ೨. | ಹೊಂಡ | Hoṇḍa |
 | ೩. | ಭಯ | Bhaya |
 | ೪. | ಹತ್ತು | Hattu |
@@ -2057,13 +2057,13 @@ Synonyms
 
 note:
 
-#### Samānārthaka padagaḷu
+#### Samaanaarthaka padagaḷu
 
 Synonyms
 
 |     |       |                      |                       |                      |
 | --- | ----- | -------------------- | --------------------- | -------------------- |
-| ೧.  | Sky   | ಆಗಸ, ಗಗನ             | Āgasa, Gagana         | Sky, Space           |
+| ೧.  | Sky   | ಆಗಸ, ಗಗನ             | aagasa, Gagana         | Sky, Space           |
 | ೨.  | Pit   | ಗುಂಡಿ, ಹಳ್ಳ          | Guṇḍi, Haḷḷa          | Hole, Ditch          |
 | ೩.  | Fear  | ಹೆದರಿಕೆ, ಅಂಜಿಕೆ      | Hedarike, Añjike      | Fright, Dread        |
 | ೪.  | Climb | ಏರು, ಹತ್ತುವುದು, ಅಡರು | Ēru, Hattuvudu, Aḍaru | Ascend, Mount, Scale |
@@ -2078,9 +2078,9 @@ Synonyms
 
 note:
 
-##### 'Kāḍu' padakke iruva innitare hesarugaḷu vana, araṇya, bana.
+##### 'Kaaḍu' padakke iruva innitare hesarugaḷu vana, araṇya, bana.
 
-* **ಕಾಡು** (Kāḍu) – forest
+* **ಕಾಡು** (Kaaḍu) – forest
 * **ವನ** (Vana) – grove / forest
 * **ಅರಣ್ಯ** (Araṇya) – forest / jungle
 * **ಪದಕ್ಕೆ** (Padakke) – to the word
@@ -2131,7 +2131,7 @@ Antonyms
 | --- | --- | --- |
 | ೧. | ಮೇಲೆ | Mēle |
 | ೨. | ಹತ್ತು | Hattu |
-| ೩. | ಸಾಧ್ಯ | Sādhya |
+| ೩. | ಸಾಧ್ಯ | Saadhya |
 | ೪. | ಭಯ | Bhaya |
 | ೫. | ಬುದ್ಧಿವಂತ | Bud'dhivanta |
 
@@ -2158,7 +2158,7 @@ Antonyms
 | --- | -------- | ------ | -------- | ---------- |
 | ೧.  | Above/Up | ಕೆಳಗೆ  | Keḷage   | Below/Down |
 | ೨.  | Climb up | ಇಳಿ    | Iḷi      | Climb down |
-| ೩.  | Possible | ಅಸಾಧ್ಯ | Asādhya  | Impossible |
+| ೩.  | Possible | ಅಸಾಧ್ಯ | Asaadhya  | Impossible |
 | ೪.  | Fear     | ನಿರ್ಭಯ | Nirbhaya | Fearless   |
 | ೫. | Intelligent | ದಡ್ಡ | Daḍḍa | Foolish/Stupid |
 
@@ -2182,7 +2182,7 @@ Antonyms
 |  |  |  |
 | --- | --- | --- |
 | ೧. | ಮೇಲೆ | Mēle |
-| ೨. | ಸಾಧ್ಯ | Sādhya |
+| ೨. | ಸಾಧ್ಯ | Saadhya |
 | ೩. | ಭಯ | Bhaya |
 | ೪. | ಬುದ್ಧಿವಂತ | Bud'dhivanta |
 
@@ -2207,7 +2207,7 @@ Antonyms
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | ೧. | Above/Up | ಕೆಳಗೆ | Keḷage | Below/Down |
-| ೨. | Possible | ಅಸಾಧ್ಯ | Asādhya | Impossible |
+| ೨. | Possible | ಅಸಾಧ್ಯ | Asaadhya | Impossible |
 | ೪. | Fear | ನಿರ್ಭಯ | Nirbhaya | Fearless |
 | ೪. | Intelligent | ದಡ್ಡ | Daḍḍa | Foolish/Stupid |
 
@@ -2247,10 +2247,10 @@ Word Meanings
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಕಾಡು | Kāḍu |
+| ೧. | ಕಾಡು | Kaaḍu |
 | ೨. | ಹೊಂಡ | Hoṇḍa |
-| ೩. | ಮಾರ್ಗ | Mārga |
-| ೪. | ಆಕಾಶ | Ākāśa |
+| ೩. | ಮಾರ್ಗ | Maarga |
+| ೪. | ಆಕಾಶ | aakaaśa |
 | ೫. | ಭಯ | Bhaya |
 | ೬. | ಪ್ರಯತ್ನ | Prayatna |
 
@@ -2278,8 +2278,8 @@ Word Meanings
 | --- | --- | --- | --- | --- |
 | ೧. | Forest | ವನ | Vana | Jungle/Woods |
 | ೨. | Pit | ಗುಂಡಿ | Guṇḍi | Hole |
-| ೩. | Path/Way | ದಾರಿ | Dāri | Road/Route |
-| ೪. | Sky | ಆಗಸ | Āgasa | Sky |
+| ೩. | Path/Way | ದಾರಿ | Daari | Road/Route |
+| ೪. | Sky | ಆಗಸ | aagasa | Sky |
 | ೫. | Fear | ಹೆದರಿಕೆ | Hedarike | Fright |
 | ೬. | Effort | ಯತ್ನ | Yatna | Attempt |
 
@@ -2305,10 +2305,10 @@ note:
 
 note:
 
-#### Apaaya bandaaga upāya yōchisu
+#### Apaaya bandaaga upaaya yōchisu
 
-* **ಅಪಾಯ** (Apāya) – Danger
-* **ಬಂದಾಗ** (bandāga) – When it comes
+* **ಅಪಾಯ** (Apaaya) – Danger
+* **ಬಂದಾಗ** (bandaaga) – When it comes
 * **ಉಪಾಯ** (upaaya) – Plan / Solution / Trick
 * **ಯೋಚಿಸು** (yōchisu) – Think
 
@@ -2345,17 +2345,17 @@ note:
 
 ### ೧. ವ್ಯಂಜನ + ಸ್ವರ = <u>ಗುಣಿತಾಕ್ಷರ</u><!-- .element class="fragment highlight-blue" -->
 
-*guṇitākṣara* / **syllabic alphabet / consonant-vowel combination**
+*guṇitaakṣara* / **syllabic alphabet / consonant-vowel combination**
 
 note:
 
-#### Vyañjana + svara = guṇitākṣara.
+#### Vyañjana + svara = guṇitaakṣara.
 
 Consonant + Vowel = Syllabic Alphabet.
 
 * ವ್ಯಂಜನ (vyañjana) – consonant
 * ಸ್ವರ (svara) – vowel
-* *ಗುಣಿತಾಕ್ಷರ* (guṇitākṣara) – **syllabic alphabet / consonant-vowel combination**
+* *ಗುಣಿತಾಕ್ಷರ* (guṇitaakṣara) – **syllabic alphabet / consonant-vowel combination**
 
 --
 
@@ -2485,7 +2485,7 @@ The name of the symbol for the vowel 'O' is Otva.
 
 note:
 
-#### ‘Kāḍu’ padada artha ______
+#### ‘Kaaḍu’ padada artha ______
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2498,11 +2498,11 @@ note:
 
 note:
 
-#### ‘Kāḍu’ padada artha araṇya.
+#### ‘Kaaḍu’ padada artha araṇya.
 
-The meaning of the word 'Kāḍu' is forest.
+The meaning of the word 'Kaaḍu' is forest.
 
-* ‘ಕಾಡು’ (‘kāḍu’) – forest / woods
+* ‘ಕಾಡು’ (‘kaaḍu’) – forest / woods
 * ಪದದ (padada) – of the word
 * ಅರ್ಥ (artha) – meaning
 * *ಅರಣ್ಯ* (araṇya) – **forest**
@@ -2515,7 +2515,7 @@ The meaning of the word 'Kāḍu' is forest.
 
 note:
 
-#### ‘Mārga’ padada artha ______
+#### ‘Maarga’ padada artha ______
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2524,18 +2524,18 @@ note:
 
 ### ೭. ‘ಮಾರ್ಗ’ ಪದದ ಅರ್ಥ <u>ದಾರಿ</u><!-- .element class="fragment highlight-blue" -->
 
-*dāri* / **way / path**
+*daari* / **way / path**
 
 note:
 
-#### ‘Mārga’ padada artha dāri.
+#### ‘Maarga’ padada artha daari.
 
-The meaning of the word 'Mārga' is way/path.
+The meaning of the word 'Maarga' is way/path.
 
-* ‘ಮಾರ್ಗ’ (‘mārga’) – path / route
+* ‘ಮಾರ್ಗ’ (‘maarga’) – path / route
 * ಪದದ (padada) – of the word
 * ಅರ್ಥ (artha) – meaning
-* *ದಾರಿ* (dāri) – **way / path**
+* *ದಾರಿ* (daari) – **way / path**
 
 --
 
@@ -2545,7 +2545,7 @@ The meaning of the word 'Mārga' is way/path.
 
 note:
 
-#### ‘Ākāśa’ padada artha ______
+#### ‘aakaaśa’ padada artha ______
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2554,18 +2554,18 @@ note:
 
 ### ೮. ‘ಆಕಾಶ’ ಪದದ ಅರ್ಥ <u>ಆಗಸ</u><!-- .element class="fragment highlight-blue" -->
 
-*āgasa* / **sky**
+*aagasa* / **sky**
 
 note:
 
-#### ‘Ākāśa’ padada artha āgasa.
+#### ‘aakaaśa’ padada artha aagasa.
 
-The meaning of the word 'Ākāśa' is sky.
+The meaning of the word 'aakaaśa' is sky.
 
-* ‘ಆಕಾಶ’ (‘ākāśa’) – sky
+* ‘ಆಕಾಶ’ (‘aakaaśa’) – sky
 * ಪದದ (padada) – of the word
 * ಅರ್ಥ (artha) – meaning
-* *ಆಗಸ* (āgasa) – **sky**
+* *ಆಗಸ* (aagasa) – **sky**
 
 --
 
@@ -2646,16 +2646,16 @@ note:
 
 ### ೧೧. ಜಿಂಕೆಯು <u>ಕಾಡಿನಲ್ಲಿ</u><!-- .element class="fragment highlight-blue" --> ಓಡಿ ಬರುತ್ತಿತ್ತು.
 
-*kāḍinalli* / **in the forest**
+*kaaḍinalli* / **in the forest**
 
 note:
 
-#### Jiṅkeyu kāḍinalli ōḍi baruttittu.
+#### Jiṅkeyu kaaḍinalli ōḍi baruttittu.
 
 The deer came running in the forest.
 
 * ಜಿಂಕೆಯು (jiṅkeyu) – the deer
-* *ಕಾಡಿನಲ್ಲಿ* (kāḍinalli) – **in the forest**
+* *ಕಾಡಿನಲ್ಲಿ* (kaaḍinalli) – **in the forest**
 * ಓಡಿ (ōḍi) – running
 * ಬರುತ್ತಿತ್ತು (baruttittu) – was coming
 
@@ -2667,7 +2667,7 @@ The deer came running in the forest.
 
 note:
 
-#### Āneyu jiṅkeyannu ______ endu kēḷitu.
+#### aaneyu jiṅkeyannu ______ endu kēḷitu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2680,11 +2680,11 @@ note:
 
 note:
 
-#### Āneyu jiṅkeyannu “nīnu ēke hoṇḍadalliruve” endu kēḷitu.
+#### aaneyu jiṅkeyannu “nīnu ēke hoṇḍadalliruve” endu kēḷitu.
 
 The elephant asked the deer, “Why are you in the pit?”.
 
-* ಆನೆಯು (āneyu) – the elephant
+* ಆನೆಯು (aaneyu) – the elephant
 * ಜಿಂಕೆಯನ್ನು (jiṅkeyannu) – to the deer
 * *“ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ”* (“nīnu ēke hoṇḍadalliruve”) – **“Why are you in the pit?”**
 * ಎಂದು (endu) – thus / saying
@@ -2749,10 +2749,10 @@ The following passages are for understanding.
 
 note:
 
-##### Ondu kāḍinalli jinkeyu ōḍibarutittu.
+##### Ondu kaaḍinalli jinkeyu ōḍibarutittu.
 
 * **ಒಂದು** (Ondu) – one / a
-* **ಕಾಡಿನಲ್ಲಿ** (Kāḍinalli) – in the forest
+* **ಕಾಡಿನಲ್ಲಿ** (Kaaḍinalli) – in the forest
 * **ಜಿಂಕೆಯು** (Jinkeyu) – deer (subject)
 * **ಓಡಿಬರುತಿತ್ತು** (Ōḍibarutittu) – was running (towards)
 
@@ -2783,12 +2783,12 @@ note:
 
 note:
 
-##### Mēle baralu adu tumbā prayatna paṭṭitu.
+##### Mēle baralu adu tumbaa prayatna paṭṭitu.
 
 * **ಮೇಲೆ** (Mēle) – up / above
 * **ಬರಲು** (Baralu) – to come
 * **ಅದು** (Adu) – it
-* **ತುಂಬಾ** (Tumbā) – a lot / very much
+* **ತುಂಬಾ** (Tumbaa) – a lot / very much
 * **ಪ್ರಯತ್ನ ಪಟ್ಟಿತು** (Prayatna paṭṭitu) – tried / made an effort
 
 --
@@ -2801,11 +2801,11 @@ note:
 
 note:
 
-##### Ādare horabaralu sādhyavāgalilla.
+##### aadare horabaralu saadhyavaagalilla.
 
-* **ಆದರೆ** (Ādare) – but
+* **ಆದರೆ** (aadare) – but
 * **ಹೊರಬರಲು** (Horabaralu) – to come out
-* **ಸಾಧ್ಯವಾಗಲಿಲ್ಲ** (Sādhyavāgalilla) – was not possible
+* **ಸಾಧ್ಯವಾಗಲಿಲ್ಲ** (Saadhyavaagalilla) – was not possible
 
 --
 
@@ -2817,12 +2817,12 @@ note:
 
 note:
 
-##### Āga āneyondu adē mārgadalli allige banditu.
+##### aaga aaneyondu adē maargadalli allige banditu.
 
-* **ಆಗ** (Āga) – then
-* **ಆನೆಯೊಂದು** (Āneyondu) – an elephant
+* **ಆಗ** (aaga) – then
+* **ಆನೆಯೊಂದು** (aaneyondu) – an elephant
 * **ಅದೇ** (Adē) – the same
-* **ಮಾರ್ಗದಲ್ಲಿ** (Mārgadalli) – on the path / route
+* **ಮಾರ್ಗದಲ್ಲಿ** (Maargadalli) – on the path / route
 * **ಅಲ್ಲಿಗೆ** (Allige) – there / to that place
 * **ಬಂದಿತು** (Banditu) – came
 
@@ -2856,21 +2856,21 @@ note:
 
 note:
 
-##### Jinkeyu buddhivantikeyinda "ninage gottillavē? ākāśavu keḷage bīḷuvudante! āga nāvellā jajji hōguttēve. adarinda pārāgalu nānu hoṇḍadalli kuḷitiddēne" enditu.
+##### Jinkeyu buddhivantikeyinda "ninage gottillavē? aakaaśavu keḷage bīḷuvudante! aaga naavellaa jajji hōguttēve. adarinda paaraagalu naanu hoṇḍadalli kuḷitiddēne" enditu.
 
 * **ಜಿಂಕೆಯು** (Jinkeyu) – the deer
 * **ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ** (Buddhivantikeyinda) – cleverly / with intelligence
 * **ನಿನಗೆ** (Ninage) – to you
 * **ಗೊತ್ತಿಲ್ಲವೇ** (Gottillavē) – don't you know?
-* **ಆಕಾಶವು** (Ākāśavu) – the sky
+* **ಆಕಾಶವು** (aakaaśavu) – the sky
 * **ಕೆಳಗೆ** (Keḷage) – down
 * **ಬೀಳುವುದಂತೆ** (Bīḷuvudante) – is said to be falling
-* **ಆಗ** (Āga) – then
-* **ನಾವೆಲ್ಲಾ** (Nāvellā) – all of us
+* **ಆಗ** (aaga) – then
+* **ನಾವೆಲ್ಲಾ** (Naavellaa) – all of us
 * **ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ** (Jajji hōguttēve) – will get crushed
 * **ಅದರಿಂದ** (Adarinda) – from that
-* **ಪಾರಾಗಲು** (Pārāgalu) – to escape / to be saved
-* **ನಾನು** (Nānu) – I
+* **ಪಾರಾಗಲು** (Paaraagalu) – to escape / to be saved
+* **ನಾನು** (Naanu) – I
 * **ಹೊಂಡದಲ್ಲಿ** (Hoṇḍadalli) – in the pit
 * **ಕುಳಿತಿದ್ದೇನೆ** (Kuḷitiddēne) – am sitting
 * **ಎಂದಿತು** (Enditu) – said
@@ -2885,13 +2885,13 @@ note:
 
 note:
 
-##### Jinkeya mātugaḷannu kēḷi ānege bhayavāyitu.
+##### Jinkeya maatugaḷannu kēḷi aanege bhayavaayitu.
 
 * **ಜಿಂಕೆಯ** (Jinkeya) – deer's
-* **ಮಾತುಗಳನ್ನು** (Mātugaḷannu) – words
+* **ಮಾತುಗಳನ್ನು** (Maatugaḷannu) – words
 * **ಕೇಳಿ** (Kēḷi) – having heard / hearing
-* **ಆನೆಗೆ** (Ānege) – to the elephant
-* **ಭಯವಾಯಿತು** (Bhayavāyitu) – became afraid / feared
+* **ಆನೆಗೆ** (aanege) – to the elephant
+* **ಭಯವಾಯಿತು** (Bhayavaayitu) – became afraid / feared
 
 --
 
@@ -2903,9 +2903,9 @@ note:
 
 note:
 
-##### Tānū ī hoṇḍadalliddare badukuḷiyabahudendu yōchisitu.
+##### Taanū ī hoṇḍadalliddare badukuḷiyabahudendu yōchisitu.
 
-* **ತಾನೂ** (Tānū) – itself also
+* **ತಾನೂ** (Taanū) – itself also
 * **ಈ** (Ī) – this
 * **ಹೊಂಡದಲ್ಲಿದ್ದರೆ** (Hoṇḍadalliddare) – if (it) is in the pit
 * **ಬದುಕುಳಿಯಬಹುದೆಂದು** (Badukuḷiyabahudendu) – that (it) could survive
@@ -2944,11 +2944,11 @@ note:
 
 note:
 
-##### Āga jinkeyu āneya benna mēle hatti hoṇḍadinda horage banditu.
+##### aaga jinkeyu aaneya benna mēle hatti hoṇḍadinda horage banditu.
 
-* **ಆಗ** (Āga) – then
+* **ಆಗ** (aaga) – then
 * **ಜಿಂಕೆಯು** (Jinkeyu) – the deer
-* **ಆನೆಯ** (Āneya) – elephant's
+* **ಆನೆಯ** (aaneya) – elephant's
 * **ಬೆನ್ನ** (Benna) – back
 * **ಮೇಲೆ** (Mēle) – on / upon
 * **ಹತ್ತಿ** (Hatti) – having climbed
@@ -2966,12 +2966,12 @@ note:
 
 note:
 
-##### Apāyadallidda jinke upāyadinda pārāyitu.
+##### Apaayadallidda jinke upaayadinda paaraayitu.
 
-* **ಅಪಾಯದಲ್ಲಿದ್ದ** (Apāyadallidda) – which was in danger
+* **ಅಪಾಯದಲ್ಲಿದ್ದ** (Apaayadallidda) – which was in danger
 * **ಜಿಂಕೆ** (Jinke) – deer
-* **ಉಪಾಯದಿಂದ** (Upāyadinda) – by a clever trick / plan
-* **ಪಾರಾಯಿತು** (Pārāyitu) – escaped / was saved
+* **ಉಪಾಯದಿಂದ** (Upaayadinda) – by a clever trick / plan
+* **ಪಾರಾಯಿತು** (Paaraayitu) – escaped / was saved
 
 ---
 
