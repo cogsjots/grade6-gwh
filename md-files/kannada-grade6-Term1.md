@@ -176,6 +176,1272 @@ note:
 
 ---
 
+## ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿ
+
+༻༺
+
+Answer the following questions
+
+note:
+### Keḷagina praśnegaḷige uttarisi
+
+--
+
+###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
+
+### ೧. ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ ಏನಿತ್ತು?
+
+###### Kāḍina pakkadalli ēnittu?
+
+note:
+
+#### What was next to the forest?
+
+* ಕಾಡಿನ (kāḍina) – of the forest
+* ಪಕ್ಕದಲ್ಲಿ (pakkadalli) – next to / beside
+* ಏನಿತ್ತು (ēnittu) – what was there
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+೧. ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ ಏನಿತ್ತು?
+
+### ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ <u>ಒಂದು ಊರು ಇತ್ತು.</u><!-- .element class="fragment highlight-blue" -->
+
+note:
+
+##### Kāḍina pakkadalli ēnittu?
+
+What was next to the forest?
+
+##### Kāḍina pakkadalli ondu ūru ittu.
+
+There was a village next to the forest.
+
+* ಒಂದು (ondu) – a / one
+* ಊರು (ūru) – village / town
+* ಇತ್ತು (ittu) – was there
+
+--
+
+###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
+
+### ೨. ನೂರಾರು ಕುರಿಗಳನ್ನು ಯಾರು ಸಾಕಿದ್ದರು?
+
+###### Nūrāru kurigaḷannu yāru sākiddaru?
+
+note:
+
+#### Who reared hundreds of sheep?
+
+* ನೂರಾರು (nūrāru) – hundreds of
+* ಕುರಿಗಳನ್ನು (kurigaḷannu) – sheep
+* ಯಾರು (yāru) – who
+* ಸಾಕಿದ್ದರು (sākiddaru) – had reared / kept
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+೨. ನೂರಾರು ಕುರಿಗಳನ್ನು ಯಾರು ಸಾಕಿದ್ದರು?
+
+### ನೂರಾರು ಕುರಿಗಳನ್ನು <u>ಕುರುಬನೊಬ್ಬ</u><!-- .element class="fragment highlight-blue" --> ಸಾಕಿದ್ದನು.
+
+note:
+
+##### Nūrāru kurigaḷannu yāru sākiddaru?
+
+Who reared hundreds of sheep?
+
+##### Nūrāru kurigaḷannu kurubanobba sākiddanu.
+
+A shepherd reared hundreds of sheep.
+
+* ಕುರುಬನೊಬ್ಬ (kurubanobba) – a shepherd
+* ಸಾಕಿದ್ದನು (sākiddanu) – had reared / kept
+
+--
+
+###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
+
+### ೩. ತೋಳವು ಕಾಡಿನಲ್ಲಿ ಏನನ್ನು ನೋಡಿತು?
+
+###### Tōḷavu kāḍinalli ēnannu nōḍitu?
+
+note:
+
+#### What did the wolf see in the forest?
+
+* ತೋಳವು (tōḷavu) – the wolf
+* ಕಾಡಿನಲ್ಲಿ (kāḍinalli) – in the forest
+* ಏನನ್ನು (ēnannu) – what
+* ನೋಡಿತು (nōḍitu) – saw
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+೩. ತೋಳವು ಕಾಡಿನಲ್ಲಿ ಏನನ್ನು ನೋಡಿತು?
+
+### ತೋಳವು ಕಾಡಿನಲ್ಲಿ <u>ಕುರಿಗಳನ್ನು</u><!-- .element class="fragment highlight-blue" --> ನೋಡಿತು.
+
+note:
+
+##### Tōḷavu kāḍinalli ēnannu nōḍitu?
+
+What did the wolf see in the forest?
+
+##### Tōḷavu kāḍinalli kurigaḷannu nōḍitu.
+
+The wolf saw sheep in the forest.
+
+* ಕುರಿಗಳನ್ನು (kurigaḷannu) – sheep
+
+--
+
+###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
+
+### ೪. ಕುರಿಯ ಚರ್ಮವನ್ನು ಯಾವುದು ಧರಿಸಿತು?
+
+###### Kuriya charmavannu yāvudu dharisitu?
+
+note:
+
+#### What wore the sheep's skin?
+
+* ಕುರಿಯ (kuriya) – sheep's
+* ಚರ್ಮವನ್ನು (charmavannu) – skin
+* ಯಾವುದು (yāvudu) – which / what
+* ಧರಿಸಿತು (dharisitu) – wore / put on
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+೪. ಕುರಿಯ ಚರ್ಮವನ್ನು ಯಾವುದು ಧರಿಸಿತು?
+
+### ಕುರಿಯ ಚರ್ಮವನ್ನು <u>ತೋಳವು</u><!-- .element class="fragment highlight-blue" --> ಧರಿಸಿತು.
+
+note:
+
+##### Kuriya charmavannu yāvudu dharisitu?
+
+What wore the sheep's skin?
+
+##### Kuriya charmavannu tōḷavu dharisitu.
+
+The wolf wore the sheep's skin.
+
+* ತೋಳವು (tōḷavu) – the wolf
+
+--
+
+###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
+
+### ೫. ಕುರುಬನ ಮನೆಗೆ ಯಾರು ಬಂದರು?
+
+###### Kurubana manege yāru bandaru?
+
+note:
+
+#### Who came to the shepherd's house?
+
+* ಕುರುಬನ (kurubana) – shepherd's
+* ಮನೆಗೆ (manege) – to the house
+* ಯಾರು (yāru) – who
+* ಬಂದರು (bandaru) – came
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+೫. ಕುರುಬನ ಮನೆಗೆ ಯಾರು ಬಂದರು?
+
+### ಕುರುಬನ ಮನೆಗೆ <u>ಆತನ ಬಂಧುಗಳ</u><!-- .element class="fragment highlight-blue" -->ು ಬಂದರು.
+
+note:
+
+##### Kurubana manege yāru bandaru?
+
+Who came to the shepherd's house?
+
+##### Kurubana manege ātana bandhugaḷu bandaru.
+
+His relatives came to the shepherd's house.
+
+* ಆತನ (ātana) – his
+* ಬಂಧುಗಳು (bandhugaḷu) – relatives
+
+--
+
+###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
+
+### ೬. ದುರಾಸೆ ಗದ್ಯದ ನೀತಿ ಏನು?
+
+###### Durāse gadyada nīti ēnu?
+
+note:
+
+#### What is the moral of the prose 'Durase' (Greed)?
+
+* ದುರಾಸೆ (durāse) – greed
+* ಗದ್ಯದ (gadyada) – of the prose
+* ನೀತಿ (nīti) – moral
+* ಏನು (ēnu) – what
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+೬. ದುರಾಸೆ ಗದ್ಯದ ನೀತಿ ಏನು?
+
+### ಪ್ರಯತ್ನ ಸಾಗಲಿ ಜಂಭಬಾರದಿರಲಿ.
+
+note:
+
+##### Durāse gadyada nīti ēnu?
+
+What is the moral of the prose 'Durase' (Greed)?
+
+##### Prayatna sāgali jambhabāradirali.
+
+Let the effort continue, let pride not enter.
+
+* ಪ್ರಯತ್ನ (prayatna) – effort
+* ಸಾಗಲಿ (sāgali) – let it go on / continue
+* ಜಂಭಬಾರದಿರಲಿ (jambhabāradirali) – let pride/arrogance not come
+
+---
+
+## ಬಿಟ್ಟ ಸ್ಥಳಗಳಲ್ಲಿ ಸೂಕ್ತ ಪದ ತುಂಬಿ
+
+༻༺
+
+#### Fill in the blanks with suitable words
+
+note:
+
+#### Biṭṭa sthaḷagaḷalli sūkta pada tumbi
+
+* **ಬಿಟ್ಟ** (Biṭṭa) – Blank / Missing
+* **ಸ್ಥಳಗಳಲ್ಲಿ** (sthaḷagaḷalli) – In the spaces / places
+* **ಸೂಕ್ತ** (sūkta) – Suitable / Appropriate
+* **ಪದ** (pada) – Word
+* **ತುಂಬಿ** (tumbi) – Fill
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧. ಕಾಡು ಪ್ರಾಣಿಗಳಿಂದ ______ ಬಲಿಯಾಗದಂತೆ ಕಾಪಾಡುತ್ತಿದ್ದನು.
+
+note:
+
+#### Kāḍu prāṇigaḷinda ______ baliyāgadante kāpāḍuttiddanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧. ಕಾಡು ಪ್ರಾಣಿಗಳಿಂದ <u>ಕುರಿಗಳು</u><!-- .element class="fragment highlight-blue" --> ಬಲಿಯಾಗದಂತೆ ಕಾಪಾಡುತ್ತಿದ್ದನು.
+
+*kurigaḷu* / **sheep**
+
+note:
+
+#### Kāḍu prāṇigaḷinda kurigaḷu baliyāgadante kāpāḍuttiddanu.
+
+He was protecting the sheep from becoming victims to wild animals.
+
+* ಕಾಡು ಪ್ರಾಣಿಗಳಿಂದ (kāḍu prāṇigaḷinda) – from wild animals
+* *ಕುರಿಗಳು* (kurigaḷu) – **sheep**
+* ಬಲಿಯಾಗದಂತೆ (baliyāgadante) – without becoming victims
+* ಕಾಪಾಡುತ್ತಿದ್ದನು (kāpāḍuttiddanu) – he was protecting
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೨. ಹೇಗಾದರೂ ಮಾಡಿ ______ ನೋಡಬೇಕೆಂದು ತೋಳ ಬಯಸುತ್ತಿತ್ತು.
+
+note:
+
+#### Hēgādarū māḍi ______ nōḍabēkendu tōḷa bayasuttittu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೨. ಹೇಗಾದರೂ ಮಾಡಿ <u>ಕುರಿಯ ರುಚಿ</u><!-- .element class="fragment highlight-blue" --> ನೋಡಬೇಕೆಂದು ತೋಳ ಬಯಸುತ್ತಿತ್ತು.
+
+*kuriya ruci* / **the taste of sheep**
+
+note:
+
+#### Hēgādarū māḍi kuriya ruci nōḍabēkendu tōḷa bayasuttittu.
+
+The wolf desired to taste sheep meat somehow.
+
+* ಹೇಗಾದರೂ ಮಾಡಿ (hēgādarū māḍi) – somehow
+* *ಕುರಿಯ ರುಚಿ* (kuriya ruci) – **the taste of sheep**
+* ನೋಡಬೇಕೆಂದು (nōḍabēkendu) – to see / to taste
+* ತೋಳ (tōḷa) – wolf
+* ಬಯಸುತ್ತಿತ್ತು (bayasuttittu) – wished / desired
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೩. ತೋಳನಿಗೆ ______ವೊಂದು ಹೊಳೆಯಿತು.
+
+note:
+
+#### Tōḷanige ______vondu hoḷeyitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೩. ತೋಳನಿಗೆ <u>ಉಪಾಯ</u><!-- .element class="fragment highlight-blue" -->ವೊಂದು ಹೊಳೆಯಿತು.
+
+*upāya* / **idea / trick**
+
+note:
+
+#### Tōḷanige upāyavondu hoḷeyitu.
+
+An idea struck the wolf.
+
+* ತೋಳನಿಗೆ (tōḷanige) – to the wolf
+* *ಉಪಾಯ* (upāya) – **idea / trick**
+* ಒಂದು (ondu) – one
+* ಹೊಳೆಯಿತು (hoḷeyitu) – struck / flashed
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೪. ಆಳು ಕತ್ತಲೆಯಲ್ಲಿ ಕುರಿ ವೇಷದಲ್ಲಿದ್ದ ______ ಹಿಡಿದು ತಂದು ಕೊಯ್ದು ಹಾಕಿದನು.
+
+note:
+
+#### Āḷu kattaleyalli kuri vēṣadallidda ______ hiḍidu tandu koydu hākidanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೪. ಆಳು ಕತ್ತಲೆಯಲ್ಲಿ ಕುರಿ ವೇಷದಲ್ಲಿದ್ದ <u>ತೋಳನ್ನೇ</u><!-- .element class="fragment highlight-blue" --> ಹಿಡಿದು ತಂದು ಕೊಯ್ದು ಹಾಕಿದನು.
+
+*tōḷannē* / **the wolf itself**
+
+note:
+
+#### Āḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu koydu hākidanu.
+
+In the dark, the servant caught the very wolf dressed as a sheep, brought it, and slaughtered it.
+
+* ಆಳು (āḷu) – servant
+* ಕತ್ತಲೆಯಲ್ಲಿ (kattaleyalli) – in the dark
+* ಕುರಿ (kuri) – sheep
+* ವೇಷದಲ್ಲಿದ್ದ (vēṣadallidda) – which was disguised in
+* *ತೋಳನ್ನೇ* (tōḷannē) – **the wolf itself**
+* ಹಿಡಿದು ತಂದು (hiḍidu tandu) – caught and brought
+* ಕೊಯ್ದು ಹಾಕಿದನು (koydu hākidanu) – slaughtered
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೫. ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ ಒಂದು ______ ಇತ್ತು.
+
+note:
+
+#### Kāḍina pakkadalli ondu ______ ittu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೫. ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ ಒಂದು <u>ಊರು</u><!-- .element class="fragment highlight-blue" --> ಇತ್ತು.
+
+*ūru* / **town / village**
+
+note:
+
+#### Kāḍina pakkadalli ondu ūru ittu.
+
+There was a village next to the forest.
+
+* ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ (kāḍina pakkadalli) – next to the forest
+* ಒಂದು (ondu) – one
+* *ಊರು* (ūru) – **town / village**
+* ಇತ್ತು (ittu) – was there
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೬. ಅಲ್ಲಿ ಒಬ್ಬ ______ ನೂರಾರು ಕುರಿಗಳನ್ನು ಸಾಕಿಕೊಂಡಿದ್ದನು.
+
+note:
+
+#### Alli obba ______ nūrāru kurigaḷannu sākikoṇḍiddanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೬. ಅಲ್ಲಿ ಒಬ್ಬ <u>ಕುರುಬ</u><!-- .element class="fragment highlight-blue" --> ನೂರಾರು ಕುರಿಗಳನ್ನು ಸಾಕಿಕೊಂಡಿದ್ದನು.
+
+*kuruba* / **shepherd**
+
+note:
+
+#### Alli obba kuruba nūrāru kurigaḷannu sākikoṇḍiddanu.
+
+There, a shepherd was rearing hundreds of sheep.
+
+* ಅಲ್ಲಿ (alli) – there
+* ಒಬ್ಬ (obba) – one (person)
+* *ಕುರುಬ* (kuruba) – **shepherd**
+* ನೂರಾರು ಕುರಿಗಳನ್ನು (nūrāru kurigaḷannu) – hundreds of sheep
+* ಸಾಕಿಕೊಂಡಿದ್ದನು (sākikoṇḍiddanu) – was rearing / keeping
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೭. ಕುರುಬನು ಕುರಿಗಳನ್ನು ______ ಪ್ರಾಣಿಗಳಿಂದ ಕಾಪಾಡುತ್ತಿದ್ದನು.
+
+note:
+
+#### Kurubanu kurigaḷannu ______ prāṇigaḷinda kāpāḍuttiddanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೭. ಕುರುಬನು ಕುರಿಗಳನ್ನು <u>ಕಾಡು</u><!-- .element class="fragment highlight-blue" --> ಪ್ರಾಣಿಗಳಿಂದ ಕಾಪಾಡುತ್ತಿದ್ದನು.
+
+*kāḍu* / **wild / forest**
+
+note:
+
+#### Kurubanu kurigaḷannu kāḍu prāṇigaḷinda kāpāḍuttiddanu.
+
+The shepherd was protecting the sheep from wild animals.
+
+* ಕುರುಬನು (kurubanu) – the shepherd
+* ಕುರಿಗಳನ್ನು (kurigaḷannu) – the sheep
+* *ಕಾಡು* (kāḍu) – **wild / forest**
+* ಪ್ರಾಣಿಗಳಿಂದ (prāṇigaḷinda) – from animals
+* ಕಾಪಾಡುತ್ತಿದ್ದನು (kāpāḍuttiddanu) – was protecting
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೮. ಒಮ್ಮೆ ಒಂದು ______ ಕುರಿಗಳನ್ನು ನೋಡಿತು.
+
+note:
+
+#### Omme ondu ______ kurigaḷannu nōḍitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೮. ಒಮ್ಮೆ ಒಂದು <u>ತೋಳ</u><!-- .element class="fragment highlight-blue" --> ಕುರಿಗಳನ್ನು ನೋಡಿತು.
+
+*tōḷa* / **wolf**
+
+note:
+
+#### Omme ondu tōḷa kurigaḷannu nōḍitu.
+
+Once, a wolf saw the sheep.
+
+* ಒಮ್ಮೆ (omme) – once
+* ಒಂದು (ondu) – one
+* *ತೋಳ* (tōḷa) – **wolf**
+* ಕುರಿಗಳನ್ನು (kurigaḷannu) – the sheep
+* ನೋಡಿತು (nōḍitu) – saw
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೯. ತೋಳವು ಹೇಗಾದರೂ ಮಾಡಿ ಕುರಿಯ ______ ನೋಡಬೇಕೆಂದು ಬಯಸಿತು.
+
+note:
+
+#### Tōḷavu hēgādarū māḍi kuriya ______ nōḍabēkendu bayasitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೯. ತೋಳವು ಹೇಗಾದರೂ ಮಾಡಿ ಕುರಿಯ <u>ರುಚಿ</u><!-- .element class="fragment highlight-blue" --> ನೋಡಬೇಕೆಂದು ಬಯಸಿತು.
+
+*ruci* / **taste**
+
+note:
+
+#### Tōḷavu hēgādarū māḍi kuriya ruci nōḍabēkendu bayasitu.
+
+The wolf desired to somehow taste the sheep.
+
+* ತೋಳವು (tōḷavu) – the wolf
+* ಹೇಗಾದರೂ ಮಾಡಿ (hēgādarū māḍi) – somehow or other
+* ಕುರಿಯ (kuriya) – of the sheep
+* *ರುಚಿ* (ruci) – **taste**
+* ನೋಡಬೇಕೆಂದು ಬಯಸಿತು (nōḍabēkendu bayasitu) – wanted to experience / desired to taste
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೦. ತೋಳನಿಗೆ ಹುಲಿಯು ತಿಂದು ಬಿಟ್ಟಿದ್ದ ಕುರಿಯ ______ ಸಿಕ್ಕಿತು.
+
+note:
+
+#### Tōḷanige huliyu tindu biṭṭidda kuriya ______ sikkitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೦. ತೋಳನಿಗೆ ಹುಲಿಯು ತಿಂದು ಬಿಟ್ಟಿದ್ದ ಕುರಿಯ <u>ಚರ್ಮ</u><!-- .element class="fragment highlight-blue" --> ಸಿಕ್ಕಿತು.
+
+*carma* / **skin / fleece**
+
+note:
+
+#### Tōḷanige huliyu tindu biṭṭidda kuriya carma sikkitu.
+
+The wolf found the skin of a sheep that a tiger had eaten and left.
+
+* ತೋಳನಿಗೆ (tōḷanige) – to the wolf
+* ಹುಲಿಯು (huliyu) – tiger
+* ತಿಂದು ಬಿಟ್ಟಿದ್ದ (tindu biṭṭidda) – which was eaten and left behind
+* ಕುರಿಯ (kuriya) – sheep's
+* *ಚರ್ಮ* (carma) – **skin / fleece**
+* ಸಿಕ್ಕಿತು (sikkitu) – was found / got
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೧. ತೋಳನಿಗೆ ಒಂದು ______ ಹೊಳೆಯಿತು.
+
+note:
+
+#### Tōḷanige ondu ______ hoḷeyitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೧. ತೋಳನಿಗೆ ಒಂದು <u>ಉಪಾಯ</u><!-- .element class="fragment highlight-blue" --> ಹೊಳೆಯಿತು.
+
+*upāya* / **idea / trick**
+
+note:
+
+#### Tōḷanige ondu upāya hoḷeyitu.
+
+An idea struck the wolf.
+
+* ತೋಳನಿಗೆ (tōḷanige) – to the wolf
+* ಒಂದು (ondu) – an / one
+* *ಉಪಾಯ* (upāya) – **idea / trick**
+* ಹೊಳೆಯಿತು (hoḷeyitu) – struck / occurred
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೨. ಪ್ರತಿದಿನ ಒಂದೊಂದು ಕುರಿಯನ್ನು ______ ಎಂದು ತೋಳ ಯೋಚಿಸಿತು.
+
+note:
+
+#### Pratidina ondondu kuriyannu ______ endu tōḷa yōcisitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೨. ಪ್ರತಿದಿನ ಒಂದೊಂದು ಕುರಿಯನ್ನು <u>ತಿನ್ನಬಹುದು</u><!-- .element class="fragment highlight-blue" --> ಎಂದು ತೋಳ ಯೋಚಿಸಿತು.
+
+*tinnabahudu* / **can eat**
+
+note:
+
+#### Pratidina ondondu kuriyannu tinnabahudu endu tōḷa yōcisitu.
+
+The wolf thought that it could eat one sheep every day.
+
+* ಪ್ರತಿದಿನ (pratidina) – every day
+* ಒಂದೊಂದು (ondondu) – one each / one by one
+* ಕುರಿಯನ್ನು (kuriyannu) – sheep
+* *ತಿನ್ನಬಹುದು* (tinnabahudu) – **can eat**
+* ಎಂದು ತೋಳ ಯೋಚಿಸಿತು (endu tōḷa yōcisitu) – so thought the wolf
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೩. ತೋಳವು ಕುರಿಯ ______ ಧರಿಸಿಕೊಂಡಿತು.
+
+note:
+
+#### Tōḷavu kuriya ______ dharisikoṇḍitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೩. ತೋಳವು ಕುರಿಯ <u>ಚರ್ಮವನ್ನು</u><!-- .element class="fragment highlight-blue" --> ಧರಿಸಿಕೊಂಡಿತು.
+
+*carmavannu* / **the skin**
+
+note:
+
+#### Tōḷavu kuriya carmavannu dharisikoṇḍitu.
+
+The wolf put on the skin of the sheep.
+
+* ತೋಳವು (tōḷavu) – the wolf
+* ಕುರಿಯ (kuriya) – sheep's
+* *ಚರ್ಮವನ್ನು* (carmavannu) – **the skin**
+* ಧರಿಸಿಕೊಂಡಿತು (dharisikoṇḍitu) – put on / wore
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೪. ತೋಳವು ಕುರಿ ______ ಸೇರಿಕೊಂಡಿತು.
+
+note:
+
+#### Tōḷavu kuri ______ sērikoṇḍitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೪. ತೋಳವು ಕುರಿ <u>ದೊಡ್ಡಿಯನ್ನು</u><!-- .element class="fragment highlight-blue" --> ಸೇರಿಕೊಂಡಿತು.
+
+*doḍḍiyannu* / **the fold / pen**
+
+note:
+
+#### Tōḷavu kuri doḍḍiyannu sērikoṇḍitu.
+
+The wolf entered the sheepfold.
+
+* ತೋಳವು (tōḷavu) – the wolf
+* ಕುರಿ (kuri) – sheep
+* *ದೊಡ್ಡಿಯನ್ನು* (doḍḍiyannu) – **the pen / fold**
+* ಸೇರಿಕೊಂಡಿತು (sērikoṇḍitu) – entered / joined
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೫. ಒಂದು ದಿನ ಕುರುಬನ ಮನೆಗೆ ಆತನ ______ ಬಂದರು.
+
+note:
+
+#### Ondu dina kurubana manege ātana ______ bandaru.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೫. ಒಂದು ದಿನ ಕುರುಬನ ಮನೆಗೆ ಆತನ <u>ಬಂಧುಗಳು</u><!-- .element class="fragment highlight-blue" --> ಬಂದರು.
+
+*bandhugaḷu* / **relatives**
+
+note:
+
+#### Ondu dina kurubana manege ātana bandhugaḷu bandaru.
+
+One day, the shepherd's relatives came to his house.
+
+* ಒಂದು ದಿನ (ondu dina) – one day
+* ಕುರುಬನ ಮನೆಗೆ (kurubana manege) – to the shepherd's house
+* ಆತನ (ātana) – his
+* *ಬಂಧುಗಳು* (bandhugaḷu) – **relatives**
+* ಬಂದರು (bandaru) – came
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೬. ಕುರುಬನು ______ ಊಟಕ್ಕಾಗಿ ಸಿದ್ಧತೆ ಮಾಡಿದನು.
+
+note:
+
+#### Kurubanu ______ ūṭakkāgi siddhate māḍidanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೬. ಕುರುಬನು <u>ಭರ್ಜರಿ</u><!-- .element class="fragment highlight-blue" --> ಊಟಕ್ಕಾಗಿ ಸಿದ್ಧತೆ ಮಾಡಿದನು.
+
+*bharjari* / **grand / sumptuous**
+
+note:
+
+#### Kurubanu bharjari ūṭakkāgi siddhate māḍidanu.
+
+The shepherd made preparations for a grand meal.
+
+* ಕುರುಬನು (kurubanu) – the shepherd
+* *ಭರ್ಜರಿ* (bharjari) – **grand / sumptuous**
+* ಊಟಕ್ಕಾಗಿ (ūṭakkāgi) – for the meal
+* ಸಿದ್ಧತೆ ಮಾಡಿದನು (siddhate māḍidanu) – made preparations
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೭. ಕುರುಬನು ಕೊಬ್ಬಿದ ______ ಒಂದನ್ನು ತರಲು ಹೇಳಿದನು.
+
+note:
+
+#### Kurubanu kobbida ______ ondannu taralu hēḷidanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೭. ಕುರುಬನು ಕೊಬ್ಬಿದ <u>ಕುರಿ</u><!-- .element class="fragment highlight-blue" --> ಒಂದನ್ನು ತರಲು ಹೇಳಿದನು.
+
+*kuri* / **sheep**
+
+note:
+
+#### Kurubanu kobbida kuri ondannu taralu hēḷidanu.
+
+The shepherd asked to bring a plump sheep.
+
+* ಕುರುಬನು (kurubanu) – the shepherd
+* ಕೊಬ್ಬಿದ (kobbida) – fat / plump
+* *ಕುರಿ* (kuri) – **sheep**
+* ಒಂದನ್ನು (ondannu) – one
+* ತರಲು ಹೇಳಿದನು (taralu hēḷidanu) – told to bring
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೮. ಆಳು ಕತ್ತಲೆಯಲ್ಲಿ ಕುರಿಯ ವೇಷದಲ್ಲಿದ್ದ ______ ಹಿಡಿದು ತಂದನು.
+
+note:
+
+#### Āḷu kattaleyalli kuriya vēṣadallidda ______ hiḍidu tandanu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೮. ಆಳು ಕತ್ತಲೆಯಲ್ಲಿ ಕುರಿಯ ವೇಷದಲ್ಲಿದ್ದ <u>ತೋಳವನ್ನು</u><!-- .element class="fragment highlight-blue" --> ಹಿಡಿದು ತಂದನು.
+
+*tōḷavannu* / **the wolf**
+
+note:
+
+#### Āḷu kattaleyalli kuriya vēṣadallidda tōḷavannu hiḍidu tandanu.
+
+In the dark, the servant caught and brought the wolf disguised as a sheep.
+
+* ಆಳು (āḷu) – servant
+* ಕತ್ತಲೆಯಲ್ಲಿ (kattaleyalli) – in the dark
+* ಕುರಿಯ ವೇಷದಲ್ಲಿದ್ದ (kuriya vēṣadallidda) – disguised as a sheep
+* *ತೋಳವನ್ನು* (tōḷavannu) – **the wolf**
+* ಹಿಡಿದು ತಂದನು (hiḍidu tandanu) – caught and brought
+
+--
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೯. ______ ತೋಳವು ತನ್ನ ಪ್ರಾಣವನ್ನೇ ಕಳೆದುಕೊಂಡಿತು.
+
+note:
+
+#### ______ tōḷavu tanna prāṇavannē kaḷedukoṇḍitu.
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
+
+### ೧೯. <u>ದುರಾಸೆಯಿಂದ</u><!-- .element class="fragment highlight-blue" --> ತೋಳವು ತನ್ನ ಪ್ರಾಣವನ್ನೇ ಕಳೆದುಕೊಂಡಿತು.
+
+*durāseyinda* / **out of greed**
+
+note:
+
+#### Durāseyinda tōḷavu tanna prāṇavannē kaḷedukoṇḍitu.
+
+Out of greed, the wolf lost its very life.
+
+* *ದುರಾಸೆಯಿಂದ* (durāseyinda) – **out of greed**
+* ತೋಳವು (tōḷavu) – the wolf
+* ತನ್ನ ಪ್ರಾಣವನ್ನೇ (tanna prāṇavannē) – its very life
+* ಕಳೆದುಕೊಂಡಿತು (kaḷedukoṇḍitu) – lost
+
+---
+
+## ಕೆಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿನ ಸರಿ / ತಪ್ಪು ಗುರುತಿಸಿ
+
+༻༺
+
+#### Identify Right / Wrong in the following sentences
+
+note:
+
+#### Keḷagina vākyagaḷallina sari / tappu gurutisi
+
+* **ಕೆಳಗಿನ** (Keḷagina) – In the following
+* **ವಾಕ್ಯಗಳಲ್ಲಿನ** (vākyagaḷallina) – sentences
+* **ಸರಿ** (sari) – Right / True
+* **ತಪ್ಪು** (tappu) – Wrong / False
+* **ಗುರುತಿಸಿ** (gurutisi) – Identify
+
+--
+
+###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
+
+### ೧. ಕುರುಬನು ನೂರಾರು ಕುರಿಗಳನ್ನು ಸಾಕಿದ್ದನು.
+
+###### Kurubanu nūrāru kurigaḷannu sākiddanu.
+
+note:
+
+##### 1. The shepherd had reared hundreds of sheep.
+
+* **ಕುರುಬನು** (Kurubanu) – shepherd
+* **ನೂರಾರು** (Nūrāru) – hundreds of
+* **ಕುರಿಗಳನ್ನು** (Kurigaḷannu) – sheep
+* **ಸಾಕಿದ್ದನು** (Sākiddanu) – had reared / kept
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+ಕುರುಬನು ನೂರಾರು ಕುರಿಗಳನ್ನು ಸಾಕಿದ್ದನು.
+
+### ಸರಿ
+
+note:
+
+* **ಸರಿ** (Sari) – right / correct
+
+--
+
+###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
+
+### ೨. ತೋಳನಿಗೆ ಹುಲಿಯು ತಿಂದು ಬಿಟ್ಟಿದ್ದ ಕುರಿಯ ಚರ್ಮವು ಸಿಕ್ಕಿತು.
+
+###### Tōḷanige huliyu tindu biṭṭidda kuriya charmavu sikkitu.
+
+note:
+
+##### 2. The wolf found the sheepskin left over by the tiger after eating.
+
+* **ತೋಳನಿಗೆ** (Tōḷanige) – to the wolf
+* **ಹುಲಿಯು** (Huliyu) – the tiger
+* **ತಿಂದು ಬಿಟ್ಟಿದ್ದ** (Tindu biṭṭidda) – had eaten and left
+* **ಕುರಿಯ** (Kuriya) – sheep's
+* **ಚರ್ಮವು** (Charmavu) – skin
+* **ಸಿಕ್ಕಿತು** (Sikkitu) – was found / got
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+ತೋಳನಿಗೆ ಹುಲಿಯು ತಿಂದು ಬಿಟ್ಟಿದ್ದ ಕುರಿಯ ಚರ್ಮವು ಸಿಕ್ಕಿತು.
+
+### ಸರಿ
+
+note:
+
+* **ಸರಿ** (Sari) – right / correct
+
+--
+
+###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
+
+### ೩. ಕುರುಬನ ಮನೆಗೆ ಆತನ ಬಂಧುಗಳು ಬರಲಿಲ್ಲ.
+
+###### Kurubana manege ātana bandhugaḷu baralilla.
+
+note:
+
+##### 3. His relatives did not come to the shepherd's house.
+
+* **ಕುರುಬನ** (Kurubana) – shepherd's
+* **ಮನೆಗೆ** (Manege) – to house
+* **ಆತನ** (Ātana) – his
+* **ಬಂಧುಗಳು** (Bandhugaḷu) – relatives
+* **ಬರಲಿಲ್ಲ** (Baralilla) – did not come
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+ಕುರುಬನ ಮನೆಗೆ ಆತನ ಬಂಧುಗಳು ಬರಲಿಲ್ಲ.
+
+### ತಪ್ಪು
+
+note:
+
+* **ತಪ್ಪು** (Tappu) – wrong
+
+--
+
+###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
+
+### ೪. ತೋಳವು ತನ್ನ ದುರಾಸೆಯಿಂದಾಗಿ ಪ್ರಾಣ ಕಳೆದುಕೊಳ್ಳಲಿಲ್ಲ.
+
+###### Tōḷavu tanna durāseyindāgi prāṇa kaḷedukoḷḷalilla.
+
+note:
+
+##### 4. The wolf did not lose its life due to its greed.
+
+* **ತೋಳವು** (Tōḷavu) – the wolf
+* **ತನ್ನ** (Tanna) – its
+* **ದುರಾಸೆಯಿಂದಾಗಿ** (Durāseyindāgi) – because of greed
+* **ಪ್ರಾಣ** (Prāṇa) – life
+* **ಕಳೆದುಕೊಳ್ಳಲಿಲ್ಲ** (Kaḷedukoḷḷalilla) – did not lose
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+ತೋಳವು ತನ್ನ ದುರಾಸೆಯಿಂದಾಗಿ ಪ್ರಾಣ ಕಳೆದುಕೊಳ್ಳಲಿಲ್ಲ.
+
+### ತಪ್ಪು
+
+note:
+
+* **ತಪ್ಪು** (Tappu) – wrong
+
+---
+<!-- .slide: data-background-gradient="linear-gradient(to right, #ec4899, #ef4444, #eab308)" -->
+## ದುರಾಸೆ 
+
+Durāse
+
+༻༺
+
+### Passage Reading
+
+Not for Exam: The following passages are for understanding.
+
+
+note:
+
+## Extras
+The following passages are for understanding.
+#### Not for Exam
+
+--
+
+###### ದುರಾಸೆ
+
+### ಕಾಡಿನ ಪಕ್ಕದಲ್ಲಿ ಒಂದು ಊರು ಇತ್ತು.
+
+###### Beside the forest, there was a village.
+
+note:
+
+##### Kāḍina pakkadalli ondu ūru ittu.
+
+* **ಕಾಡಿನ** (Kāḍina) – forest's
+* **ಪಕ್ಕದಲ್ಲಿ** (Pakkadalli) – beside / next to
+* **ಒಂದು** (Ondu) – one / a
+* **ಊರು** (Ūru) – village / town
+* **ಇತ್ತು** (Ittu) – was / existed
+
+--
+
+###### ದುರಾಸೆ
+
+### ಅಲ್ಲಿ ಕುರುಬನೊಬ್ಬ ನೂರಾರು ಕುರಿಗಳನ್ನು ಸಾಕಿಕೊಂಡು ವಾಸಿಸುತ್ತಿದ್ದನು.
+
+###### There, a shepherd lived rearing hundreds of sheep.
+
+note:
+
+##### Alli kurubanobba nūrāru kurigaḷannu sākikkoṇḍu vāsisuttiddanu.
+
+* **ಅಲ್ಲಿ** (Alli) – there
+* **ಕುರುಬನೊಬ್ಬ** (Kurubanobba) – a shepherd
+* **ನೂರಾರು** (Nūrāru) – hundreds of
+* **ಕುರಿಗಳನ್ನು** (Kurigaḷannu) – sheep (plural, object)
+* **ಸಾಕಿಕೊಂಡು** (Sākikkoṇḍu) – rearing / taking care of
+* **ವಾಸಿಸುತ್ತಿದ್ದನು** (Vāsisuttiddanu) – was living
+
+--
+
+###### ದುರಾಸೆ
+
+### ಕಾಡುಪ್ರಾಣಿಗಳಿಂದ ಕುರಿಗಳು ಬಲಿಯಾಗದಂತೆ ಕಾಪಾಡುತ್ತಿದ್ದನು.
+
+###### He was protecting the sheep from becoming victims to wild animals.
+
+note:
+
+##### Kāḍuprāṇigaḷinda kurigaḷu baliyāgadante kāpāḍuttiddanu.
+
+* **ಕಾಡುಪ್ರಾಣಿಗಳಿಂದ** (Kāḍuprāṇigaḷinda) – from wild animals
+* **ಕುರಿಗಳು** (Kurigaḷu) – sheep
+* **ಬಲಿಯಾಗದಂತೆ** (Baliyāgadante) – so as not to become victims
+* **ಕಾಪಾಡುತ್ತಿದ್ದನು** (Kāpāḍuttiddanu) – was protecting
+
+--
+
+###### ದುರಾಸೆ
+
+### ಒಮ್ಮೆ ತೋಳವೊಂದು ಕುರಿಗಳನ್ನು ನೋಡಿತು.
+
+###### Once, a wolf saw the sheep.
+
+note:
+
+##### Omme tōḷavondu kurigaḷannu nōḍitu.
+
+* **ಒಮ್ಮೆ** (Omme) – once
+* **ತೋಳವೊಂದು** (Tōḷavondu) – a wolf
+* **ಕುರಿಗಳನ್ನು** (Kurigaḷannu) – sheep (plural, object)
+* **ನೋಡಿತು** (Nōḍitu) – saw
+
+--
+
+###### ದುರಾಸೆ
+
+### ಹೇಗಾದರೂ ಮಾಡಿ ಕುರಿಯ ರುಚಿ ನೋಡಬೇಕೆಂದು ಬಯಸುತ್ತಿತ್ತು.
+
+###### It desired to somehow taste the sheep.
+
+note:
+
+##### Hēgādarū māḍi kuriya ruci nōḍabēkendu bayasuttittu.
+
+* **ಹೇಗಾದರೂ ಮಾಡಿ** (Hēgādarū māḍi) – somehow or other
+* **ಕುರಿಯ** (Kuriya) – sheep's
+* **ರುಚಿ** (Ruci) – taste
+* **ನೋಡಬೇಕೆಂದು** (Nōḍabēkendu) – wanting to taste/try
+* **ಬಯಸುತ್ತಿತ್ತು** (Bayasuttittu) – was wishing / desiring
+
+--
+
+###### ದುರಾಸೆ
+
+### ಒಂದು ದಿನ ತೋಳನಿಗೆ ಹುಲಿಯು ತಿಂದು ಬಿಟ್ಟಿದ್ದ ಕುರಿಯ ಚರ್ಮವು ಸಿಕ್ಕಿತು.
+
+###### One day, the wolf found the skin of a sheep that a tiger had eaten.
+
+note:
+
+##### Ondu dina tōḷanige huliyu tindu biṭṭidda kuriya carmavu sikkitu.
+
+* **ಒಂದು** (Ondu) – one
+* **ದಿನ** (Dina) – day
+* **ತೋಳನಿಗೆ** (Tōḷanige) – to the wolf
+* **ಹುಲಿಯು** (Huliyu) – tiger
+* **ತಿಂದು ಬಿಟ್ಟಿದ್ದ** (Tindu biṭṭidda) – had eaten up
+* **ಕುರಿಯ** (Kuriya) – sheep's
+* **ಚರ್ಮವು** (Carmavu) – skin / hide
+* **ಸಿಕ್ಕಿತು** (Sikkitu) – was found / obtained
+
+--
+
+###### ದುರಾಸೆ
+
+### ಆಗ ತೋಳನಿಗೆ ಉಪಾಯವೊಂದು ಹೊಳೆಯಿತು.
+
+###### Then an idea struck the wolf.
+
+note:
+
+##### Āga tōḷanige upāyavondu hoḷeyitu.
+
+* **ಆಗ** (Āga) – then
+* **ತೋಳನಿಗೆ** (Tōḷanige) – to the wolf
+* **ಉಪಾಯವೊಂದು** (Upāyavondu) – an idea / plan
+* **ಹೊಳೆಯಿತು** (Hoḷeyitu) – flashed / struck
+
+--
+
+###### ದುರಾಸೆ
+
+### ಪ್ರತಿದಿನ ಒಂದೊಂದು ಕುರಿಯನ್ನು ತಿಂದು ಹಾಯಾಗಿ ಇರಬಹುದೆಂದು ಯೋಚಿಸಿತು.
+
+###### It thought that it could comfortably eat one sheep every day.
+
+note:
+
+##### Pratidina ondondu kuriyannu tindu hāyāgi irabahudendu yōchisitu.
+
+* **ಪ್ರತಿದಿನ** (Pratidina) – every day
+* **ಒಂದೊಂದು** (Ondondu) – one by one / each
+* **ಕುರಿಯನ್ನು** (Kuriyannu) – sheep (object)
+* **ತಿಂದು** (Tindu) – having eaten / eating
+* **ಹಾಯಾಗಿ** (Hāyāgi) – comfortably / peacefully
+* **ಇರಬಹುದೆಂದು** (Irabahudendu) – thinking that it could remain/be
+* **ಯೋಚಿಸಿತು** (Yōchisitu) – thought
+
+--
+
+###### ದುರಾಸೆ
+
+### ಕುರಿಯ ಚರ್ಮವನ್ನು ಧರಿಸಿಕೊಂಡು ಕುರಿದೊಡ್ಡಿಯನ್ಮು ಸೇರಿಕೊಂಡಿತು.
+
+###### Wearing the sheep skin, it entered the sheepfold.
+
+note:
+
+##### Kuriya carmavannu dharisikoṇḍu kuridoḍḍiyannu sērikoṇḍitu.
+
+* **ಕುರಿಯ** (Kuriya) – sheep's
+* **ಚರ್ಮವನ್ನು** (Carmavannu) – skin / hide (object)
+* **ಧರಿಸಿಕೊಂಡು** (Dharisikoṇḍu) – wearing / donning
+* **ಕುರಿದೊಡ್ಡಿಯನ್ನು** (Kuridoḍḍiyannu) – sheepfold / pen (object)
+* **ಸೇರಿಕೊಂಡಿತು** (Sērikoṇḍitu) – entered / joined
+
+--
+
+###### ದುರಾಸೆ
+
+### ಅಂದು ರಾತ್ರಿ ಕುರುಬನ ಮನೆಗೆ ಆತನ ಬಂಧುಗಳು ಬಂದರು.
+
+###### That night, the shepherd's relatives came to his house.
+
+note:
+
+##### Andu rātri kurubana manege ātana bandhugaḷu bandaru.
+
+* **ಅಂದು** (Andu) – that
+* **ರಾತ್ರಿ** (Rātri) – night
+* **ಕುರುಬನ** (Kurubana) – shepherd's
+* **ಮನೆಗೆ** (Manege) – to the house
+* **ಆತನ** (Ātana) – his
+* **ಬಂಧುಗಳು** (Bandhugaḷu) – relatives
+* **ಬಂದರು** (Bandaru) – came
+
+--
+
+###### ದುರಾಸೆ
+
+### ಭರ್ಜರಿ ಔತಣಕ್ಕಾಗಿ ಕುರುಬನು ಕೊಬ್ಬಿದ ಕುರಿಯೊಂದನ್ನು ತರಲು ಆಳಿಗೆ ಹೇಳಿದನು.
+
+###### For a grand feast, the shepherd told the servant to bring a fattened sheep.
+
+note:
+
+##### Bharjari autaṇakkāgi kurubanu kobbida kuriyondannu taralu āḷige hēḷidanu.
+
+* **ಭರ್ಜರಿ** (Bharjari) – grand / lavish
+* **ಔತಣಕ್ಕಾಗಿ** (Autaṇakkāgi) – for the feast
+* **ಕುರುಬನು** (Kurubanu) – the shepherd
+* **ಕೊಬ್ಬಿದ** (Kobbida) – fat / plump
+* **ಕುರಿಯೊಂದನ್ನು** (Kuriyondannu) – a sheep (object)
+* **ತರಲು** (Taralu) – to bring
+* **ಆಳಿಗೆ** (Āḷige) – to the servant
+* **ಹೇಳಿದನು** (Hēḷidanu) – told
+
+--
+
+###### ದುರಾಸೆ
+
+### ಆಳು ಕತ್ತಲೆಯಲ್ಲಿ ಕುರಿ ವೇಷದಲ್ಲಿದ್ದ ತೋಳನ್ನೇ ಹಿಡಿದು ತಂದು ಕತ್ತರಿಸಿದನು.
+
+###### In the dark, the servant caught the wolf disguised as a sheep, brought it, and slaughtered it.
+
+note:
+
+##### Āḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu kattarisidanu.
+
+* **ಆಳು** (Āḷu) – servant
+* **ಕತ್ತಲೆಯಲ್ಲಿ** (Kattaleyalli) – in the darkness
+* **ಕುರಿ** (Kuri) – sheep
+* **ವೇಷದಲ್ಲಿದ್ದ** (Vēṣadallidda) – disguised in / wearing the garb
+* **ತೋಳನ್ನೇ** (Tōḷannē) – the wolf itself (object)
+* **ಹಿಡಿದು** (Hiḍidu) – holding / catching
+* **ತಂದು** (Tandu) – having brought
+* **ಕತ್ತರಿಸಿದನು** (Kattarisidanu) – cut / slaughtered
+
+--
+
+###### ದುರಾಸೆ
+
+### ತೋಳವು ದುರಾಸೆಯಿಂದ ಪ್ರಾಣವನ್ನೇ ಕಳೆದುಕೊಂಡಿತು.
+
+###### The wolf lost its very life due to greed.
+
+note:
+
+##### Tōḷavu durāseyinda prāṇavannē kaḷedukoṇḍitu.
+
+* **ತೋಳವು** (Tōḷavu) – wolf
+* **ದುರಾಸೆಯಿಂದ** (Durāseyinda) – due to greed
+* **ಪ್ರಾಣವನ್ನೇ** (Prāṇavannē) – life itself
+* **ಕಳೆದುಕೊಂಡಿತು** (Kaḷedukoṇḍitu) – lost
+
+--
+
+###### ದುರಾಸೆ
+
+### "ಯತ್ನ ಸಾಲಿರಲು ಜಯ ಬಾರದಿರಲಿ."
+
+###### "When efforts are sufficient, victory will not fail to come."
+
+note:
+
+##### "Yatna sāliralu jaya bāradirali."
+
+* **ಯತ್ನ** (Yatna) – effort / endeavor
+* **ಸಾಲಿರಲು** (Sāliralu) – if sufficient / adequate
+* **ಜಯ** (Jaya) – victory / success
+* **ಬಾರದಿರಲಿ** (Bāradirali) – let it not fail to arrive
+
+--
+
+###### ದುರಾಸೆ
+
+### “ಪ್ರಯತ್ನ ಸಾಗಲಿ ಜಂಭ ಬಾರದಿರಲಿ “
+
+###### “Let effort continue, let arrogance not arise.”
+
+note:
+
+##### “Prayatna sāgali jambha bāradirali “
+
+* **ಪ್ರಯತ್ನ** (Prayatna) – effort / attempt
+* **ಸಾಗಲಿ** (Sāgali) – let it go on / continue
+* **ಜಂಭ** (Jambha) – vanity / pride / arrogance
+* **ಬಾರದಿರಲಿ** (Bāradirali) – let it not come / enter
+
+
+---
+
 BELOW THIS POint
 --
 ### ಪದಗಳ ಅರ್ಥ
