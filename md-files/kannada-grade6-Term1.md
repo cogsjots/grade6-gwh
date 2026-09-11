@@ -1827,8 +1827,16 @@ note:
 
 ---
 
+## ಅಂತ್ಯ
+
+༻༺
+
+The End
+
+---
+
 #### Grade 6
-### Kannada ASL Lessons
+### Kannada ASL UT-1 Lessons
 
 #### Click [kannada-grade6-UT1.html](kannada-grade6-UT1.html)
 
