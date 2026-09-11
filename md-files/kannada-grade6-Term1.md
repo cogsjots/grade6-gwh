@@ -1439,1542 +1439,397 @@ note:
 * **ಜಂಭ** (Jambha) – vanity / pride / arrogance
 * **ಬಾರದಿರಲಿ** (Baaradirali) – let it not come / enter
 
+---
+
+## ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+༻༺
+
+#### Kannada Numbers
+note:
+#### Kannaḍa aṅki mattu padagaḷu
+
+--
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+
+|   |   |
+|---|---|
+| 0 | ೦ |
+|1|೧|
+|2|೨|
+|3|೩|
+|4|೪|
+|5|೫|
+
+note:
+
+### Kannaḍa aṅki mattu padagaḷu
+#### Kannada Numbers and Words
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+|   |   |   |   |
+|---|---|---|---|
+| 0 | ೦ | ಸೊನ್ನೆ | Sonne |
+|1|೧|ಒಂದು|Ondu|
+|2|೨|ಎರಡು|Eraḍu|
+|3|೩|ಮೂರು|Mūru|
+|4|೪|ನಾಲ್ಕು|Nālku|
+|5|೫|ಐದು|Aidhu|
+
+note:
+
+--
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+|   |   |
+|---|---|
+|6|೬|
+|7|೭|
+|8|೮|
+|9|೯|
+|10|೧೦|
+
+
+note:
+
+### Kannaḍa aṅki mattu padagaḷu
+#### Kannada Numbers and Words
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+|   |   |   |   |
+|---|---|---|---|
+|6|೬|ಆರು|Āru|
+|7|೭|ಏಳು|Ēḷu|
+|8|೮|ಎಂಟು|Enṭu|
+|9|೯|ಒಂಬತ್ತು|Ōmbattu|
+|10|೧೦|ಹತ್ತು|Hattu|
+
+
+note:
+
+--
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+|   |   |
+|---|---|
+|11|೧೧|
+|12|೧೨|
+|13|೧೩|
+|14|೧೪|
+|15|೧೫|
+
+note:
+
+### Kannaḍa aṅki mattu padagaḷu
+#### Kannada Numbers and Words
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+|   |   |   |   |
+|---|---|---|---|
+|11|೧೧|ಹನ್ನೊಂದು|Hannondu|
+|12|೧೨|ಹನ್ನೆರಡು|Hanneradu|
+|13|೧೩|ಹದಿಮೂರು|Hadimūru|
+|14|೧೪|ಹದಿನಾಲ್ಕು|Hadinālku|
+|15|೧೫|ಹದಿನೈದು|Hadinaidhu|
+
+note:
+
+--
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+
+|   |   |
+|---|---|
+|16|೧೬|
+|17|೧೭|
+|18|೧೮|
+|19|೧೯|
+|20|೨೦|
+
+
+note:
+
+### Kannaḍa aṅki mattu padagaḷu
+#### Kannada Numbers and Words
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ಕನ್ನಡ ಅಂಕಿ ಮತ್ತು ಪದಗಳು
+
+|   |   |   |   |
+|---|---|---|---|
+|16|೧೬|ಹದಿನಾರು|Hadināru|
+|17|೧೭|ಹದಿನೇಳು|Hadinēḷu|
+|18|೧೮|ಹದಿನೆಂಟು|Hadineṇṭu|
+|19|೧೯|ಹತ್ತೊಂಬತ್ತು|Hattombattu|
+|20|೨೦|ಇಪ್ಪತ್ತು|Ippattu|
+
+note:
 
 ---
 
-BELOW THIS POint
+## ವಚನಗಳು 
+
+༻༺
+
+#### Singular and Plural
+
 --
-### ಪದಗಳ ಅರ್ಥ
+
+### ವಚನಗಳು - ಏಕ ವಚನ
 
 |  |  |
 | --- | --- |
-| ೧. | ಕಾಡು |
-| ೨. | ಹೊಂಡ |
-| ೩. | ಮಾರ್ಗ |
-| ೪. | ಆಕಾಶ |
-| ೫. | ಭಯ |
-| ೬. | ಪ್ರಯತ್ನ |
+|  | ಏಕ ವಚನ (Singular) |
+| ೧ | ಮರ |
+| ೨ | ಕಣ್ಣು |
+| ೩ | ನಾಯಿ |
+| ೪ | ಪುಸ್ತಕ |
+| ೫ | ಲೇಖನಿ |
 
-note:
-
-#### Padagaḷa artha
-
-Word Meanings
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಕಾಡು | Kaaḍu |
-| ೨. | ಹೊಂಡ | Hoṇḍa |
-| ೩. | ಮಾರ್ಗ | Maarga |
-| ೪. | ಆಕಾಶ | aakaaśa |
-| ೫. | ಭಯ | Bhaya |
-| ೬. | ಪ್ರಯತ್ನ | Prayatna |
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### ಪದಗಳ ಅರ್ಥ
-
-|  |  |  |
-| --- | --- | --- |
-| ೧. | ಕಾಡು | ವನ |
-| ೨. | ಹೊಂಡ | ಗುಂಡಿ |
-| ೩. | ಮಾರ್ಗ | ದಾರಿ |
-| ೪. | ಆಕಾಶ | ಆಗಸ |
-| ೫. | ಭಯ | ಹೆದರಿಕೆ |
-| ೬. | ಪ್ರಯತ್ನ | ಯತ್ನ |
+|  | ಏಕ ವಚನ (Singular) | ಬಹು ವಚನ (Plural) |
+| ೧ | ಮರ | ಮರಗಳು |
+| ೨ | ಕಣ್ಣು | ಕಣ್ಣುಗಳು |
+| ೩ | ನಾಯಿ | ನಾಯಿಗಳು |
+| ೪ | ಪುಸ್ತಕ | ಪುಸ್ತಕಗಳು |
+| ೫ | ಲೇಖನಿ | ಲೇಖನಿಗಳು |
 
 note:
 
-#### Padagaḷa artha
-
-Word Meanings
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| ೧. | Forest | ವನ | Vana | Jungle/Woods |
-| ೨. | Pit | ಗುಂಡಿ | Guṇḍi | Hole |
-| ೩. | Path/Way | ದಾರಿ | Daari | Road/Route |
-| ೪. | Sky | ಆಗಸ | aagasa | Sky |
-| ೫. | Fear | ಹೆದರಿಕೆ | Hedarike | Fright |
-| ೬. | Effort | ಯತ್ನ | Yatna | Attempt |
-
-
----
-
-## ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-### ಕೆಳಗಿನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿ
-
-༻༺
-
-Answer in one sentence
-
-note:
-### Ondu vaakyadalli uttarisiri
-###### Keḷagina praśnegaḷige ondu vaakyadalli uttarisi
-
---
-###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-
-### ೧. ಜಿಂಕೆಯು ಎಲ್ಲಿ ಓಡಿ ಬರುತ್ತಿತ್ತು?
-
-###### Jinkeyu elli ōḍi baruttittu?
-
-note:
-
-#### Where was the deer running?
-
-* ಜಿಂಕೆಯು (jinkeyu) – the deer
-* ಎಲ್ಲಿ (elli) – where
-* ಓಡಿ (ōḍi) – running
-* ಬರುತ್ತಿತ್ತು (baruttittu) – was coming / coming towards
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-೧. ಜಿಂಕೆಯು ಎಲ್ಲಿ ಓಡಿ ಬರುತ್ತಿತ್ತು?
-
-### ಜಿಂಕೆಯು <u>ಕಾಡಿನಲ್ಲಿ</u><!-- .element class="fragment highlight-blue" --> ಓಡಿ ಬರುತ್ತಿತ್ತು.
-
-note:
-
-##### Jinkeyu elli ōḍi baruttittu?
-Where was the deer running?
-##### Jinkeyu kaaḍinalli ōḍi baruttittu.
-The deer was running in the forest.
-
-* ಜಿಂಕೆಯು (jinkeyu) – the deer
-* ಕಾಡಿನಲ್ಲಿ (kaaḍinalli) – in the forest
-* ಓಡಿ (ōḍi) – running
-* ಬರುತ್ತಿತ್ತು (baruttittu) – was coming / coming towards
+|  |  |  |  |
+| --- | --- | --- | --- |
+| ೧ | ಮರ | mara | tree/trees |
+| ೨ | ಕಣ್ಣು | kaṇṇu | eye/eyes |
+| ೩ | ನಾಯಿ | nāyi | dog/dogs |
+| ೪ | ಪುಸ್ತಕ | pustaka | book/books |
+| ೫ | ಲೇಖನಿ | lēkhani | pen/pens |
 
 --
 
-###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-
-### ೨. ಜಿಂಕೆಯು ಎಲ್ಲಿ ಬಿದ್ದಿತು?
-
-###### Jinkeyu elli bidditu?
-
-note:
-
-#### Where did the deer fall?
-
-* ಜಿಂಕೆಯು (jinkeyu) – the deer
-* ಎಲ್ಲಿ (elli) – where
-* ಬಿದ್ದಿತು (bidditu) – fell
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-೨. ಜಿಂಕೆಯು ಎಲ್ಲಿ ಬಿದ್ದಿತು?
-
-### ಜಿಂಕೆಯು <u>ಒಂದು ದೊಡ್ಡ ಹೊಂಡದಲ್ಲಿ</u><!-- .element class="fragment highlight-blue" --> ಬಿದ್ದಿತು.
-
-note:
-
-##### Jinkeyu elli bidditu?
-
-Where did the deer fall?
-
-##### Jinkeyu ondu doḍḍa hoṇḍadalli bidditu.
-
-The deer fell into a big pit.
-
-* ಒಂದು (ondu) – a / one
-* ದೊಡ್ಡ (doḍḍa) – big
-* ಹೊಂಡದಲ್ಲಿ (hoṇḍadalli) – in the pit
-* ಬಿದ್ದಿತು (bidditu) – fell
-
---
-
-###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-
-### ೩. ಆನೆಯು ಜಿಂಕೆಯನ್ನು ಏನೆಂದು ಕೇಳಿತು?
-
-###### aaneyu jinkeyannu ēnendu kēḷitu?
-
-note:
-
-#### What did the elephant ask the deer?
-
-* ಆನೆಯು (aaneyu) – the elephant
-* ಜಿಂಕೆಯನ್ನು (jinkeyannu) – to the deer
-* ಏನೆಂದು (ēnendu) – what
-* ಕೇಳಿತು (kēḷitu) – asked
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-೩. ಆನೆಯು ಜಿಂಕೆಯನ್ನು ಏನೆಂದು ಕೇಳಿತು?
-
-### ಆನೆಯು “ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ?” ಎಂದು ಕೇಳಿತು.
-
-note:
-
-##### aaneyu jinkeyannu ēnendu kēḷitu?
-What did the elephant ask the deer?
-
-##### aaneyu “nīnu ēke hoṇḍadalliruve?” endu kēḷitu.
-The elephant asked, "Why are you in the pit?".
-
-* ನೀನು (nīnu) – you
-* ಏಕೆ (ēke) – why
-* ಹೊಂಡದಲ್ಲಿರುವೆ (hoṇḍadalliruve) – are in the pit
-* ಎಂದು (endu) – thus / saying
-* ಕೇಳಿತು (kēḷitu) – asked
-
---
-
-###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-
-### ೪. ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಹೇಗೆ ಪಾರಾಯಿತು?
-
-###### Apayadallidda jinke hēge paaraayitu?
-
-note:
-
-#### How did the deer in danger escape?
-
-* ಅಪಾಯದಲ್ಲಿದ್ದ (apayadallidda) – that which was in danger
-* ಜಿಂಕೆ (jinke) – deer
-* ಹೇಗೆ (hēge) – how
-* ಪಾರಾಯಿತು (paaraayitu) – escaped
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-೪. ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಹೇಗೆ ಪಾರಾಯಿತು?
-### ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಉಪಾಯದಿಂದ ಪಾರಾಯಿತು.
-
-note:
-
-##### Apayadallidda jinke hēge paaraayitu?
-How did the deer in danger escape?
-##### Apayadallidda jinke upaayadinda paaraayitu.
-The deer in danger escaped using a clever trick.
-
-* ಉಪಾಯದಿಂದ (upaayadinda) – with a plan / cleverly
-* ಪಾರಾಯಿತು (paaraayitu) – escaped
-
---
-###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-### ೫. ಜಿಂಕೆ ಮತ್ತು ಆನೆ ಕಥೆಯ ನೀತಿ ಏನು?
-
-###### Jinke mattu aane katheya nīti ēnu?
-
-note:
-
-#### What is the moral of the story of the deer and the elephant?
-
-* ಜಿಂಕೆ (jinke) – deer
-* ಮತ್ತು (mattu) – and
-* ಆನೆ (aane) – elephant
-* ಕಥೆಯ (katheya) – of the story
-* ನೀತಿ (nīti) – moral
-* ಏನು (ēnu) – what
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-೫. ಜಿಂಕೆ ಮತ್ತು ಆನೆ ಕಥೆಯ ನೀತಿ ಏನು?
-### ಅಪಾಯ ಬಂದಾಗ ಉಪಾಯದಿಂದ ಯೋಚಿಸು.
-
-note:
-
-##### Jinke mattu aane katheya nīti ēnu?
-
-What is the moral of the story of the deer and the elephant?
-
-##### Apaaya bandaaga upaayadinda yōchisu.
-
-When danger comes, think cleverly.
-
-* ಅಪಾಯ (apaaya) – danger
-* ಬಂದಾಗ (bandaaga) – when it comes
-* ಉಪಾಯದಿಂದ (upaayadinda) – with a plan / cleverly
-* ಯೋಚಿಸು (yōchisu) – think
-
---
-
-###### ಒಂದು ವಾಕ್ಯದಲ್ಲಿ ಉತ್ತರಿಸಿರಿ
-
-### ೬. ಹೊಂಡದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಆನೆಗೆ ಏನೆಂದು ಹೇಳಿತು?
-
-###### Hoṇḍadallidda jinke aanege ēnendu hēḷitu?
-
-note:
-
-#### What did the deer in the pit tell the elephant?
-
-* ಹೊಂಡದಲ್ಲಿದ್ದ (hoṇḍadallidda) – that which was in the pit
-* ಜಿಂಕೆ (jinke) – deer
-* ಆನೆಗೆ (aanege) – to the elephant
-* ಏನೆಂದು (ēnendu) – what
-* ಹೇಳಿತು (hēḷitu) – said
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-೬. ಹೊಂಡದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಆನೆಗೆ ಏನೆಂದು ಹೇಳಿತು?
-
-### ಜಿಂಕೆಯು ಆನೆಗೆ "ಆಕಾಶವು ಕೆಳಗೆ ಬೀಳುವುದಂತೆ! ಆಗ ನಾವೆಲ್ಲಾ ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ. ಅದರಿಂದ ಪಾರಾಗಲು ನಾನು ಹೊಂಡದಲ್ಲಿ ಕುಳಿತಿದ್ದೇನೆ" ಎಂದು ಹೇಳಿತು.
-
-note:
-
-##### Hoṇḍadallidda jinke aanege ēnendu hēḷitu?
-
-What did the deer in the pit tell the elephant?
-
-##### Jinkeyu aanege "aakaaśavu keḷage bīḷuvudante! aaga naavellaa jajji hōguttēve. Adarinda paaraagalu naanu hoṇḍadalli kuḷitiddēne" endu hēḷitu.
-
-The deer told the elephant, "Apparently the sky is falling down! Then we will all get crushed. To escape from that, I am sitting in the pit."
-
-* ಆಕಾಶವು (aakaaśavu) – the sky
-* ಕೆಳಗೆ (keḷage) – down
-* ಬೀಳುವುದಂತೆ (bīḷuvudante) – apparently falling
-* ಆಗ (aaga) – then
-* ನಾವೆಲ್ಲಾ (naavellaa) – all of us
-* ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ (jajji hōguttēve) – will get crushed
-* ಅದರಿಂದ (adarinda) – from that
-* ಪಾರಾಗಲು (paaraagalu) – to escape
-* ನಾನು (naanu) – I
-* ಹೊಂಡದಲ್ಲಿ (hoṇḍadalli) – in the pit
-* ಕುಳಿತಿದ್ದೇನೆ (kuḷitiddēne) – am sitting
-
----
-## ಯಾರು ಯಾರಿಗೆ ಹೇಳಿದರು
-
-༻༺
-
-Who said what to whom??
-
-note:
-### Yaaru yaarige hēḷidaru
-
-* **ಯಾರು** (Yaaru) – who
-* **ಯಾರಿಗೆ** (Yaarige) – to whom
-* **ಹೇಳಿದರು** (Hēḷidaru) – said
-
---
-
-###### ಯಾರು ಯಾರಿಗೆ ಹೇಳಿದರು
-
-### ೧. “ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ?”
-
-###### Nīnu ēke honḍadalliruve?
-
-note:
-
-##### Why are you in the pit?
-
-* **ನೀನು** (Nīnu) – you
-* **ಏಕೆ** (Ēke) – why
-* **ಹೊಂಡದಲ್ಲಿರುವೆ** (Honḍadalliruve) – are in the pit
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### <span class="text-ascent">ಯಾರು ಹೇಳಿದರು?</span> ಆನೆ ಕೇಳಿತು.
-
-### <span class="text-ascent">ಯಾರಿಗೆ ಹೇಳಿದರು?</span> ಜಿಂಕೆಗೆ ಕೇಳಿತು.
-
-note:
-
-##### Yaaru hēḷidaru? aane kēḷitu.
-
-Who said? Elephant asked.
-
-##### Yaarige hēḷidaru? Jiṅkege kēḷitu.
-
-Said to whom? Asked to deer.
-
-* **ಯಾರು** (Yaaru) – who
-* **ಯಾರಿಗೆ** (Yaarige) – to whom
-* **ಹೇಳಿದರು** (Hēḷidaru) – said
-* **ಆನೆ** (aane) – elephant
-* **ಜಿಂಕೆಗೆ** (Jiṅkege) – to the deer
-* **ಕೇಳಿತು** (Kēḷitu) – asked
-
---
-
-###### ಯಾರು ಯಾರಿಗೆ ಹೇಳಿದರು
-
-### ೨. “ಆಕಾಶವು ಕೆಳಗೆ ಬೀಳುವುದಂತೆ”
-
-###### aakaaśavu keḷage bīḷuvudante?
-
-note:
-
-##### They say the sky is falling down
-
-* **ಆಕಾಶವು** (aakaaśavu) – sky
-* **ಕೆಳಗೆ** (Keḷage) – down
-* **ಬೀಳುವುದಂತೆ** (Bīḷuvudante) – it seems it is falling / they say it falls
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### <span class="text-ascent">ಯಾರು ಹೇಳಿದರು?</span> ಜಿಂಕೆ ಹೇಳಿತು.
-
-### <span class="text-ascent">ಯಾರಿಗೆ ಹೇಳಿದರು?</span> ಆನೆಗೆ ಹೇಳಿತು.
-
-note:
-
-##### Yaaru hēḷidaru? Jiṅke hēḷitu.
-Who said? Deer said.
-
-##### Yaarige hēḷidaru? aanege hēḷitu.
-Said to whom? Said to elephant.
-
-* **ಯಾರು** (Yaaru) – who
-* **ಯಾರಿಗೆ** (Yaarige) – to whom
-* **ಹೇಳಿದರು** (Hēḷidaru) – said
-* **ಜಿಂಕೆ** (Jiṅke) – deer
-* **ಆನೆಗೆ** (aanege) – to the elephant
-* **ಹೇಳಿತು** (Hēḷitu) – said
-
-
---
-
-###### ಯಾರು ಯಾರಿಗೆ ಹೇಳಿದರು
-
-### ೩. “ಆಗ ನಾವೆಲ್ಲಾ ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ”
-
-###### aaga naavellaa jajji hōguttēve
-
-note:
-
-##### Then we will all get crushed
-
-* **ಆಗ** (aaga) – then
-* **ನಾವೆಲ್ಲಾ** (Naavellaa) – we all
-* **ಜಜ್ಜಿ** (Jajji) – crushed
-* **ಹೋಗುತ್ತೇವೆ** (Hōguttēve) – we will go / we will become
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### ಯಾರು ಹೇಳಿದರು? ಜಿಂಕೆ ಹೇಳಿತು.
-
-### ಯಾರಿಗೆ ಹೇಳಿದರು? ಆನೆಗೆ ಹೇಳಿತು.
-
-note:
-
-##### Yaaru hēḷidaru? Jiṅke hēḷitu.
-
-Who said? Deer said.
-
-##### Yaarige hēḷidaru? aanege hēḷitu.
-
-Said to whom? Said to elephant.
-
-* **ಯಾರು** (Yaaru) – who
-* **ಯಾರಿಗೆ** (Yaarige) – to whom
-* **ಹೇಳಿದರು** (Hēḷidaru) – said
-* **ಜಿಂಕೆ** (Jiṅke) – deer
-* **ಆನೆಗೆ** (aanege) – to the elephant
-* **ಹೇಳಿತು** (Hēḷitu) – said
-
-
----
-
-## ಕೆಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿನ ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
-
-༻༺
-#### Identify Right / Wrong in the following sentences
-
-note:
-#### Keḷagina vaakyagaḷallina sari / tappugaḷannu gurutisi
-
-* **ಕೆಳಗಿನ** (Keḷagina) – In the following
-* **ವಾಕ್ಯಗಳಲ್ಲಿನ** (vaakyagaḷallina) – sentences
-* **ಸರಿ** (sari) – Right / True
-* **ತಪ್ಪುಗಳನ್ನು** (tappugaḷannu) – Wrongs / Mistakes
-* **ಗುರುತಿಸಿ** (gurutisi) – Identify
-
---
-
-###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
-
-### ೧. ಒಂದು ಊರಿನಲ್ಲಿ ಜಿಂಕೆಯು ಓಡಿ ಬರುತ್ತಿತ್ತು.
-
-###### Ondu ūrinalli jiṅkeyu ōḍi baruttittu.
-
-note:
-
-##### 1. A deer was running in a village.
-
-* **ಒಂದು** (Ondu) – one / a
-* **ಊರಿನಲ್ಲಿ** (Ūrinalli) – in a village
-* **ಜಿಂಕೆಯು** (Jiṅkeyu) – the deer
-* **ಓಡಿ ಬರುತ್ತಿತ್ತು** (Ōḍi baruttittu) – was running (towards)
-
---
-<!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-ಒಂದು ಊರಿನಲ್ಲಿ ಜಿಂಕೆಯು ಓಡಿ ಬರುತ್ತಿತ್ತು.
-
-### ತಪ್ಪು
-
-note:
-
-* **ತಪ್ಪು** (Tappu) – wrong
-
---
-
-###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
-
-### ೨. ಜಿಂಕೆಗೆ ಹೊಂಡದಿಂದ ಹೊರಬರಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
-
-###### Jiṅkege hoṇḍadinda horabaralu saadhyavaagalilla.
-
-note:
-
-##### 2. The deer was not able to come out of the pit.
-
-* **ಜಿಂಕೆಗೆ** (Jiṅkege) – to the deer
-* **ಹೊಂಡದಿಂದ** (Hoṇḍadinda) – from the pit
-* **ಹೊರಬರಲು** (Horabaralu) – to come out
-* **ಸಾಧ್ಯವಾಗಲಿಲ್ಲ** (Saadhyavaagalilla) – was not possible
-
---
-<!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-ಜಿಂಕೆಗೆ ಹೊಂಡದಿಂದ ಹೊರಬರಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
-
-### ಸರಿ
-
-note:
-
-* **ಸರಿ** (Sari) – right / correct
-
---
-
-###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
-
-### ೩. ಆನೆಯು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಮಾತನಾಡಿತು.
-
-###### aaneyu buddhivantikeyinda maatanaaḍitu.
-
-note:
-
-##### 3. The elephant spoke wisely.
-
-* **ಆನೆಯು** (aaneyu) – the elephant
-* **ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ** (Buddhivantikeyinda) – with wisdom / wisely
-* **ಮಾತನಾಡಿತು** (Maatanaaḍitu) – spoke
-
---
-<!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-ಆನೆಯು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಮಾತನಾಡಿತು.
-### ತಪ್ಪು
-
-note:
-
-* **ತಪ್ಪು** (Tappu) – wrong
-
---
-
-###### ಸರಿ / ತಪ್ಪುಗಳನ್ನು ಗುರುತಿಸಿ
-
-### ೪. ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಉಪಾಯದಿಂದ ಪಾರಾಗಲಿಲ್ಲ.
-
-###### Apayadallidda jiṅke upaayadinda paaraagalilla.
-
-note:
-
-##### 4. The deer which was in danger did not escape by a clever trick.
-
-* **ಅಪಾಯದಲ್ಲಿದ್ದ** (Apayadallidda) – which was in danger
-* **ಜಿಂಕೆ** (Jiṅke) – deer
-* **ಉಪಾಯದಿಂದ** (Upaayadinda) – by a plan / clever trick
-* **ಪಾರಾಗಲಿಲ್ಲ** (Paaraagalilla) – did not escape
-
---
-<!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಉಪಾಯದಿಂದ ಪಾರಾಗಲಿಲ್ಲ.
-
-### ತಪ್ಪು
-
-note:
-
-* **ತಪ್ಪು** (Tappu) – wrong
-
----
-## ಸಮಾನಾರ್ಥಕ  ಪದಗಳು
-ಸಮಾನಾರ್ಥಕ ಪದಗಳನ್ನು ಬರೆಯಿರಿ.
-
-༻༺
-
-#### Synonyms
-
-note:
-#### Samaanaarthaka padagaḷu
-Write the synonyms
-
-* **ಸಮಾನಾರ್ಥಕ** (samaanaarthaka) – Synonyms
-* **ಪದಗಳನ್ನು** (padagaḷannu) – Words
-* **ಬರೆಯಿರಿ** (bareyiri) – Write
-
---
-
-### ಸಮಾನಾರ್ಥಕ ಪದಗಳು
+### ವಚನಗಳು - ಏಕ ವಚನ
 
 |  |  |
 | --- | --- |
-| ೧. | ಆಕಾಶ |
-| ೨. | ಹೊಂಡ |
-| ೩. | ಭಯ |
-| ೪. | ಹತ್ತು |
+|  | ಏಕ ವಚನ (Singular) |
+| ೬ | ಹೂವು |
+| ೭ | ಪಕ್ಷಿ |
+| ೮ | ಶಿಕ್ಷಕ |
+| ೯ | ಬಾಲಕಿ |
+| ೧೦ | ಅವನು / ಅವಳು |
 
-note:
-
-#### Samaanaarthaka padagaḷu
-
-Synonyms
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಆಕಾಶ | aakaaśa |
-| ೨. | ಹೊಂಡ | Hoṇḍa |
-| ೩. | ಭಯ | Bhaya |
-| ೪. | ಹತ್ತು | Hattu |
-
---
-<!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### ಸಮಾನಾರ್ಥಕ ಪದಗಳು
-
-|  |  |  |
-| --- | --- | --- |
-| ೧. | ಆಕಾಶ | ಆಗಸ, ಗಗನ |
-| ೨. | ಹೊಂಡ | ಗುಂಡಿ, ಹಳ್ಳ |
-| ೩. | ಭಯ | ಹೆದರಿಕೆ, ಅಂಜಿಕೆ |
-| ೪. | ಹತ್ತು | ಏರು, ಹತ್ತುವುದು, ಅಡರು |
+|  | ಏಕ ವಚನ (Singular) | ಬಹು ವಚನ (Plural) |
+| ೬ | ಹೂವು | ಹೂವುಗಳು |
+| ೭ | ಪಕ್ಷಿ | ಪಕ್ಷಿಗಳು |
+| ೮ | ಶಿಕ್ಷಕ | ಶಿಕ್ಷಕರು |
+| ೯ | ಬಾಲಕಿ | ಬಾಲಕಿಯರು |
+| ೧೦ | ಅವನು / ಅವಳು | ಅವರು |
 
 note:
 
-#### Samaanaarthaka padagaḷu
-
-Synonyms
-
-|     |       |                      |                       |                      |
-| --- | ----- | -------------------- | --------------------- | -------------------- |
-| ೧.  | Sky   | ಆಗಸ, ಗಗನ             | aagasa, Gagana         | Sky, Space           |
-| ೨.  | Pit   | ಗುಂಡಿ, ಹಳ್ಳ          | Guṇḍi, Haḷḷa          | Hole, Ditch          |
-| ೩.  | Fear  | ಹೆದರಿಕೆ, ಅಂಜಿಕೆ      | Hedarike, Añjike      | Fright, Dread        |
-| ೪.  | Climb | ಏರು, ಹತ್ತುವುದು, ಅಡರು | Ēru, Hattuvudu, Aḍaru | Ascend, Mount, Scale |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| ೬ | ಹೂವು | hūvu | flower/flowers |
+| ೭ | ಪಕ್ಷಿ | pakṣi | bird/birds |
+| ೮ | ಶಿಕ್ಷಕ | śikṣaka | teacher/teachers |
+| ೯ | ಬಾಲಕಿ | bālaki | girl/girls |
+| ೧೦ | ಅವನು / ಅವಳು | avanu / avaḷu | he/she / they |
 
 --
 
-###### ಸಮಾನಾರ್ಥಕ ಪದಗಳು
-
-'ಕಾಡು' ಪದಕ್ಕೆ ಇರುವ ಇನ್ನಿತರೆ ಹೆಸರುಗಳು ವನ, ಅರಣ್ಯ, ಬನ .
-
-###### Other names for the word 'forest' are vana, aranya, bana.
-
-note:
-
-##### 'Kaaḍu' padakke iruva innitare hesarugaḷu vana, araṇya, bana.
-
-* **ಕಾಡು** (Kaaḍu) – forest
-* **ವನ** (Vana) – grove / forest
-* **ಅರಣ್ಯ** (Araṇya) – forest / jungle
-* **ಪದಕ್ಕೆ** (Padakke) – to the word
-* **ಇರುವ** (Iruva) – which are / existing
-* **ಇನ್ನಿತರೆ** (Innitare) – other / miscellaneous
-* **ಹೆಸರುಗಳು** (Hesarugaḷu) – names
-* **ಬನ** (Bana) – woodland / forest
-
-
----
-## ವಿರುದ್ಧಾರ್ಥಕ  ಪದಗಳು
-ವಿರುದ್ಧ ಪದಗಳನ್ನು ಬರೆಯಿರಿ
-
-༻༺
-
-#### Antonyms
-
-note:
-#### Virud'dhaarthaka padagaḷu
-
-Viruddha padagaḷannu bareyiri
-
-###### Write the opposite words
-
-* **ವಿರುದ್ಧ** (Viruddha) – Opposite
-* **ಪದಗಳನ್ನು** (padagaḷannu) – Words
-* **ಬರೆಯಿರಿ** (bareyiri) – Write
-
---
-
-### ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು
+### ವಚನಗಳು - ಏಕ ವಚನ
 
 |  |  |
 | --- | --- |
-| ೧. | ಮೇಲೆ |
-| ೨. | ಹತ್ತು |
-| ೩. | ಸಾಧ್ಯ |
-| ೪. | ಭಯ |
-| ೫. | ಬುದ್ಧಿವಂತ |
+|  | ಏಕ ವಚನ (Singular) |
+| ೧೧ | ಇದು |
+| ೧೨ | ಅದು |
 
-note:
-
-#### Virud'dhaarthaka padagaḷu
-
-Antonyms
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಮೇಲೆ | Mēle |
-| ೨. | ಹತ್ತು | Hattu |
-| ೩. | ಸಾಧ್ಯ | Saadhya |
-| ೪. | ಭಯ | Bhaya |
-| ೫. | ಬುದ್ಧಿವಂತ | Bud'dhivanta |
-
---
-<!-- .slide: data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು
-
-|  |  |  |
-| --- | --- | --- |
-| ೧. | ಮೇಲೆ | ಕೆಳಗೆ |
-| ೨. | ಹತ್ತು | ಇಳಿ |
-| ೩. | ಸಾಧ್ಯ | ಅಸಾಧ್ಯ |
-| ೪. | ಭಯ | ನಿರ್ಭಯ |
-| ೫. | ಬುದ್ಧಿವಂತ | ದಡ್ಡ |
+|  | ಏಕ ವಚನ (Singular) | ಬಹು ವಚನ (Plural) |
+| ೧೧ | ಇದು | ಇವು |
+| ೧೨ | ಅದು | ಅವು |
 
 note:
 
-#### Virud'dhaarthaka padagaḷu
+|  |  |  |  |
+| --- | --- | --- | --- |
+| ೧೧ | ಇದು | idu | this/these |
+| ೧೨ | ಅದು | adu | that/those |
 
-Antonyms
+---
 
-|     |          |        |          |            |
-| --- | -------- | ------ | -------- | ---------- |
-| ೧.  | Above/Up | ಕೆಳಗೆ  | Keḷage   | Below/Down |
-| ೨.  | Climb up | ಇಳಿ    | Iḷi      | Climb down |
-| ೩.  | Possible | ಅಸಾಧ್ಯ | Asaadhya  | Impossible |
-| ೪.  | Fear     | ನಿರ್ಭಯ | Nirbhaya | Fearless   |
-| ೫. | Intelligent | ದಡ್ಡ | Daḍḍa | Foolish/Stupid |
+## 🥦 ತರಕಾರಿಗಳು
+
+༻༺
+
+#### Vegetables
+
+note:
+
+#### Tarakārigaḷu
+
+* **ತರಕಾರಿಗಳು** (Tarakārigaḷu) – Vegetables
 
 --
 
-### ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು
+### ತರಕಾರಿಗಳು
 
 |  |  |
 | --- | --- |
-| ೧. | ಮೇಲೆ |
-| ೨. | ಸಾಧ್ಯ |
-| ೩. | ಭಯ |
-| ೪. | ಬುದ್ಧಿವಂತ |
+| 1 | Potato |
+| 2 | Capsicum |
+| 3 | Radish |
+| 4 | Ginger |
+| 5 | Carrot |
 
 note:
 
-#### Virud'dhaarthaka padagaḷu
+### Tarakārigaḷu
 
-Antonyms
-
-|  |  |  |
-| --- | --- | --- |
-| ೧. | ಮೇಲೆ | Mēle |
-| ೨. | ಸಾಧ್ಯ | Saadhya |
-| ೩. | ಭಯ | Bhaya |
-| ೪. | ಬುದ್ಧಿವಂತ | Bud'dhivanta |
+#### Vegetables
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
 
-### ವಿರುದ್ಧಾರ್ಥಕ ಪದಗಳು
+### ತರಕಾರಿಗಳು
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಮೇಲೆ | ಕೆಳಗೆ |
-| ೨. | ಸಾಧ್ಯ | ಅಸಾಧ್ಯ |
-| ೩. | ಭಯ | ನಿರ್ಭಯ |
-| ೪. | ಬುದ್ಧಿವಂತ | ದಡ್ಡ |
+| ೧ | Potato | ಆಲೂಗಡ್ಡೆ |
+| ೨ | Capsicum | ದೊಣ್ಣೆ ಮೆಣಸು |
+| ೩ | Radish | ಮೂಲಂಗಿ |
+| ೪ | Ginger | ಶುಂಠಿ |
+| ೫ | Carrot | ಗಜ್ಜರಿ |
 
 note:
 
-#### Virud'dhaarthaka padagaḷu
-
-Antonyms
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| ೧. | Above/Up | ಕೆಳಗೆ | Keḷage | Below/Down |
-| ೨. | Possible | ಅಸಾಧ್ಯ | Asaadhya | Impossible |
-| ೪. | Fear | ನಿರ್ಭಯ | Nirbhaya | Fearless |
-| ೪. | Intelligent | ದಡ್ಡ | Daḍḍa | Foolish/Stupid |
-
-
----
-## ಪದಗಳ ಅರ್ಥ
-
-༻༺
-
-#### Words Meaning
-
-note:
-
-#### Padagaḷa artha
-
-* **ಪದಗಳ** (Padagaḷa) – Words
-* **ಅರ್ಥ** (artha) – Meaning
+|  |  |  |
+| --- | --- | --- |
+| 1 | ಆಲೂಗಡ್ಡೆ | āloogaḍḍe |
+| 2 | ದೊಣ್ಣೆ ಮೆಣಸು | doṇṇe meṇasu |
+| 3 | ಮೂಲಂಗಿ | mūlaṅgi |
+| 4 | ಶುಂಠಿ | śuṇṭhi |
+| 5 | ಗಜ್ಜರಿ | gajjari |
 
 --
 
-### ಪದಗಳ ಅರ್ಥ
+### ತರಕಾರಿಗಳು
 
 |  |  |
 | --- | --- |
-| ೧. | ಕಾಡು |
-| ೨. | ಹೊಂಡ |
-| ೩. | ಮಾರ್ಗ |
-| ೪. | ಆಕಾಶ |
-| ೫. | ಭಯ |
-| ೬. | ಪ್ರಯತ್ನ |
+| 6 | Chilli |
+| 7 | Brinjal |
+| 8 | Mint |
+| 9 | Cucumber |
+| 10 | Curry leaves |
 
 note:
 
-#### Padagaḷa artha
+### Tarakārigaḷu
 
-Word Meanings
+#### Vegetables
+
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ತರಕಾರಿಗಳು
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಕಾಡು | Kaaḍu |
-| ೨. | ಹೊಂಡ | Hoṇḍa |
-| ೩. | ಮಾರ್ಗ | Maarga |
-| ೪. | ಆಕಾಶ | aakaaśa |
-| ೫. | ಭಯ | Bhaya |
-| ೬. | ಪ್ರಯತ್ನ | Prayatna |
+| ೬ | Chilli | ಮೆಣಸು |
+| ೭ | Brinjal | ಬದನೇಕಾಯಿ |
+| ೮ | Mint | ಪುದೀನ |
+| ೯ | Cucumber | ಸೌತೆಕಾಯಿ |
+| ೧೦ | Curry leaves | ಕರಿಬೇವು |
 
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-### ಪದಗಳ ಅರ್ಥ
+note:
 
 |  |  |  |
 | --- | --- | --- |
-| ೧. | ಕಾಡು | ವನ |
-| ೨. | ಹೊಂಡ | ಗುಂಡಿ |
-| ೩. | ಮಾರ್ಗ | ದಾರಿ |
-| ೪. | ಆಕಾಶ | ಆಗಸ |
-| ೫. | ಭಯ | ಹೆದರಿಕೆ |
-| ೬. | ಪ್ರಯತ್ನ | ಯತ್ನ |
+| 6 | ಮೆಣಸು | meṇasu |
+| 7 | ಬದನೇಕಾಯಿ | badanēkāyi |
+| 8 | ಪುದೀನ | pudīna |
+| 9 | ಸೌತೆಕಾಯಿ | sauthēkāyi |
+| 10 | ಕರಿಬೇವು | karibēvu |
+
+--
+
+### ತರಕಾರಿಗಳು
+
+|  |  |
+| --- | --- |
+| 11 | Ridge Gourd |
+| 12 | Garlic |
+| 13 | Lady fingers |
+| 14 | Tomato |
+| 15 | Onion |
 
 note:
 
-#### Padagaḷa artha
+### Tarakārigaḷu
 
-Word Meanings
+#### Vegetables
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| ೧. | Forest | ವನ | Vana | Jungle/Woods |
-| ೨. | Pit | ಗುಂಡಿ | Guṇḍi | Hole |
-| ೩. | Path/Way | ದಾರಿ | Daari | Road/Route |
-| ೪. | Sky | ಆಗಸ | aagasa | Sky |
-| ೫. | Fear | ಹೆದರಿಕೆ | Hedarike | Fright |
-| ೬. | Effort | ಯತ್ನ | Yatna | Attempt |
+--
+<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
+
+### ತರಕಾರಿಗಳು
+
+|  |  |  |
+| --- | --- | --- |
+| ೧೧ | Ridge Gourd | ಹೀರೇಕಾಯಿ |
+| ೧೨ | Garlic | ಬೆಳ್ಳುಳ್ಳಿ |
+| ೧೩ | Lady fingers | ಬೆಂಡೇಕಾಯಿ |
+| ೧೪ | Tomato | ಟೊಮೇಟೊ |
+| ೧೫ | Onion | ಈರುಳ್ಳಿ |
+
+note:
+
+|  |  |  |
+| --- | --- | --- |
+| 11 | ಹೀರೇಕಾಯಿ | hīrēkāyi |
+| 12 | ಬೆಳ್ಳುಳ್ಳಿ | beḷḷuḷḷi |
+| 13 | ಬೆಂಡೇಕಾಯಿ | beṇḍēkāyi |
+| 14 | ಟೊಮೇಟೊ | ṭomēṭo |
+| 15 | ಈರುಳ್ಳಿ | īruḷḷi |
 
 ---
 
-## ಧ್ಯೇಯವಾಕ್ಯ / ಗಾದೆ
+#### Grade 6
+### Kannada ASL Lessons
 
-༻༺
-#### Motto / Proverb
-
-note:
-
-#### Dhyēyavaakya / Gaade
-
-* **ಧ್ಯೇಯವಾಕ್ಯ** (Dhyēyavaakya) – Motto / Slogan
-* **ಗಾದೆ** (Gaade) – Proverb
-
---
-
-## ಅಪಾಯ ಬಂದಾಗ ಉಪಾಯ ಯೋಚಿಸು
-
-#### Think of a solution when danger arrives
-
-note:
-
-#### Apaaya bandaaga upaaya yōchisu
-
-* **ಅಪಾಯ** (Apaaya) – Danger
-* **ಬಂದಾಗ** (bandaaga) – When it comes
-* **ಉಪಾಯ** (upaaya) – Plan / Solution / Trick
-* **ಯೋಚಿಸು** (yōchisu) – Think
-
----
-
-## ಬಿಟ್ಟ ಸ್ಥಳ ತುಂಬಿರಿ
-
-༻༺
-
-#### Fill in the blanks
-
-note:
-
-#### Biṭṭa sthala tumbiri
-
-* **ಬಿಟ್ಟ** (Biṭṭa) – Left out / Blank / Missing
-* **ಸ್ಥಳ** (sthala) – Space / Place
-* **ತುಂಬಿರಿ** (tumbiri) – Fill
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧. ವ್ಯಂಜನ + ಸ್ವರ = ______
-
-note:
-
-#### Vyañjana + svara = ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧. ವ್ಯಂಜನ + ಸ್ವರ = <u>ಗುಣಿತಾಕ್ಷರ</u><!-- .element class="fragment highlight-blue" -->
-
-*guṇitaakṣara* / **syllabic alphabet / consonant-vowel combination**
-
-note:
-
-#### Vyañjana + svara = guṇitaakṣara.
-
-Consonant + Vowel = Syllabic Alphabet.
-
-* ವ್ಯಂಜನ (vyañjana) – consonant
-* ಸ್ವರ (svara) – vowel
-* *ಗುಣಿತಾಕ್ಷರ* (guṇitaakṣara) – **syllabic alphabet / consonant-vowel combination**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೨. ‘ಅ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
-
-note:
-
-#### ‘A’ svarada saṅkētada hesaru ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೨. ‘ಅ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ತಲೆಕಟ್ಟು</u><!-- .element class="fragment highlight-blue" -->
-
-*talekaṭṭu* / **the top stroke / header stroke of a letter**
-
-note:
-
-#### ‘A’ svarada saṅkētada hesaru talekaṭṭu.
-
-The name of the symbol for the vowel 'A' is Talekattu.
-
-* ‘ಅ’ ಸ್ವರದ (‘a’ svarada) – of the vowel 'A'
-* ಸಂಕೇತದ (saṅkētada) – of the symbol
-* ಹೆಸರು (hesaru) – name
-* *ತಲೆಕಟ್ಟು* (talekaṭṭu) – **top stroke / header stroke**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೩. ‘ಈ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
-
-note:
-
-#### ‘Ī’ svarada saṅkētada hesaru ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೩. ‘ಈ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ಗುಡಿಸು ದೀರ್ಘ</u><!-- .element class="fragment highlight-blue" -->
-
-*guḍisu dīrgha* / **the long 'ee' vowel sign**
-
-note:
-
-#### ‘Ī’ svarada saṅkētada hesaru guḍisu dīrgha.
-
-The name of the symbol for the vowel 'Ī' is Gudisu Dirgha.
-
-* ‘ಈ’ ಸ್ವರದ (‘ī’ svarada) – of the vowel 'Ī'
-* ಸಂಕೇತದ (saṅkētada) – of the symbol
-* ಹೆಸರು (hesaru) – name
-* *ಗುಡಿಸು ದೀರ್ಘ* (guḍisu dīrgha) – **long 'ee' vowel sign**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೪. ‘ಐ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
-
-note:
-
-#### ‘Ai’ svarada saṅkētada hesaru ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೪. ‘ಐ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ಐತ್ವ</u><!-- .element class="fragment highlight-blue" -->
-
-*aitva* / **the 'ai' vowel sign**
-
-note:
-
-#### ‘Ai’ svarada saṅkētada hesaru aitva.
-
-The name of the symbol for the vowel 'Ai' is Aitva.
-
-* ‘ಐ’ ಸ್ವರದ (‘ai’ svarada) – of the vowel 'Ai'
-* ಸಂಕೇತದ (saṅkētada) – of the symbol
-* ಹೆಸರು (hesaru) – name
-* *ಐತ್ವ* (aitva) – **'ai' vowel sign**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೫. ‘ಒ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು ______
-
-note:
-
-#### ‘O’ svarada saṅkētada hesaru ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೫. ‘ಒ’ ಸ್ವರದ ಸಂಕೇತದ ಹೆಸರು <u>ಒತ್ವ</u><!-- .element class="fragment highlight-blue" -->
-
-*otva* / **the short 'o' vowel sign**
-
-note:
-
-#### ‘O’ svarada saṅkētada hesaru otva.
-
-The name of the symbol for the vowel 'O' is Otva.
-
-* ‘ಒ’ ಸ್ವರದ (‘o’ svarada) – of the vowel 'O'
-* ಸಂಕೇತದ (saṅkētada) – of the symbol
-* ಹೆಸರು (hesaru) – name
-* *ಒತ್ವ* (otva) – **short 'o' vowel sign**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೬. ‘ಕಾಡು’ ಪದದ ಅರ್ಥ ______
-
-note:
-
-#### ‘Kaaḍu’ padada artha ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೬. ‘ಕಾಡು’ ಪದದ ಅರ್ಥ <u>ಅರಣ್ಯ</u><!-- .element class="fragment highlight-blue" -->
-
-*araṇya* / **forest**
-
-note:
-
-#### ‘Kaaḍu’ padada artha araṇya.
-
-The meaning of the word 'Kaaḍu' is forest.
-
-* ‘ಕಾಡು’ (‘kaaḍu’) – forest / woods
-* ಪದದ (padada) – of the word
-* ಅರ್ಥ (artha) – meaning
-* *ಅರಣ್ಯ* (araṇya) – **forest**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೭. ‘ಮಾರ್ಗ’ ಪದದ ಅರ್ಥ ______
-
-note:
-
-#### ‘Maarga’ padada artha ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೭. ‘ಮಾರ್ಗ’ ಪದದ ಅರ್ಥ <u>ದಾರಿ</u><!-- .element class="fragment highlight-blue" -->
-
-*daari* / **way / path**
-
-note:
-
-#### ‘Maarga’ padada artha daari.
-
-The meaning of the word 'Maarga' is way/path.
-
-* ‘ಮಾರ್ಗ’ (‘maarga’) – path / route
-* ಪದದ (padada) – of the word
-* ಅರ್ಥ (artha) – meaning
-* *ದಾರಿ* (daari) – **way / path**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೮. ‘ಆಕಾಶ’ ಪದದ ಅರ್ಥ ______
-
-note:
-
-#### ‘aakaaśa’ padada artha ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೮. ‘ಆಕಾಶ’ ಪದದ ಅರ್ಥ <u>ಆಗಸ</u><!-- .element class="fragment highlight-blue" -->
-
-*aagasa* / **sky**
-
-note:
-
-#### ‘aakaaśa’ padada artha aagasa.
-
-The meaning of the word 'aakaaśa' is sky.
-
-* ‘ಆಕಾಶ’ (‘aakaaśa’) – sky
-* ಪದದ (padada) – of the word
-* ಅರ್ಥ (artha) – meaning
-* *ಆಗಸ* (aagasa) – **sky**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೯. ‘Fear’ ಪದದ ಕನ್ನಡ ಅರ್ಥ ______
-
-note:
-
-#### ‘Fear’ padada kannaḍa artha ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೯. ‘Fear’ ಪದದ ಕನ್ನಡ ಅರ್ಥ <u>ಭಯ</u><!-- .element class="fragment highlight-blue" -->
-
-*bhaya* / **fear**
-
-note:
-
-#### ‘Fear’ padada kannaḍa artha bhaya.
-
-The Kannada meaning of the word 'Fear' is fear.
-
-* ‘Fear’ – fear
-* ಪದದ (padada) – of the word
-* ಕನ್ನಡ (kannaḍa) – Kannada
-* ಅರ್ಥ (artha) – meaning
-* *ಭಯ* (bhaya) – **fear**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೦. ‘Pit’ ಪದದ ಕನ್ನಡ ಅರ್ಥ ______
-
-note:
-
-#### ‘Pit’ padada kannaḍa artha ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೦. ‘Pit’ ಪದದ ಕನ್ನಡ ಅರ್ಥ <u>ಹೊಂಡ</u><!-- .element class="fragment highlight-blue" -->
-
-*hoṇḍa* / **pit / ditch**
-
-note:
-
-#### ‘Pit’ padada kannaḍa artha hoṇḍa.
-
-The Kannada meaning of the word 'Pit' is pit.
-
-* ‘Pit’ – pit
-* ಪದದ (padada) – of the word
-* ಕನ್ನಡ (kannaḍa) – Kannada
-* ಅರ್ಥ (artha) – meaning
-* *ಹೊಂಡ* (hoṇḍa) – **pit / ditch**
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೧. ಜಿಂಕೆಯು ______ ಓಡಿ ಬರುತ್ತಿತ್ತು.
-
-note:
-
-#### Jiṅkeyu ______ ōḍi baruttittu.
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೧. ಜಿಂಕೆಯು <u>ಕಾಡಿನಲ್ಲಿ</u><!-- .element class="fragment highlight-blue" --> ಓಡಿ ಬರುತ್ತಿತ್ತು.
-
-*kaaḍinalli* / **in the forest**
-
-note:
-
-#### Jiṅkeyu kaaḍinalli ōḍi baruttittu.
-
-The deer came running in the forest.
-
-* ಜಿಂಕೆಯು (jiṅkeyu) – the deer
-* *ಕಾಡಿನಲ್ಲಿ* (kaaḍinalli) – **in the forest**
-* ಓಡಿ (ōḍi) – running
-* ಬರುತ್ತಿತ್ತು (baruttittu) – was coming
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೨. ಆನೆಯು ಜಿಂಕೆಯನ್ನು ______ ಎಂದು ಕೇಳಿತು.
-
-note:
-
-#### aaneyu jiṅkeyannu ______ endu kēḷitu.
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೨. ಆನೆಯು ಜಿಂಕೆಯನ್ನು <u>“ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ”</u><!-- .element class="fragment highlight-blue" --> ಎಂದು ಕೇಳಿತು.
-
-*“nīnu ēke hoṇḍadalliruve”* / **“Why are you in the pit?”**
-
-note:
-
-#### aaneyu jiṅkeyannu “nīnu ēke hoṇḍadalliruve” endu kēḷitu.
-
-The elephant asked the deer, “Why are you in the pit?”.
-
-* ಆನೆಯು (aaneyu) – the elephant
-* ಜಿಂಕೆಯನ್ನು (jiṅkeyannu) – to the deer
-* *“ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ”* (“nīnu ēke hoṇḍadalliruve”) – **“Why are you in the pit?”**
-* ಎಂದು (endu) – thus / saying
-* ಕೇಳಿತು (kēḷitu) – asked
-
---
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೩. ವ್ಯಂಜನ + ವ್ಯಂಜನ = ______
-
-note:
-
-#### Vyañjana + vyañjana = ______
-
---
-<!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
-
-##### ಬಿಟ್ಟಸ್ಥಳವನ್ನು ತುಂಬಿರಿ
-
-### ೧೩. ವ್ಯಂಜನ + ವ್ಯಂಜನ = <u>ಒತ್ತಕ್ಷರ</u><!-- .element class="fragment highlight-blue" -->
-
-*ottakṣara* / **conjunct consonant / subscript consonant**
-
-note:
-
-#### Vyañjana + vyañjana = ottakṣara.
-
-Consonant + Consonant = Conjunct Consonant.
-
-* ವ್ಯಂಜನ (vyañjana) – consonant
-* ವ್ಯಂಜನ (vyañjana) – consonant
-* *ಒತ್ತಕ್ಷರ* (ottakṣara) – **conjunct consonant / subscript consonant**
-
-
----
-<!-- .slide: data-background-gradient="linear-gradient(to right, #ec4899, #ef4444, #eab308)" -->
-## ಜಿಂಕೆ ಮತ್ತು ಆನೆ 
-
-Jiṅke mattu Aane
-
-༻༺
-
-### Passage Reading
-
-Not for Exam: The following passages are for understanding.
-
-
-note:
-
-## Extras
-The following passages are for understanding.
-#### Not for Exam
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಒಂದು ಕಾಡಿನಲ್ಲಿ ಜಿಂಕೆಯು ಓಡಿಬರುತಿತ್ತು.
-
-###### A deer was running in a forest.
-
-note:
-
-##### Ondu kaaḍinalli jinkeyu ōḍibarutittu.
-
-* **ಒಂದು** (Ondu) – one / a
-* **ಕಾಡಿನಲ್ಲಿ** (Kaaḍinalli) – in the forest
-* **ಜಿಂಕೆಯು** (Jinkeyu) – deer (subject)
-* **ಓಡಿಬರುತಿತ್ತು** (Ōḍibarutittu) – was running (towards)
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಅದು ದೊಡ್ಡ ಹೊಂಡವೊಂದರಲ್ಲಿ ಬಿದ್ದು ಬಿಟ್ಟಿತು.
-
-###### It fell into a large pit.
-
-note:
-
-##### Adu doḍḍa hoṇḍavondaralli biddu biṭṭitu.
-
-* **ಅದು** (Adu) – it
-* **ದೊಡ್ಡ** (Doḍḍa) – big / large
-* **ಹೊಂಡವೊಂದರಲ್ಲಿ** (Hoṇḍavondaralli) – in a certain pit
-* **ಬಿದ್ದು ಬಿಟ್ಟಿತು** (Biddu biṭṭitu) – fell down completely
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಮೇಲೆ ಬರಲು ಅದು ತುಂಬಾ ಪ್ರಯತ್ನ ಪಟ್ಟಿತು.
-
-###### It tried very hard to come up.
-
-note:
-
-##### Mēle baralu adu tumbaa prayatna paṭṭitu.
-
-* **ಮೇಲೆ** (Mēle) – up / above
-* **ಬರಲು** (Baralu) – to come
-* **ಅದು** (Adu) – it
-* **ತುಂಬಾ** (Tumbaa) – a lot / very much
-* **ಪ್ರಯತ್ನ ಪಟ್ಟಿತು** (Prayatna paṭṭitu) – tried / made an effort
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಆದರೆ ಹೊರಬರಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.
-
-###### But it was not possible to come out.
-
-note:
-
-##### aadare horabaralu saadhyavaagalilla.
-
-* **ಆದರೆ** (aadare) – but
-* **ಹೊರಬರಲು** (Horabaralu) – to come out
-* **ಸಾಧ್ಯವಾಗಲಿಲ್ಲ** (Saadhyavaagalilla) – was not possible
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಆಗ ಆನೆಯೊಂದು ಅದೇ ಮಾರ್ಗದಲ್ಲಿ ಅಲ್ಲಿಗೆ ಬಂದಿತು.
-
-###### Then an elephant came there along the same path.
-
-note:
-
-##### aaga aaneyondu adē maargadalli allige banditu.
-
-* **ಆಗ** (aaga) – then
-* **ಆನೆಯೊಂದು** (aaneyondu) – an elephant
-* **ಅದೇ** (Adē) – the same
-* **ಮಾರ್ಗದಲ್ಲಿ** (Maargadalli) – on the path / route
-* **ಅಲ್ಲಿಗೆ** (Allige) – there / to that place
-* **ಬಂದಿತು** (Banditu) – came
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಹೊಂಡದಲ್ಲಿದ್ದ ಜಿಂಕೆಯನ್ನು "ನೀನು ಏಕೆ ಹೊಂಡದಲ್ಲಿರುವೆ?" ಎಂದು ಕೇಳಿತು.
-
-###### It asked the deer in the pit, "Why are you in the pit?"
-
-note:
-
-##### Hoṇḍadallidda jinkeyannu "nīnu ēke hoṇḍadalliruve?" endu kēḷitu.
-
-* **ಹೊಂಡದಲ್ಲಿದ್ದ** (Hoṇḍadallidda) – which was in the pit
-* **ಜಿಂಕೆಯನ್ನು** (Jinkeyannu) – to the deer (object)
-* **ನೀನು** (Nīnu) – you
-* **ಏಕೆ** (Ēke) – why
-* **ಹೊಂಡದಲ್ಲಿರುವೆ** (Hoṇḍadalliruve) – are in the pit
-* **ಎಂದು** (Endu) – thus / saying
-* **ಕೇಳಿತು** (Kēḷitu) – asked
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಜಿಂಕೆಯು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ "ನಿನಗೆ ಗೊತ್ತಿಲ್ಲವೇ? ಆಕಾಶವು ಕೆಳಗೆ ಬೀಳುವುದಂತೆ! ಆಗ ನಾವೆಲ್ಲಾ ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ. ಅದರಿಂದ ಪಾರಾಗಲು ನಾನು ಹೊಂಡದಲ್ಲಿ ಕುಳಿತಿದ್ದೇನೆ" ಎಂದಿತು.
-
-###### The deer cleverly said, "Don't you know? They say the sky is falling down! Then we will all be crushed. To escape from that, I am sitting in the pit."
-
-note:
-
-##### Jinkeyu buddhivantikeyinda "ninage gottillavē? aakaaśavu keḷage bīḷuvudante! aaga naavellaa jajji hōguttēve. adarinda paaraagalu naanu hoṇḍadalli kuḷitiddēne" enditu.
-
-* **ಜಿಂಕೆಯು** (Jinkeyu) – the deer
-* **ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ** (Buddhivantikeyinda) – cleverly / with intelligence
-* **ನಿನಗೆ** (Ninage) – to you
-* **ಗೊತ್ತಿಲ್ಲವೇ** (Gottillavē) – don't you know?
-* **ಆಕಾಶವು** (aakaaśavu) – the sky
-* **ಕೆಳಗೆ** (Keḷage) – down
-* **ಬೀಳುವುದಂತೆ** (Bīḷuvudante) – is said to be falling
-* **ಆಗ** (aaga) – then
-* **ನಾವೆಲ್ಲಾ** (Naavellaa) – all of us
-* **ಜಜ್ಜಿ ಹೋಗುತ್ತೇವೆ** (Jajji hōguttēve) – will get crushed
-* **ಅದರಿಂದ** (Adarinda) – from that
-* **ಪಾರಾಗಲು** (Paaraagalu) – to escape / to be saved
-* **ನಾನು** (Naanu) – I
-* **ಹೊಂಡದಲ್ಲಿ** (Hoṇḍadalli) – in the pit
-* **ಕುಳಿತಿದ್ದೇನೆ** (Kuḷitiddēne) – am sitting
-* **ಎಂದಿತು** (Enditu) – said
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಜಿಂಕೆಯ ಮಾತುಗಳನ್ನು ಕೇಳಿ ಆನೆಗೆ ಭಯವಾಯಿತು.
-
-###### Hearing the deer's words, the elephant became frightened.
-
-note:
-
-##### Jinkeya maatugaḷannu kēḷi aanege bhayavaayitu.
-
-* **ಜಿಂಕೆಯ** (Jinkeya) – deer's
-* **ಮಾತುಗಳನ್ನು** (Maatugaḷannu) – words
-* **ಕೇಳಿ** (Kēḷi) – having heard / hearing
-* **ಆನೆಗೆ** (aanege) – to the elephant
-* **ಭಯವಾಯಿತು** (Bhayavaayitu) – became afraid / feared
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ತಾನೂ ಈ ಹೊಂಡದಲ್ಲಿದ್ದರೆ ಬದುಕುಳಿಯಬಹುದೆಂದು ಯೋಚಿಸಿತು.
-
-###### It thought that if it also stayed in this pit, it might survive.
-
-note:
-
-##### Taanū ī hoṇḍadalliddare badukuḷiyabahudendu yōchisitu.
-
-* **ತಾನೂ** (Taanū) – itself also
-* **ಈ** (Ī) – this
-* **ಹೊಂಡದಲ್ಲಿದ್ದರೆ** (Hoṇḍadalliddare) – if (it) is in the pit
-* **ಬದುಕುಳಿಯಬಹುದೆಂದು** (Badukuḷiyabahudendu) – that (it) could survive
-* **ಯೋಚಿಸಿತು** (Yōchisitu) – thought
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ತಕ್ಷಣ ಒಂದು ಮೂಲೆಗೆ ಸರಿದು ನಿಲ್ಲಲು ಜಿಂಕೆಗೆ ಹೇಳಿ, ದೊಪ್ಪನೆ ಹೊಂಡದಲ್ಲಿ ಬಿದ್ದಿತು.
-
-###### Immediately telling the deer to move and stand in a corner, it fell into the pit with a thud.
-
-note:
-
-##### Takṣaṇa ondu mūlege saridu nillalu jinkege hēḷi, doppane hoṇḍadalli bidditu.
-
-* **ತಕ್ಷಣ** (Takṣaṇa) – immediately
-* **ಒಂದು** (Ondu) – one / a
-* **ಮೂಲೆಗೆ** (Mūlege) – to the corner
-* **ಸರಿದು** (Saridu) – having moved aside
-* **ನಿಲ್ಲಲು** (Nillalu) – to stand
-* **ಜಿಂಕೆಗೆ** (Jinkege) – to the deer
-* **ಹೇಳಿ** (Hēḷi) – having said / telling
-* **ದೊಪ್ಪನೆ** (Doppane) – with a thud / heavily
-* **ಹೊಂಡದಲ್ಲಿ** (Hoṇḍadalli) – in the pit
-* **ಬಿದ್ದಿತು** (Bidditu) – fell
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಆಗ ಜಿಂಕೆಯು ಆನೆಯ ಬೆನ್ನ ಮೇಲೆ ಹತ್ತಿ ಹೊಂಡದಿಂದ ಹೊರಗೆ ಬಂದಿತು.
-
-###### Then the deer climbed onto the elephant's back and came out of the pit.
-
-note:
-
-##### aaga jinkeyu aaneya benna mēle hatti hoṇḍadinda horage banditu.
-
-* **ಆಗ** (aaga) – then
-* **ಜಿಂಕೆಯು** (Jinkeyu) – the deer
-* **ಆನೆಯ** (aaneya) – elephant's
-* **ಬೆನ್ನ** (Benna) – back
-* **ಮೇಲೆ** (Mēle) – on / upon
-* **ಹತ್ತಿ** (Hatti) – having climbed
-* **ಹೊಂಡದಿಂದ** (Hoṇḍadinda) – from the pit
-* **ಹೊರಗೆ** (Horage) – outside
-* **ಬಂದಿತು** (Banditu) – came
-
---
-
-###### ಜಿಂಕೆ ಮತ್ತು ಆನೆ
-
-### ಅಪಾಯದಲ್ಲಿದ್ದ ಜಿಂಕೆ ಉಪಾಯದಿಂದ ಪಾರಾಯಿತು.
-
-###### The deer, which was in danger, escaped by utilizing a clever plan.
-
-note:
-
-##### Apaayadallidda jinke upaayadinda paaraayitu.
-
-* **ಅಪಾಯದಲ್ಲಿದ್ದ** (Apaayadallidda) – which was in danger
-* **ಜಿಂಕೆ** (Jinke) – deer
-* **ಉಪಾಯದಿಂದ** (Upaayadinda) – by a clever trick / plan
-* **ಪಾರಾಯಿತು** (Paaraayitu) – escaped / was saved
-
----
-
-
+#### Click [kannada-grade6-UT1.html](kannada-grade6-UT1.html)
 
 
