@@ -161,7 +161,7 @@ note:
 | ೧೧ | ಕುರಿ | kuri |
 | ೧೨ | ದುರಾಸೆ | duraase |
 | ೧೩ | ಆಳು | aaḷu |
-| ೧೪ | ವೇಷ | vēṣa |
+| ೧೪ | ವೇಷ | vēsha |
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -183,7 +183,7 @@ note:
 Answer the following questions
 
 note:
-### Keḷagina praśnegaḷige uttarisi
+### Keḷagina prashnegaḷige uttarisi
 
 --
 
@@ -523,7 +523,7 @@ An idea struck the wolf.
 
 note:
 
-#### aaḷu kattaleyalli kuri vēṣadallidda ______ hiḍidu tandu koydu haakidanu.
+#### aaḷu kattaleyalli kuri vēshadallidda ______ hiḍidu tandu koydu haakidanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -536,14 +536,14 @@ note:
 
 note:
 
-#### aaḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu koydu haakidanu.
+#### aaḷu kattaleyalli kuri vēshadallidda tōḷannē hiḍidu tandu koydu haakidanu.
 
 In the dark, the servant caught the very wolf dressed as a sheep, brought it, and slaughtered it.
 
 * ಆಳು (aaḷu) – servant
 * ಕತ್ತಲೆಯಲ್ಲಿ (kattaleyalli) – in the dark
 * ಕುರಿ (kuri) – sheep
-* ವೇಷದಲ್ಲಿದ್ದ (vēṣadallidda) – which was disguised in
+* ವೇಷದಲ್ಲಿದ್ದ (vēshadallidda) – which was disguised in
 * *ತೋಳನ್ನೇ* (tōḷannē) – **the wolf itself**
 * ಹಿಡಿದು ತಂದು (hiḍidu tandu) – caught and brought
 * ಕೊಯ್ದು ಹಾಕಿದನು (koydu haakidanu) – slaughtered
@@ -955,7 +955,7 @@ The shepherd asked to bring a plump sheep.
 
 note:
 
-#### aaḷu kattaleyalli kuriya vēṣadallidda ______ hiḍidu tandanu.
+#### aaḷu kattaleyalli kuriya vēshadallidda ______ hiḍidu tandanu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -968,13 +968,13 @@ note:
 
 note:
 
-#### aaḷu kattaleyalli kuriya vēṣadallidda tōḷavannu hiḍidu tandanu.
+#### aaḷu kattaleyalli kuriya vēshadallidda tōḷavannu hiḍidu tandanu.
 
 In the dark, the servant caught and brought the wolf disguised as a sheep.
 
 * ಆಳು (aaḷu) – servant
 * ಕತ್ತಲೆಯಲ್ಲಿ (kattaleyalli) – in the dark
-* ಕುರಿಯ ವೇಷದಲ್ಲಿದ್ದ (kuriya vēṣadallidda) – disguised as a sheep
+* ಕುರಿಯ ವೇಷದಲ್ಲಿದ್ದ (kuriya vēshadallidda) – disguised as a sheep
 * *ತೋಳವನ್ನು* (tōḷavannu) – **the wolf**
 * ಹಿಡಿದು ತಂದನು (hiḍidu tandanu) – caught and brought
 
@@ -1377,12 +1377,12 @@ note:
 
 note:
 
-##### aaḷu kattaleyalli kuri vēṣadallidda tōḷannē hiḍidu tandu kattarisidanu.
+##### aaḷu kattaleyalli kuri vēshadallidda tōḷannē hiḍidu tandu kattarisidanu.
 
 * **ಆಳು** (aaḷu) – servant
 * **ಕತ್ತಲೆಯಲ್ಲಿ** (Kattaleyalli) – in the darkness
 * **ಕುರಿ** (Kuri) – sheep
-* **ವೇಷದಲ್ಲಿದ್ದ** (Vēṣadallidda) – disguised in / wearing the garb
+* **ವೇಷದಲ್ಲಿದ್ದ** (Vēshadallidda) – disguised in / wearing the garb
 * **ತೋಳನ್ನೇ** (Tōḷannē) – the wolf itself (object)
 * **ಹಿಡಿದು** (Hiḍidu) – holding / catching
 * **ತಂದು** (Tandu) – having brought
@@ -1479,7 +1479,7 @@ note:
 |1|೧|ಒಂದು|Ondu|
 |2|೨|ಎರಡು|Eraḍu|
 |3|೩|ಮೂರು|Mūru|
-|4|೪|ನಾಲ್ಕು|Nālku|
+|4|೪|ನಾಲ್ಕು|Naalku|
 |5|೫|ಐದು|Aidhu|
 
 note:
@@ -1509,7 +1509,7 @@ note:
 
 |   |   |   |   |
 |---|---|---|---|
-|6|೬|ಆರು|Āru|
+|6|೬|ಆರು|aaru|
 |7|೭|ಏಳು|Ēḷu|
 |8|೮|ಎಂಟು|Enṭu|
 |9|೯|ಒಂಬತ್ತು|Ōmbattu|
@@ -1545,7 +1545,7 @@ note:
 |11|೧೧|ಹನ್ನೊಂದು|Hannondu|
 |12|೧೨|ಹನ್ನೆರಡು|Hanneradu|
 |13|೧೩|ಹದಿಮೂರು|Hadimūru|
-|14|೧೪|ಹದಿನಾಲ್ಕು|Hadinālku|
+|14|೧೪|ಹದಿನಾಲ್ಕು|Hadinaalku|
 |15|೧೫|ಹದಿನೈದು|Hadinaidhu|
 
 note:
@@ -1576,7 +1576,7 @@ note:
 
 |   |   |   |   |
 |---|---|---|---|
-|16|೧೬|ಹದಿನಾರು|Hadināru|
+|16|೧೬|ಹದಿನಾರು|Hadinaaru|
 |17|೧೭|ಹದಿನೇಳು|Hadinēḷu|
 |18|೧೮|ಹದಿನೆಂಟು|Hadineṇṭu|
 |19|೧೯|ಹತ್ತೊಂಬತ್ತು|Hattombattu|
@@ -1610,7 +1610,7 @@ note:
 | --- | --- | --- |
 | ೧ | mara | tree |
 | ೨ | kaṇṇu | eye |
-| ೩ | nāyi | dog |
+| ೩ | naayi | dog |
 | ೪ | pustaka | book |
 | ೫ | lēkhani | pen |
 
@@ -1632,7 +1632,7 @@ note:
 | --- | --- | --- | --- |
 | ೧ | mara | maragaḷu | tree/trees |
 | ೨ | kaṇṇu | kaṇṇugaḷu | eye/eyes |
-| ೩ | nāyi | nāyigaḷu | dog/dogs |
+| ೩ | naayi | naayigaḷu | dog/dogs |
 | ೪ | pustaka | pustakagaḷu | book/books |
 | ೫ | lēkhani | lēkhanigaḷu | pen/pens |
 
@@ -1654,31 +1654,31 @@ note:
 |  |  |  |
 | --- | --- | --- |
 | ೬ | hūvu | flower |
-| ೭ | pakṣi | bird |
-| ೮ | śikṣaka | teacher |
-| ೯ | bālaki | girl |
+| ೭ | pakshi | bird |
+| ೮ | shikshaka | teacher |
+| ೯ | baalaki | girl |
 | ೧೦ | avanu / avaḷu | he / she |
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
 
-|  |  |  |
-| --- | --- | --- |
-|  | ಏಕ ವಚನ (Singular) | ಬಹು ವಚನ (Plural) |
-| ೬ | ಹೂವು | ಹೂವುಗಳು |
-| ೭ | ಪಕ್ಷಿ | ಪಕ್ಷಿಗಳು |
-| ೮ | ಶಿಕ್ಷಕ | ಶಿಕ್ಷಕರು |
-| ೯ | ಬಾಲಕಿ | ಬಾಲಕಿಯರು |
-| ೧೦ | ಅವನು / ಅವಳು | ಅವರು |
+|     |                   |                  |
+| --- | ----------------- | ---------------- |
+|     | ಏಕ ವಚನ (Singular) | ಬಹು ವಚನ (Plural) |
+| ೬   | ಹೂವು              | ಹೂವುಗಳು          |
+| ೭   | ಪಕ್ಷಿ             | ಪಕ್ಷಿಗಳು         |
+| ೮   | ಶಿಕ್ಷಕ            | ಶಿಕ್ಷಕರು         |
+| ೯   | ಬಾಲಕಿ             | ಬಾಲಕಿಯರು         |
+| ೧೦  | ಅವನು / ಅವಳು       | ಅವರು             |
 
 note:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | ೬ | hūvu | hūvugaḷu | flower/flowers |
-| ೭ | pakṣi | pakṣigaḷu | bird/birds |
-| ೮ | śikṣaka | śikṣakaru | teacher/teachers |
-| ೯ | bālaki | bālakiyaru | girl/girls |
+| ೭ | pakshi | pakshigaḷu | bird/birds |
+| ೮ | shikshaka | shikshakaru | teacher/teachers |
+| ೯ | baalaki | baalakiyaru | girl/girls |
 | ೧೦ | avanu / avaḷu | avaru | he / she/they |
 
 --
@@ -1724,9 +1724,9 @@ note:
 
 note:
 
-#### Tarakārigaḷu
+#### Tarakaarigaḷu
 
-* **ತರಕಾರಿಗಳು** (Tarakārigaḷu) – Vegetables
+* **ತರಕಾರಿಗಳು** (Tarakaarigaḷu) – Vegetables
 
 --
 
@@ -1742,7 +1742,7 @@ note:
 
 note:
 
-### Tarakārigaḷu
+### Tarakaarigaḷu
 
 #### Vegetables
 
@@ -1763,10 +1763,10 @@ note:
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | ಆಲೂಗಡ್ಡೆ | āloogaḍḍe |
+| 1 | ಆಲೂಗಡ್ಡೆ | aaloogaḍḍe |
 | 2 | ದೊಣ್ಣೆ ಮೆಣಸು | doṇṇe meṇasu |
 | 3 | ಮೂಲಂಗಿ | mūlaṅgi |
-| 4 | ಶುಂಠಿ | śuṇṭhi |
+| 4 | ಶುಂಠಿ | shuṇṭhi |
 | 5 | ಗಜ್ಜರಿ | gajjari |
 
 --
@@ -1783,7 +1783,7 @@ note:
 
 note:
 
-### Tarakārigaḷu
+### Tarakaarigaḷu
 
 #### Vegetables
 
@@ -1805,9 +1805,9 @@ note:
 |  |  |  |
 | --- | --- | --- |
 | 6 | ಮೆಣಸು | meṇasu |
-| 7 | ಬದನೇಕಾಯಿ | badanēkāyi |
+| 7 | ಬದನೇಕಾಯಿ | badanēkaayi |
 | 8 | ಪುದೀನ | pudīna |
-| 9 | ಸೌತೆಕಾಯಿ | sauthēkāyi |
+| 9 | ಸೌತೆಕಾಯಿ | sauthēkaayi |
 | 10 | ಕರಿಬೇವು | karibēvu |
 
 --
@@ -1824,7 +1824,7 @@ note:
 
 note:
 
-### Tarakārigaḷu
+### Tarakaarigaḷu
 
 #### Vegetables
 
@@ -1845,9 +1845,9 @@ note:
 
 |  |  |  |
 | --- | --- | --- |
-| 11 | ಹೀರೇಕಾಯಿ | hīrēkāyi |
+| 11 | ಹೀರೇಕಾಯಿ | hīrēkaayi |
 | 12 | ಬೆಳ್ಳುಳ್ಳಿ | beḷḷuḷḷi |
-| 13 | ಬೆಂಡೇಕಾಯಿ | beṇḍēkāyi |
+| 13 | ಬೆಂಡೇಕಾಯಿ | beṇḍēkaayi |
 | 14 | ಟೊಮೇಟೊ | ṭomēṭo |
 | 15 | ಈರುಳ್ಳಿ | īruḷḷi |
 
