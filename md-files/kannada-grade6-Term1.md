@@ -353,7 +353,7 @@ note:
 
 ೫. ಕುರುಬನ ಮನೆಗೆ ಯಾರು ಬಂದರು?
 
-### ಕುರುಬನ ಮನೆಗೆ <u>ಆತನ ಬಂಧುಗಳ</u><!-- .element class="fragment highlight-blue" -->ು ಬಂದರು.
+### ಕುರುಬನ ಮನೆಗೆ <u>ಆತನ ಬಂಧುಗಳು</u><!-- .element class="fragment highlight-blue" --> ಬಂದರು.
 
 note:
 
@@ -1593,7 +1593,6 @@ note:
 #### Singular and Plural
 
 --
-
 ### ವಚನಗಳು - ಏಕ ವಚನ
 
 |  |  |
@@ -1604,6 +1603,16 @@ note:
 | ೩ | ನಾಯಿ |
 | ೪ | ಪುಸ್ತಕ |
 | ೫ | ಲೇಖನಿ |
+
+note:
+
+|  |  |  |
+| --- | --- | --- |
+| ೧ | mara | tree |
+| ೨ | kaṇṇu | eye |
+| ೩ | nāyi | dog |
+| ೪ | pustaka | book |
+| ೫ | lēkhani | pen |
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1621,11 +1630,11 @@ note:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| ೧ | ಮರ | mara | tree/trees |
-| ೨ | ಕಣ್ಣು | kaṇṇu | eye/eyes |
-| ೩ | ನಾಯಿ | nāyi | dog/dogs |
-| ೪ | ಪುಸ್ತಕ | pustaka | book/books |
-| ೫ | ಲೇಖನಿ | lēkhani | pen/pens |
+| ೧ | mara | maragaḷu | tree/trees |
+| ೨ | kaṇṇu | kaṇṇugaḷu | eye/eyes |
+| ೩ | nāyi | nāyigaḷu | dog/dogs |
+| ೪ | pustaka | pustakagaḷu | book/books |
+| ೫ | lēkhani | lēkhanigaḷu | pen/pens |
 
 --
 
@@ -1639,6 +1648,16 @@ note:
 | ೮ | ಶಿಕ್ಷಕ |
 | ೯ | ಬಾಲಕಿ |
 | ೧೦ | ಅವನು / ಅವಳು |
+
+note:
+
+|  |  |  |
+| --- | --- | --- |
+| ೬ | hūvu | flower |
+| ೭ | pakṣi | bird |
+| ೮ | śikṣaka | teacher |
+| ೯ | bālaki | girl |
+| ೧೦ | avanu / avaḷu | he / she |
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1656,11 +1675,11 @@ note:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| ೬ | ಹೂವು | hūvu | flower/flowers |
-| ೭ | ಪಕ್ಷಿ | pakṣi | bird/birds |
-| ೮ | ಶಿಕ್ಷಕ | śikṣaka | teacher/teachers |
-| ೯ | ಬಾಲಕಿ | bālaki | girl/girls |
-| ೧೦ | ಅವನು / ಅವಳು | avanu / avaḷu | he/she / they |
+| ೬ | hūvu | hūvugaḷu | flower/flowers |
+| ೭ | pakṣi | pakṣigaḷu | bird/birds |
+| ೮ | śikṣaka | śikṣakaru | teacher/teachers |
+| ೯ | bālaki | bālakiyaru | girl/girls |
+| ೧೦ | avanu / avaḷu | avaru | he / she/they |
 
 --
 
@@ -1671,6 +1690,13 @@ note:
 |  | ಏಕ ವಚನ (Singular) |
 | ೧೧ | ಇದು |
 | ೧೨ | ಅದು |
+
+note:
+
+|  |  |  |
+| --- | --- | --- |
+| ೧೧ | idu | this |
+| ೧೨ | adu | that |
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1685,8 +1711,8 @@ note:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| ೧೧ | ಇದು | idu | this/these |
-| ೧೨ | ಅದು | adu | that/those |
+| ೧೧ | idu | ivu | this/these |
+| ೧೨ | adu | avu | that/those |
 
 ---
 
