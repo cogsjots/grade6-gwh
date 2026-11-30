@@ -2223,4 +2223,3 @@ This old woman is elder.
 * *ಹಿರಿಯ* (hiriya) – **old / elder / senior**
 
 
----
