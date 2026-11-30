@@ -7,6 +7,17 @@
   <title>Kannada Grade 6 UT2 Print</title>
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
  <style>
+
+ /* Shows pagenumbers in print
+
+    make sure "Headers and footers" is off in the print dialog
+    so the browser's own footer doesn't clash with it */  
+    @page {
+        @bottom-right {
+            content: counter(page) "/" counter(pages);
+        }
+    }
+
     table {
         margin-left: 75px;
     }
