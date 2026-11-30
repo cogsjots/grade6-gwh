@@ -72,11 +72,11 @@ note:
 
 | | | |
 |---|---|---|
-|೧|ದಾರಿ|dāri|
+|೧|ದಾರಿ|daari|
 |೨|ಫಲ|phala|
 |೩|ಮುಖ|mukha|
 |೪|ಎಸೆ|ese|
-|೫|ಹಂಚು|hañcu|
+|೫|ಹಂಚು|hañchu|
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -95,11 +95,11 @@ note:
 
 | | | |
 |---|---|---|
-|೧|dāri|mārga|
+|೧|daari|maarga|
 |೨|phala|haṇṇu|
 |೩|mukha|vadana|
 |೪|ese|oge|
-|೫|hañcu|pālu māḍu|
+|೫|hañchu|paalu maaḍu|
 
 --
 
@@ -123,9 +123,9 @@ note:
 | --- | -------- | -------- |
 | ೬   | ಕಿರಿಯ    | kiriya   |
 | ೭   | ಪರಿಮಳ    | parimaḷa |
-| ೮   | ಕಾಣೆಯಾಗು | kāṇeyāgu |
+| ೮   | ಕಾಣೆಯಾಗು | kaaṇeyaagu |
 | ೯   | ಬೇಸರ     | bēsara   |
-| ೧೦  | ಚಿಂತೆ    | cinte    |
+| ೧೦  | ಚಿಂತೆ    | chinte    |
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -145,10 +145,10 @@ note:
 |     |          |          |
 | --- | -------- | -------- |
 | ೬   | kiriya   | cikkava  |
-| ೭   | parimaḷa | suvāsane |
-| ೮   | kāṇeyāgu | māyavāgu |
+| ೭   | parimaḷa | suvaasane |
+| ೮   | kaaṇeyaagu | maayavaagu |
 | ೯   | bēsara   | duḥkha   |
-| ೧೦  | cinte    | yōcane   |
+| ೧೦  | chinte    | yōchane   |
 
 ---
 
@@ -167,15 +167,15 @@ note:
 
 ### ೧. ತಾಯಮ್ಮ ಯಾವ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಳು?
 
-###### Tāyamma yāva kelasa māḍuttiddaḷu?
+###### Taayamma yaava kelasa maaḍuttiddaḷu?
 
 note:
 
 #### What work was Tayamma doing?
 
-- ಯಾವ (yāva) – what/which
+- ಯಾವ (yaava) – what/which
 - ಕೆಲಸ (kelasa) – work
-- ಮಾಡುತ್ತಿದ್ದಳು (māḍuttiddaḷu) – was doing (feminine)
+- ಮಾಡುತ್ತಿದ್ದಳು (maaḍuttiddaḷu) – was doing (feminine)
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -186,18 +186,18 @@ note:
 
 note:
 
-##### Tāyamma yāva kelasa māḍuttiddaḷu?
+##### Taayamma yaava kelasa maaḍuttiddaḷu?
 
 What work was Tayamma doing?
 
-##### Tāyamma raste guḍisuva kelasa māḍuttiddaḷu.
+##### Taayamma raste guḍisuva kelasa maaḍuttiddaḷu.
 
 Tayamma was doing the work of sweeping the road.
 
 - ರಸ್ತೆ (raste) – road
 - ಗುಡಿಸುವ (guḍisuva) – sweeping
 - ಕೆಲಸ (kelasa) – work
-- ಮಾಡುತ್ತಿದ್ದಳು (māḍuttiddaḷu) – was doing (feminine)
+- ಮಾಡುತ್ತಿದ್ದಳು (maaḍuttiddaḷu) – was doing (feminine)
 
 --
 
@@ -205,17 +205,17 @@ Tayamma was doing the work of sweeping the road.
 
 ### ೨. ಮೊದಲ ಬಾರಿಗೆ ಸೀತಾಫಲವನ್ನು ನೋಡಿದವರು ಯಾರು?
 
-###### Modala bārige sītāphalavannu nōḍidavaru yāru?
+###### Modala baarige sītaaphalavannu nōḍidavaru yaaru?
 
 note:
 
 #### Who saw the custard apple for the first time?
 
 - ಮೊದಲ (modala) – first
-- ಬಾರಿಗೆ (bārige) – time/occasion
-- ಸೀತಾಫಲವನ್ನು (sītāphalavannu) – custard apple
+- ಬಾರಿಗೆ (baarige) – time/occasion
+- ಸೀತಾಫಲವನ್ನು (sītaaphalavannu) – custard apple
 - ನೋಡಿದವರು (nōḍidavaru) – the ones who saw
-- ಯಾರು (yāru) – who
+- ಯಾರು (yaaru) – who
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -226,17 +226,17 @@ note:
 
 note:
 
-##### Modala bārige sītāphalavannu nōḍidavaru yāru?
+##### Modala baarige sītaaphalavannu nōḍidavaru yaaru?
 
 Who saw the custard apple for the first time?
 
-##### Modala bārige sītāphalavannu nōḍidavaru Kiṭṭu.
+##### Modala baarige sītaaphalavannu nōḍidavaru Kiṭṭu.
 
 The one who saw the custard apple for the first time is Kittu.
 
 - ಮೊದಲ (modala) – first
-- ಬಾರಿಗೆ (bārige) – time
-- ಸೀತಾಫಲವನ್ನು (sītāphalavannu) – custard apple
+- ಬಾರಿಗೆ (baarige) – time
+- ಸೀತಾಫಲವನ್ನು (sītaaphalavannu) – custard apple
 - ನೋಡಿದವರು (nōḍidavaru) – saw
 - ಕಿಟ್ಟು (Kiṭṭu) – Kittu
 
@@ -246,14 +246,14 @@ The one who saw the custard apple for the first time is Kittu.
 
 ### ೩. ತಾಯಮ್ಮ ಎಷ್ಟು ಸೀತಾಫಲಗಳನ್ನು ಕೊಂಡುಕೊಂಡಳು?
 
-###### Tāyamma eṣṭu sītāphalagaḷannu koṇḍukoṇḍaḷu?
+###### Taayamma eṣṭu sītaaphalagaḷannu koṇḍukoṇḍaḷu?
 
 note:
 
 #### How many custard apples did Tayamma buy?
 
 - ಎಷ್ಟು (eṣṭu) – how many
-- ಸೀತಾಫಲಗಳನ್ನು (sītāphalagaḷannu) – custard apples
+- ಸೀತಾಫಲಗಳನ್ನು (sītaaphalagaḷannu) – custard apples
 - ಕೊಂಡುಕೊಂಡಳು (koṇḍukoṇḍaḷu) – bought (feminine)
 
 --
@@ -265,16 +265,16 @@ note:
 
 note:
 
-##### Tāyamma eṣṭu sītāphalagaḷannu koṇḍukoṇḍaḷu?
+##### Taayamma eṣṭu sītaaphalagaḷannu koṇḍukoṇḍaḷu?
 
 How many custard apples did Tayamma buy?
 
-##### Tāyamma āru sītāphalagaḷannu koṇḍukoṇḍaḷu.
+##### Taayamma aaru sītaaphalagaḷannu koṇḍukoṇḍaḷu.
 
 Tayamma bought six custard apples.
 
-- ಆರು (āru) – six
-- ಸೀತಾಫಲಗಳನ್ನು (sītāphalagaḷannu) – custard apples
+- ಆರು (aaru) – six
+- ಸೀತಾಫಲಗಳನ್ನು (sītaaphalagaḷannu) – custard apples
 - ಕೊಂಡುಕೊಂಡಳು (koṇḍukoṇḍaḷu) – bought (feminine)
 
 --
@@ -283,13 +283,13 @@ Tayamma bought six custard apples.
 
 ### ೪. ಸೀತಾಫಲದಲ್ಲಿ ಎಂತಹ ಬೀಜಗಳಿರುತ್ತವೆ?
 
-###### Sītāphaladalli entaha bījagaḷiruttave?
+###### Sītaaphaladalli entaha bījagaḷiruttave?
 
 note:
 
 #### What kind of seeds are in a custard apple?
 
-- ಸೀತಾಫಲದಲ್ಲಿ (sītāphaladalli) – in custard apple
+- ಸೀತಾಫಲದಲ್ಲಿ (sītaaphaladalli) – in custard apple
 - ಎಂತಹ (entaha) – what kind of
 - ಬೀಜಗಳಿರುತ್ತವೆ (bījagaḷiruttave) – seeds are there
 
@@ -302,15 +302,15 @@ note:
 
 note:
 
-##### Sītāphaladalli entaha bījagaḷiruttave?
+##### Sītaaphaladalli entaha bījagaḷiruttave?
 
 What kind of seeds are in a custard apple?
 
-##### Sītāphaladalli gaṭṭiyāda kappu bījagaḷiruttave.
+##### Sītaaphaladalli gaṭṭiyaada kappu bījagaḷiruttave.
 
 There are hard black seeds in a custard apple.
 
-- ಗಟ್ಟಿಯಾದ (gaṭṭiyāda) – hard
+- ಗಟ್ಟಿಯಾದ (gaṭṭiyaada) – hard
 - ಕಪ್ಪು (kappu) – black
 - ಬೀಜಗಳಿರುತ್ತವೆ (bījagaḷiruttave) – seeds are there
 
@@ -360,16 +360,16 @@ Kittu had thrown the seed outside after eating the fruit.
 
 ### ೬. ಸೀತಾಫಲದ ಬೀಜಗಳನ್ನು ತಿಂದರೆ ಏನಾಗುತ್ತದೆ?
 
-###### Sītāphalada bījagaḷannu tindare ēnāguttade?
+###### Sītaaphalada bījagaḷannu tindare ēnaaguttade?
 
 note:
 
 #### What happens if custard apple seeds are eaten?
 
-- ಸೀತಾಫಲದ (sītāphalada) – of custard apple
+- ಸೀತಾಫಲದ (sītaaphalada) – of custard apple
 - ಬೀಜಗಳನ್ನು (bījagaḷannu) – seeds
 - ತಿಂದರೆ (tindare) – if eaten
-- ಏನಾಗುತ್ತದೆ (ēnāguttade) – what happens
+- ಏನಾಗುತ್ತದೆ (ēnaaguttade) – what happens
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -380,11 +380,11 @@ note:
 
 note:
 
-##### Sītāphalada bījagaḷannu tindare ēnāguttade?
+##### Sītaaphalada bījagaḷannu tindare ēnaaguttade?
 
 What happens if custard apple seeds are eaten?
 
-##### Sītāphalada bījagaḷannu tindare hoṭṭenōvu baruttade.
+##### Sītaaphalada bījagaḷannu tindare hoṭṭenōvu baruttade.
 
 If custard apple seeds are eaten, stomach ache comes.
 
@@ -424,12 +424,12 @@ note:
 
 What is the moral of the prose passage "Guttu Rattu"?
 
-##### Satyakkē yāvāgalū jayaviruttade.
+##### Satyakkē yaavaagalū jayaviruttade.
 
 Truth always triumphs.
 
 - ಸತ್ಯಕ್ಕೆ (satyakkē) – to truth
-- ಯಾವಾಗಲೂ (yāvāgalū) – always
+- ಯಾವಾಗಲೂ (yaavaagalū) – always
 - ಜಯವಿರುತ್ತದೆ (jayaviruttade) – victory/triumph exists
 
 --
@@ -438,15 +438,15 @@ Truth always triumphs.
 
 ### ೮. ತಾಯಮ್ಮನ ಕೆಲಸ ಯಾವುದಾಗಿತ್ತು?
 
-###### Tāyammana kelasa yāvudāgittu?
+###### Taayammana kelasa yaavudaagittu?
 
 note:
 
 #### What was Tayamma's work?
 
-- ತಾಯಮ್ಮನ (tāyammana) – Tayamma's
+- ತಾಯಮ್ಮನ (taayammana) – Tayamma's
 - ಕೆಲಸ (kelasa) – work
-- ಯಾವುದಾಗಿತ್ತು (yāvudāgittu) – what was it
+- ಯಾವುದಾಗಿತ್ತು (yaavudaagittu) – what was it
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -457,11 +457,11 @@ note:
 
 note:
 
-##### Tāyammana kelasa yāvudāgittu?
+##### Taayammana kelasa yaavudaagittu?
 
 What was Tayamma's work?
 
-##### Tāyamma raste kasa guḍisuva kelasa māḍuttiddaḷu.
+##### Taayamma raste kasa guḍisuva kelasa maaḍuttiddaḷu.
 
 Tayamma was doing the work of sweeping road garbage.
 
@@ -469,7 +469,7 @@ Tayamma was doing the work of sweeping road garbage.
 - ಕಸ (kasa) – garbage/waste
 - ಗುಡಿಸುವ (guḍisuva) – sweeping
 - ಕೆಲಸ (kelasa) – work
-- ಮಾಡುತ್ತಿದ್ದಳು (māḍuttiddaḷu) – was doing (feminine)
+- ಮಾಡುತ್ತಿದ್ದಳು (maaḍuttiddaḷu) – was doing (feminine)
 
 ---
 
@@ -496,7 +496,7 @@ note:
 
 note:
 
-#### Tāyamma dāriyalli baruvāga ______ māruva gāḍiyannu nōḍidaḷu.
+#### Taayamma daariyalli baruvaaga ______ maaruva gaaḍiyannu nōḍidaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -509,14 +509,14 @@ note:
 
 note:
 
-#### Tāyamma dāriyalli baruvāga haṇṇu māruva gāḍiyannu nōḍidaḷu.
+#### Taayamma daariyalli baruvaaga haṇṇu maaruva gaaḍiyannu nōḍidaḷu.
 
 While coming on the way, Thayamma saw a cart selling fruit.
 
-* ತಾಯಮ್ಮ (tāyamma) – Thayamma (a woman's name)
-* ದಾರಿಯಲ್ಲಿ ಬರುವಾಗ (dāriyalli baruvāga) – while coming on the way
+* ತಾಯಮ್ಮ (taayamma) – Thayamma (a woman's name)
+* ದಾರಿಯಲ್ಲಿ ಬರುವಾಗ (daariyalli baruvaaga) – while coming on the way
 * *ಹಣ್ಣು* (haṇṇu) – **fruit**
-* ಮಾರುವ ಗಾಡಿಯನ್ನು (māruva gāḍiyannu) – selling cart
+* ಮಾರುವ ಗಾಡಿಯನ್ನು (maaruva gaaḍiyannu) – selling cart
 * ನೋಡಿದಳು (nōḍidaḷu) – she saw
 
 --
@@ -527,7 +527,7 @@ While coming on the way, Thayamma saw a cart selling fruit.
 
 note:
 
-#### Tāyammanige ______ makkaḷiddaru.
+#### Taayammanige ______ makkaḷiddaru.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -536,16 +536,16 @@ note:
 
 ### ೨. ತಾಯಮ್ಮನಿಗೆ <u>ನಾಲ್ವರು</u><!-- .element class="fragment highlight-blue" --> ಮಕ್ಕಳಿದ್ದರು.
 
-*nālvaru* / **four (people)**
+*naalvaru* / **four (people)**
 
 note:
 
-#### Tāyammanige nālvaru makkaḷiddaru.
+#### Taayammanige naalvaru makkaḷiddaru.
 
 Thayamma had four children.
 
-* ತಾಯಮ್ಮನಿಗೆ (tāyammanige) – to Thayamma
-* *ನಾಲ್ವರು* (nālvaru) – **four (people)**
+* ತಾಯಮ್ಮನಿಗೆ (taayammanige) – to Thayamma
+* *ನಾಲ್ವರು* (naalvaru) – **four (people)**
 * ಮಕ್ಕಳಿದ್ದರು (makkaḷiddaru) – had children
 
 --
@@ -556,7 +556,7 @@ Thayamma had four children.
 
 note:
 
-#### Haṇṇu tumbā ______yāgittu.
+#### Haṇṇu tumbaa ______yaagittu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -569,13 +569,13 @@ note:
 
 note:
 
-#### Haṇṇu tumbā sihiyāgittu.
+#### Haṇṇu tumbaa sihiyaagittu.
 
 The fruit was very sweet.
 
 * ಹಣ್ಣು (haṇṇu) – fruit
-* ತುಂಬಾ (tumbā) – very
-* *ಸಿಹಿ*ಯಾಗಿತ್ತು (*sihi*yāgittu) – was **sweet**
+* ತುಂಬಾ (tumbaa) – very
+* *ಸಿಹಿ*ಯಾಗಿತ್ತು (*sihi*yaagittu) – was **sweet**
 
 --
 
@@ -585,7 +585,7 @@ The fruit was very sweet.
 
 note:
 
-#### Āga allē kuḷitiddavarellā biddu biddu ______.
+#### aaga allē kuḷitiddavarellaa biddu biddu ______.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -598,13 +598,13 @@ note:
 
 note:
 
-#### Āga allē kuḷitiddavarellā biddu biddu nakkaru.
+#### aaga allē kuḷitiddavarellaa biddu biddu nakkaru.
 
 Then everyone sitting right there laughed uncontrollably (rolling with laughter).
 
-* ಆಗ (āga) – then
+* ಆಗ (aaga) – then
 * ಅಲ್ಲೇ (allē) – right there
-* ಕುಳಿತಿದ್ದವರೆಲ್ಲಾ (kuḷitiddavarellā) – all those who were sitting
+* ಕುಳಿತಿದ್ದವರೆಲ್ಲಾ (kuḷitiddavarellaa) – all those who were sitting
 * ಬಿದ್ದು ಬಿದ್ದು (biddu biddu) – uncontrollably / falling over (idiomatic intensifier for laughing hard)
 * *ನಕ್ಕರು* (nakkaru) – **laughed**
 
@@ -650,7 +650,7 @@ Antonyms
 |೪.|ಸಂತೋಷ|Santōṣa|
 |೫.|ಮೇಲೆ|Mēle|
 |೬.|ಹೊರಗೆ|Horage|
-|೭.|ಸಮಾಧಾನ|Samādhāna|
+|೭.|ಸಮಾಧಾನ|Samaadhaana|
 |೮.|ನಗು|Nagu|
 
 --
@@ -682,7 +682,7 @@ Antonyms
 | ೪.  | ಸಂತೋಷ  | Santōṣa   | Happiness    | ದುಃಖ    | Duḥkha     | Sadness         |
 | ೫.  | ಮೇಲೆ   | Mēle      | Up           | ಕೆಳಗೆ   | Keḷage     | Down            |
 | ೬.  | ಹೊರಗೆ  | Horage    | Outside      | ಒಳಗೆ    | Oḷage      | Inside          |
-| ೭.  | ಸಮಾಧಾನ | Samādhāna | Satisfaction | ಅಸಮಾಧಾನ | Asamādhāna | Dissatisfaction |
+| ೭.  | ಸಮಾಧಾನ | Samaadhaana | Satisfaction | ಅಸಮಾಧಾನ | Asamaadhaana | Dissatisfaction |
 | ೮.  | ನಗು    | Nagu      | Laugh        | ಅಳು     | Aḷu        | Cry             |
 
 
@@ -715,9 +715,9 @@ The following passages are for understanding.
 
 note:
 
-##### Tāyamma raste kasa guḍisuva kelasa mugisidaḷu.
+##### Taayamma raste kasa guḍisuva kelasa mugisidaḷu.
 
-* **ತಾಯಮ್ಮ** (Tāyamma) – Tayamma (a woman's name)
+* **ತಾಯಮ್ಮ** (Taayamma) – Tayamma (a woman's name)
 * **ರಸ್ತೆ** (Raste) – road / street
 * **ಕಸ** (Kasa) – garbage / litter
 * **ಗುಡಿಸುವ** (Guḍisuva) – sweeping
@@ -733,14 +733,14 @@ note:
 
 note:
 
-##### Manege baruva dāriyalli haṇṇu māruva gāḍiyondannu nōḍidaḷu.
+##### Manege baruva daariyalli haṇṇu maaruva gaaḍiyondannu nōḍidaḷu.
 
 * **ಮನೆಗೆ** (Manege) – to home
 * **ಬರುವ** (Baruva) – coming
-* **ದಾರಿಯಲ್ಲಿ** (Dāriyalli) – on the way / path
+* **ದಾರಿಯಲ್ಲಿ** (Daariyalli) – on the way / path
 * **ಹಣ್ಣು** (Haṇṇu) – fruit
-* **ಮಾರುವ** (Māruva) – selling
-* **ಗಾಡಿಯೊಂದನ್ನು** (Gāḍiyondannu) – a cart (object)
+* **ಮಾರುವ** (Maaruva) – selling
+* **ಗಾಡಿಯೊಂದನ್ನು** (Gaaḍiyondannu) – a cart (object)
 * **ನೋಡಿದಳು** (Nōḍidaḷu) – saw (she)
 
 --
@@ -752,11 +752,11 @@ note:
 
 note:
 
-##### Makkaḷigāgi āru sītāphalagaḷannu koṇḍukoṇḍaḷu.
+##### Makkaḷigaagi aaru sītaaphalagaḷannu koṇḍukoṇḍaḷu.
 
-* **ಮಕ್ಕಳಿಗಾಗಿ** (Makkaḷigāgi) – for the children
-* **ಆರು** (Āru) – six
-* **ಸೀತಾಫಲಗಳನ್ನು** (Sītāphalagaḷannu) – custard apples (object)
+* **ಮಕ್ಕಳಿಗಾಗಿ** (Makkaḷigaagi) – for the children
+* **ಆರು** (aaru) – six
+* **ಸೀತಾಫಲಗಳನ್ನು** (Sītaaphalagaḷannu) – custard apples (object)
 * **ಕೊಂಡುಕೊಂಡಳು** (Koṇḍukoṇḍaḷu) – bought (she)
 
 --
@@ -768,12 +768,12 @@ note:
 
 note:
 
-##### Manege banda nantara ā haṇṇugaḷannu toḷedu tinnalu ondu taṭṭeyalli biḍisiṭṭaḷu.
+##### Manege banda nantara aa haṇṇugaḷannu toḷedu tinnalu ondu taṭṭeyalli biḍisiṭṭaḷu.
 
 * **ಮನೆಗೆ** (Manege) – to home
 * **ಬಂದ** (Banda) – came
 * **ನಂತರ** (Nantara) – after
-* **ಆ** (Ā) – those
+* **ಆ** (aa) – those
 * **ಹಣ್ಣುಗಳನ್ನು** (Haṇṇugaḷannu) – fruits (object)
 * **ತೊಳೆದು** (Toḷedu) – having washed
 * **ತಿನ್ನಲು** (Tinnalu) – to eat
@@ -790,13 +790,13 @@ note:
 
 note:
 
-##### Ellara ūṭada nantara tinnalu hañcikoḍuvudāgi yōcisidaḷu.
+##### Ellara ūṭada nantara tinnalu hañcikoḍuvudaagi yōcisidaḷu.
 
 * **ಎಲ್ಲರ** (Ellara) – everyone's
 * **ಊಟದ** (Ūṭada) – of the meal
 * **ನಂತರ** (Nantara) – after
 * **ತಿನ್ನಲು** (Tinnalu) – to eat
-* **ಹಂಚಿಕೊಡುವುದಾಗಿ** (Hañcikoḍuvudāgi) – that she would distribute / share
+* **ಹಂಚಿಕೊಡುವುದಾಗಿ** (Hañcikoḍuvudaagi) – that she would distribute / share
 * **ಯೋಚಿಸಿದಳು** (Yōcisidaḷu) – thought (she)
 
 --
@@ -808,10 +808,10 @@ note:
 
 note:
 
-##### Tāyammanige nālvaru makkaḷiddaru.
+##### Taayammanige naalvaru makkaḷiddaru.
 
-* **ತಾಯಮ್ಮನಿಗೆ** (Tāyammanige) – to Tayamma
-* **ನಾಲ್ವರು** (Nālvaru) – four (people)
+* **ತಾಯಮ್ಮನಿಗೆ** (Taayammanige) – to Tayamma
+* **ನಾಲ್ವರು** (Naalvaru) – four (people)
 * **ಮಕ್ಕಳಿದ್ದರು** (Makkaḷiddaru) – children were there / had children
 
 --
@@ -838,12 +838,12 @@ note:
 
 note:
 
-##### Avanu modala bārige sītāphalagaḷannu nōḍidanu.
+##### Avanu modala baarige sītaaphalagaḷannu nōḍidanu.
 
 * **ಅವನು** (Avanu) – he
 * **ಮೊದಲ** (Modala) – first
-* **ಬಾರಿಗೆ** (Bārige) – time (for the)
-* **ಸೀತಾಫಲಗಳನ್ನು** (Sītāphalagaḷannu) – custard apples (object)
+* **ಬಾರಿಗೆ** (Baarige) – time (for the)
+* **ಸೀತಾಫಲಗಳನ್ನು** (Sītaaphalagaḷannu) – custard apples (object)
 * **ನೋಡಿದನು** (Nōḍidanu) – saw (he)
 
 --
@@ -872,12 +872,12 @@ note:
 
 note:
 
-##### Hattira hōgi mellane ā haṇṇugaḷannu muṭṭi nōḍidanu.
+##### Hattira hōgi mellane aa haṇṇugaḷannu muṭṭi nōḍidanu.
 
 * **ಹತ್ತಿರ** (Hattira) – near / close
 * **ಹೋಗಿ** (Hōgi) – having gone
 * **ಮೆಲ್ಲನೆ** (Mellane) – gently / slowly
-* **ಆ** (Ā) – those
+* **ಆ** (aa) – those
 * **ಹಣ್ಣುಗಳನ್ನು** (Haṇṇugaḷannu) – fruits (object)
 * **ಮುಟ್ಟಿ** (Muṭṭi) – having touched
 * **ನೋಡಿದನು** (Nōḍidanu) – saw / checked (he)
@@ -906,11 +906,11 @@ note:
 
 note:
 
-##### Adara parimaḷa bāyalli nīru tarisitu.
+##### Adara parimaḷa baayalli nīru tarisitu.
 
 * **ಅದರ** (Adara) – its
 * **ಪರಿಮಳ** (Parimaḷa) – fragrance / aroma
-* **ಬಾಯಲ್ಲಿ** (Bāyalli) – in the mouth
+* **ಬಾಯಲ್ಲಿ** (Baayalli) – in the mouth
 * **ನೀರು** (Nīru) – water
 * **ತರಿಸಿತು** (Tarisitu) – brought / caused to come
 
@@ -923,9 +923,9 @@ note:
 
 note:
 
-##### Ā kaḍe ī kaḍe nōḍidanu.
+##### aa kaḍe ī kaḍe nōḍidanu.
 
-* **ಆ** (Ā) – that
+* **ಆ** (aa) – that
 * **ಕಡೆ** (Kaḍe) – side
 * **ಈ** (Ī) – this
 * **ಕಡೆ** (Kaḍe) – side
@@ -940,11 +940,11 @@ note:
 
 note:
 
-##### Ā kōṇeyalli yārū iralilla.
+##### aa kōṇeyalli yaarū iralilla.
 
-* **ಆ** (Ā) – that
+* **ಆ** (aa) – that
 * **ಕೋಣೆಯಲ್ಲಿ** (Kōṇeyalli) – in the room
-* **ಯಾರೂ** (Yārū) – anyone / nobody
+* **ಯಾರೂ** (Yaarū) – anyone / nobody
 * **ಇರಲಿಲ್ಲ** (Iralilla) – was not there
 
 --
@@ -975,11 +975,11 @@ note:
 
 note:
 
-##### Haṇṇu tumbā sihiyāgittu, santōṣagoṇḍanu.
+##### Haṇṇu tumbaa sihiyaagittu, santōṣagoṇḍanu.
 
 * **ಹಣ್ಣು** (Haṇṇu) – fruit
-* **ತುಂಬಾ** (Tumbā) – very / much
-* **ಸಿಹಿಯಾಗಿತ್ತು** (Sihiyāgittu) – was sweet
+* **ತುಂಬಾ** (Tumbaa) – very / much
+* **ಸಿಹಿಯಾಗಿತ್ತು** (Sihiyaagittu) – was sweet
 * **ಸಂತೋಷಗೊಂಡನು** (Santōṣagoṇḍanu) – became happy / felt delighted
 
 --
@@ -1008,18 +1008,18 @@ note:
 
 note:
 
-##### Tāyamma ūṭada nantara ellarigū haṇṇannu hañcalu hōdāga ondu haṇṇu kāṇeyāgiddannu gamanisidaḷu.
+##### Taayamma ūṭada nantara ellarigū haṇṇannu hañcalu hōdaaga ondu haṇṇu kaaṇeyaagiddannu gamanisidaḷu.
 
-* **ತಾಯಮ್ಮ** (Tāyamma) – Tayamma
+* **ತಾಯಮ್ಮ** (Taayamma) – Tayamma
 * **ಊಟದ** (Ūṭada) – of the meal
 * **ನಂತರ** (Nantara) – after
 * **ಎಲ್ಲರಿಗೂ** (Ellarigū) – to everyone
 * **ಹಣ್ಣನ್ನು** (Haṇṇannu) – the fruit (object)
 * **ಹಂಚಲು** (Hañcalu) – to distribute / share
-* **ಹೋದಾಗ** (Hōdāga) – when she went
+* **ಹೋದಾಗ** (Hōdaaga) – when she went
 * **ಒಂದು** (Ondu) – one
 * **ಹಣ್ಣು** (Haṇṇu) – fruit
-* **ಕಾಣೆಯಾಗಿದ್ದನ್ನು** (Kāṇeyāgiddannu) – that it had gone missing
+* **ಕಾಣೆಯಾಗಿದ್ದನ್ನು** (Kaaṇeyaagiddannu) – that it had gone missing
 * **ಗಮನಿಸಿದಳು** (Gamanisidaḷu) – noticed (she)
 
 --
@@ -1047,11 +1047,11 @@ note:
 
 note:
 
-##### Avanu makkaḷannellā vicārisidanu.
+##### Avanu makkaḷannellaa vicaarisidanu.
 
 * **ಅವನು** (Avanu) – he
-* **ಮಕ್ಕಳನ್ನೆಲ್ಲಾ** (Makkaḷannellā) – all the children (object)
-* **ವಿಚಾರಿಸಿದನು** (Vicārisidanu) – enquired / questioned (he)
+* **ಮಕ್ಕಳನ್ನೆಲ್ಲಾ** (Makkaḷannellaa) – all the children (object)
+* **ವಿಚಾರಿಸಿದನು** (Vicaarisidanu) – enquired / questioned (he)
 
 --
 
@@ -1062,11 +1062,11 @@ note:
 
 note:
 
-##### “Makkaḷē, nimmalli yāru haṇṇannu tindiddīri” endu kēḷidanu.
+##### “Makkaḷē, nimmalli yaaru haṇṇannu tindiddīri” endu kēḷidanu.
 
 * **ಮಕ್ಕಳೇ** (Makkaḷē) – O children
 * **ನಿಮ್ಮಲ್ಲಿ** (Nimmalli) – among you
-* **ಯಾರು** (Yāru) – who
+* **ಯಾರು** (Yaaru) – who
 * **ಹಣ್ಣನ್ನು** (Haṇṇannu) – the fruit (object)
 * **ತಿಂದಿದ್ದೀರಿ** (Tindiddīri) – have eaten
 * **ಎಂದು** (Endu) – thus / saying
@@ -1081,12 +1081,12 @@ note:
 
 note:
 
-##### Ellarū taleyallāḍisi 'nānalla, nānu tindilla' endu hēḷidaru.
+##### Ellarū taleyallaaḍisi 'naanalla, naanu tindilla' endu hēḷidaru.
 
 * **ಎಲ್ಲರೂ** (Ellarū) – everyone
-* **ತಲೆಯಲ್ಲಾಡಿಸಿ** (Taleyallāḍisi) – having shaken their heads
-* **ನಾನಲ್ಲ** (Nānalla) – not me
-* **ನಾನು** (Nānu) – I
+* **ತಲೆಯಲ್ಲಾಡಿಸಿ** (Taleyallaaḍisi) – having shaken their heads
+* **ನಾನಲ್ಲ** (Naanalla) – not me
+* **ನಾನು** (Naanu) – I
 * **ತಿಂದಿಲ್ಲ** (Tindilla) – did not eat
 * **ಎಂದು** (Endu) – thus
 * **ಹೇಳಿದರು** (Hēḷidaru) – said (they)
@@ -1100,10 +1100,10 @@ note:
 
 note:
 
-##### Kiṭṭuvū tānu tindilla endanu.
+##### Kiṭṭuvū taanu tindilla endanu.
 
 * **ಕಿಟ್ಟುವೂ** (Kiṭṭuvū) – Kittu too
-* **ತಾನು** (Tānu) – he (himself)
+* **ತಾನು** (Taanu) – he (himself)
 * **ತಿಂದಿಲ್ಲ** (Tindilla) – did not eat
 * **ಎಂದನು** (Endanu) – said (he)
 
@@ -1116,12 +1116,12 @@ note:
 
 note:
 
-##### Ādare ātana mukha sappagāgittu.
+##### aadare aatana mukha sappagaagittu.
 
-* **ಆದರೆ** (Ādare) – but
-* **ಆತನ** (Ātana) – his
+* **ಆದರೆ** (aadare) – but
+* **ಆತನ** (aatana) – his
 * **ಮುಖ** (Mukha) – face
-* **ಸಪ್ಪಗಾಗಿತ್ತು** (Sappagāgittu) – had become dull / gloomy
+* **ಸಪ್ಪಗಾಗಿತ್ತು** (Sappagaagittu) – had become dull / gloomy
 
 --
 
@@ -1132,17 +1132,17 @@ note:
 
 note:
 
-##### Āga tandeyu “makkaḷē, nīvu yārū tindilla ennuttiddīri, hāgādare ā haṇṇu elli hōyitu?
+##### aaga tandeyu “makkaḷē, nīvu yaarū tindilla ennuttiddīri, haagaadare aa haṇṇu elli hōyitu?
 
-* **ಆಗ** (Āga) – then
+* **ಆಗ** (aaga) – then
 * **ತಂದೆಯು** (Tandeyu) – the father
 * **ಮಕ್ಕಳೇ** (Makkaḷē) – O children
 * **ನೀವು** (Nīvu) – you (plural)
-* **ಯಾರೂ** (Yārū) – anyone / nobody
+* **ಯಾರೂ** (Yaarū) – anyone / nobody
 * **ತಿಂದಿಲ್ಲ** (Tindilla) – did not eat
 * **ಎನ್ನುತ್ತಿದ್ದೀರಿ** (Ennuttiddīri) – are saying
-* **ಹಾಗಾದರೆ** (Hāgādare) – then / if so
-* **ಆ** (Ā) – that
+* **ಹಾಗಾದರೆ** (Haagaadare) – then / if so
+* **ಆ** (aa) – that
 * **ಹಣ್ಣು** (Haṇṇu) – fruit
 * **ಎಲ್ಲಿ** (Elli) – where
 * **ಹೋಯಿತು** (Hōyitu) – went
@@ -1156,10 +1156,10 @@ note:
 
 note:
 
-##### Nijakkū āścaryakara.
+##### Nijakkū aaścaryakara.
 
 * **ನಿಜಕ್ಕೂ** (Nijakkū) – truly / really
-* **ಆಶ್ಚರ್ಯಕರ** (Āścaryakara) – surprising / astonishing
+* **ಆಶ್ಚರ್ಯಕರ** (aaścaryakara) – surprising / astonishing
 
 --
 
@@ -1170,15 +1170,15 @@ note:
 
 note:
 
-##### Hāgeyē innondu bēsarada saṅgatiyendare ā haṇṇinoḷage gaṭṭiyāda kappu bījagaḷiruttave.
+##### Haageyē innondu bēsarada saṅgatiyendare aa haṇṇinoḷage gaṭṭiyaada kappu bījagaḷiruttave.
 
-* **ಹಾಗೆಯೇ** (Hāgeyē) – similarly / also
+* **ಹಾಗೆಯೇ** (Haageyē) – similarly / also
 * **ಇನ್ನೊಂದು** (Innondu) – another
 * **ಬೇಸರದ** (Bēsarada) – sad / worrying
 * **ಸಂಗತಿಯೆಂದರೆ** (Saṅgatiyendare) – matter is that
-* **ಆ** (Ā) – that
+* **ಆ** (aa) – that
 * **ಹಣ್ಣಿನೊಳಗೆ** (Haṇṇinoḷage) – inside the fruit
-* **ಗಟ್ಟಿಯಾದ** (Gaṭṭiyāda) – hard
+* **ಗಟ್ಟಿಯಾದ** (Gaṭṭiyaada) – hard
 * **ಕಪ್ಪು** (Kappu) – black
 * **ಬೀಜಗಳಿರುತ್ತವೆ** (Bījagaḷiruttave) – seeds will be there
 
@@ -1191,14 +1191,14 @@ note:
 
 note:
 
-##### Kelavaru haṇṇannu tinnalu tiḷiyade bījavannū nuṅgibiḍuttāre.
+##### Kelavaru haṇṇannu tinnalu tiḷiyade bījavannū nuṅgibiḍuttaare.
 
 * **ಕೆಲವರು** (Kelavaru) – some people
 * **ಹಣ್ಣನ್ನು** (Haṇṇannu) – the fruit (object)
 * **ತಿನ್ನಲು** (Tinnalu) – to eat
 * **ತಿಳಿಯದೆ** (Tiḷiyade) – without knowing
 * **ಬೀಜವನ್ನೂ** (Bījavannū) – the seed also (object)
-* **ನುಂಗಿಬಿಡುತ್ತಾರೆ** (Nuṅgibiḍuttāre) – swallow completely
+* **ನುಂಗಿಬಿಡುತ್ತಾರೆ** (Nuṅgibiḍuttaare) – swallow completely
 
 --
 
@@ -1209,18 +1209,18 @@ note:
 
 note:
 
-##### Ā bījagaḷu hoṭṭe sēri atiyāda hoṭṭe nōvu bandu ḍākṭar baḷi hōgabēkāguttade.
+##### aa bījagaḷu hoṭṭe sēri atiyaada hoṭṭe nōvu bandu ḍaakṭar baḷi hōgabēkaaguttade.
 
-* **ಆ** (Ā) – those
+* **ಆ** (aa) – those
 * **ಬೀಜಗಳು** (Bījagaḷu) – seeds
 * **ಹೊಟ್ಟೆ** (Hoṭṭe) – stomach
 * **ಸೇರಿ** (Sēri) – having reached / entered
-* **ಅತಿಯಾದ** (Atiyāda) – severe / excessive
+* **ಅತಿಯಾದ** (Atiyaada) – severe / excessive
 * **ಹೊಟ್ಟೆ ನೋವು** (Hoṭṭe nōvu) – stomach ache
 * **ಬಂದು** (Bandu) – having come
-* **ಡಾಕ್ಟರ್** (Ḍākṭar) – doctor
+* **ಡಾಕ್ಟರ್** (Ḍaakṭar) – doctor
 * **ಬಳಿ** (Baḷi) – near / to
-* **ಹೋಗಬೇಕಾಗುತ್ತದೆ** (Hōgabēkāguttade) – will have to go
+* **ಹೋಗಬೇಕಾಗುತ್ತದೆ** (Hōgabēkaaguttade) – will have to go
 
 --
 
@@ -1231,11 +1231,11 @@ note:
 
 note:
 
-##### Adakkāgi nanage cinteyāgideyaṣṭe” endanu.
+##### Adakkaagi nanage cinteyaagideyaṣṭe” endanu.
 
-* **ಅದಕ್ಕಾಗಿ** (Adakkāgi) – for that / because of that
+* **ಅದಕ್ಕಾಗಿ** (Adakkaagi) – for that / because of that
 * **ನನಗೆ** (Nanage) – to me
-* **ಚಿಂತೆಯಾಗಿದೆಯಷ್ಟೆ** (Cinteyāgideyaṣṭe) – I am just worried
+* **ಚಿಂತೆಯಾಗಿದೆಯಷ್ಟೆ** (Cinteyaagideyaṣṭe) – I am just worried
 * **ಎಂದನು** (Endanu) – said (he)
 
 --
@@ -1263,10 +1263,10 @@ note:
 
 note:
 
-##### Appana mātannu kēḷisikoṇḍa kiṭṭuvige mukha kappiṭṭitu.
+##### Appana maatannu kēḷisikoṇḍa kiṭṭuvige mukha kappiṭṭitu.
 
 * **ಅಪ್ಪನ** (Appana) – father's
-* **ಮಾತನ್ನು** (Mātannu) – words / speech (object)
+* **ಮಾತನ್ನು** (Maatannu) – words / speech (object)
 * **ಕೇಳಿಸಿಕೊಂಡ** (Kēḷisikoṇḍa) – having listened / heard
 * **ಕಿಟ್ಟುವಿಗೆ** (Kiṭṭuvige) – to Kittu
 * **ಮುಖ** (Mukha) – face
@@ -1281,12 +1281,12 @@ note:
 
 note:
 
-##### Hedaruttā hedaruttā “appā.......... nānu, ā haṇṇannu tindu bījagaḷannu tinnade horage esediddēne....” endu nuḍidanu.
+##### Hedaruttaa hedaruttaa “appaa.......... naanu, aa haṇṇannu tindu bījagaḷannu tinnade horage esediddēne....” endu nuḍidanu.
 
-* **ಹೆದರುತ್ತಾ ಹೆದರುತ್ತಾ** (Hedaruttā hedaruttā) – fearfully / trembling with fear
-* **ಅಪ್ಪಾ** (Appā) – father
-* **ನಾನು** (Nānu) – I
-* **ಆ** (Ā) – that
+* **ಹೆದರುತ್ತಾ ಹೆದರುತ್ತಾ** (Hedaruttaa hedaruttaa) – fearfully / trembling with fear
+* **ಅಪ್ಪಾ** (Appaa) – father
+* **ನಾನು** (Naanu) – I
+* **ಆ** (aa) – that
 * **ಹಣ್ಣನ್ನು** (Haṇṇannu) – fruit (object)
 * **ತಿಂದು** (Tindu) – having eaten
 * **ಬೀಜಗಳನ್ನು** (Bījagaḷannu) – seeds (object)
@@ -1305,11 +1305,11 @@ note:
 
 note:
 
-##### Āga allē kuḷitiddavarellā biddu biddu nakkaru.
+##### aaga allē kuḷitiddavarellaa biddu biddu nakkaru.
 
-* **ಆಗ** (Āga) – then
+* **ಆಗ** (aaga) – then
 * **ಅಲ್ಲೇ** (Allē) – right there
-* **ಕುಳಿತಿದ್ದವರೆಲ್ಲಾ** (Kuḷitiddavarellā) – all those who were sitting
+* **ಕುಳಿತಿದ್ದವರೆಲ್ಲಾ** (Kuḷitiddavarellaa) – all those who were sitting
 * **ಬಿದ್ದು ಬಿದ್ದು** (Biddu biddu) – falling over (idiom for uncontrollably)
 * **ನಕ್ಕರು** (Nakkaru) – laughed (they)
 
@@ -1322,9 +1322,9 @@ note:
 
 note:
 
-##### Nācikeyāgi kiṭṭu talebaggisida.
+##### Naacikeyaagi kiṭṭu talebaggisida.
 
-* **ನಾಚಿಕೆಯಾಗಿ** (Nācikeyāgi) – feeling ashamed / embarrassed
+* **ನಾಚಿಕೆಯಾಗಿ** (Naacikeyaagi) – feeling ashamed / embarrassed
 * **ಕಿಟ್ಟು** (Kiṭṭu) – Kittu
 * **ತಲೆಬಗ್ಗಿಸಿದ** (Talebaggisida) – lowered his head / hung his head
 
@@ -1352,13 +1352,13 @@ note:
 
 note:
 
-##### Uḷidavaru guṭṭu raṭṭāytu endu samādhānapaṭṭukoṇḍaru.
+##### Uḷidavaru guṭṭu raṭṭaaytu endu samaadhaanapaṭṭukoṇḍaru.
 
 * **ಉಳಿದವರು** (Uḷidavaru) – the remaining ones / others
 * **ಗುಟ್ಟು** (Guṭṭu) – secret
-* **ರಟ್ಟಾಯ್ತು** (Raṭṭāytu) – got revealed / leaked
+* **ರಟ್ಟಾಯ್ತು** (Raṭṭaaytu) – got revealed / leaked
 * **ಎಂದು** (Endu) – thus / thinking that
-* **ಸಮಾಧಾನಪಟ್ಟುಕೊಂಡರು** (Samādhānapaṭṭukoṇḍaru) – felt relieved / consoled themselves
+* **ಸಮಾಧಾನಪಟ್ಟುಕೊಂಡರು** (Samaadhaanapaṭṭukoṇḍaru) – felt relieved / consoled themselves
 
 --
 
@@ -1369,12 +1369,12 @@ note:
 
 note:
 
-##### Satya hēḷida kiṭṭuvannu muddāḍidaru.
+##### Satya hēḷida kiṭṭuvannu muddaaḍidaru.
 
 * **ಸತ್ಯ** (Satya) – truth
 * **ಹೇಳಿದ** (Hēḷida) – who told / spoke
 * **ಕಿಟ್ಟುವನ್ನು** (Kiṭṭuvannu) – Kittu (object)
-* **ಮುದ್ದಾಡಿದರು** (Muddāḍidaru) – caressed / showered affection (they)
+* **ಮುದ್ದಾಡಿದರು** (Muddaaḍidaru) – caressed / showered affection (they)
 
 --
 
@@ -1385,10 +1385,10 @@ note:
 
 note:
 
-##### "Satyakke yāvāgalū jayaviruttade."
+##### "Satyakke yaavaagalū jayaviruttade."
 
 * **ಸತ್ಯಕ್ಕೆ** (Satyakke) – to the truth / for truth
-* **ಯಾವಾಗಲೂ** (Yāvāgalū) – always
+* **ಯಾವಾಗಲೂ** (Yaavaagalū) – always
 * **ಜಯವಿರುತ್ತದೆ** (Jayaviruttade) – victory will be there / triumphs
 
 
@@ -1402,9 +1402,9 @@ note:
 
 note:
 
-#### Sajātīya ottakṣaragaḷu
+#### Sajaatīya ottakṣaragaḷu
 
-* **ಸಜಾತೀಯ** (Sajātīya) – Homogeneous / Same kind
+* **ಸಜಾತೀಯ** (Sajaatīya) – Homogeneous / Same kind
 * **ಒತ್ತಕ್ಷರಗಳು** (ottakṣaragaḷu) – Conjunct consonants / Subscript letters
 
 --
@@ -1422,7 +1422,7 @@ note:
 
 note:
 
-#### Sajātīya ottakṣaragaḷu
+#### Sajaatīya ottakṣaragaḷu
 
 Homogeneous Conjuncts
 
@@ -1445,9 +1445,9 @@ Homogeneous Conjuncts
 
 note:
 
-#### Vijātīya ottakṣaragaḷu
+#### Vijaatīya ottakṣaragaḷu
 
-* **ವಿಜಾತೀಯ** (Vijātīya) – Heterogeneous / Different kind
+* **ವಿಜಾತೀಯ** (Vijaatīya) – Heterogeneous / Different kind
 * **ಒತ್ತಕ್ಷರಗಳು** (ottakṣaragaḷu) – Conjunct consonants / Subscript letters
 
 --
@@ -1464,7 +1464,7 @@ note:
 
 note:
 
-#### Vijātīya ottakṣaragaḷu
+#### Vijaatīya ottakṣaragaḷu
 
 Heterogeneous Conjuncts
 
@@ -1472,9 +1472,9 @@ Heterogeneous Conjuncts
 | --- | --- | --- | --- |
 | ೧. | ಸತ್ಯ | Satya | Truth |
 | ೨. | ರಸ್ತೆ | Raste | Road / Street |
-| ೩. | ನಾಲ್ವರು | Nālvaru | Four people |
-| ೪. | ಆಶ್ಚರ್ಯ | Āścarya | Surprise / Wonder |
-| ೫. | ಡಾಕ್ಟರ್ | Ḍākṭar | Doctor |
+| ೩. | ನಾಲ್ವರು | Naalvaru | Four people |
+| ೪. | ಆಶ್ಚರ್ಯ | aaścarya | Surprise / Wonder |
+| ೫. | ಡಾಕ್ಟರ್ | Ḍaakṭar | Doctor |
 
 
 ---
@@ -1507,7 +1507,7 @@ note:
 
 note:
 
-#### Tāyamma ______ kasa guḍisuva kelasa mugisidaḷu.
+#### Taayamma ______ kasa guḍisuva kelasa mugisidaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1520,11 +1520,11 @@ note:
 
 note:
 
-#### Tāyamma raste kasa guḍisuva kelasa mugisidaḷu.
+#### Taayamma raste kasa guḍisuva kelasa mugisidaḷu.
 
 Thayamma finished the work of sweeping the street.
 
-* ತಾಯಮ್ಮ (tāyamma) – Thayamma
+* ತಾಯಮ್ಮ (taayamma) – Thayamma
 * *ರಸ್ತೆ* (raste) – **road / street**
 * ಕಸ ಗುಡಿಸುವ ಕೆಲಸ (kasa guḍisuva kelasa) – sweeping work
 * ಮುಗಿಸಿದಳು (mugisidaḷu) – she finished
@@ -1537,7 +1537,7 @@ Thayamma finished the work of sweeping the street.
 
 note:
 
-#### Manege baruva dāriyalli ______ haṇṇugaḷannu nōḍidaḷu.
+#### Manege baruva daariyalli ______ haṇṇugaḷannu nōḍidaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1546,16 +1546,16 @@ note:
 
 ### ೨. ಮನೆಗೆ ಬರುವ ದಾರಿಯಲ್ಲಿ <u>ಸೀತಾಫಲದ</u><!-- .element class="fragment highlight-blue" --> ಹಣ್ಣುಗಳನ್ನು ನೋಡಿದಳು.
 
-*sītāphalada* / **of custard apple**
+*sītaaphalada* / **of custard apple**
 
 note:
 
-#### Manege baruva dāriyalli sītāphalada haṇṇugaḷannu nōḍidaḷu.
+#### Manege baruva daariyalli sītaaphalada haṇṇugaḷannu nōḍidaḷu.
 
 On the way home, she saw custard apple fruits.
 
-* ಮನೆಗೆ ಬರುವ ದಾರಿಯಲ್ಲಿ (manege baruva dāriyalli) – on the way home
-* *ಸೀತಾಫಲದ* (sītāphalada) – **of custard apple**
+* ಮನೆಗೆ ಬರುವ ದಾರಿಯಲ್ಲಿ (manege baruva daariyalli) – on the way home
+* *ಸೀತಾಫಲದ* (sītaaphalada) – **of custard apple**
 * ಹಣ್ಣುಗಳನ್ನು (haṇṇugaḷannu) – fruits
 * ನೋಡಿದಳು (nōḍidaḷu) – she saw
 
@@ -1567,7 +1567,7 @@ On the way home, she saw custard apple fruits.
 
 note:
 
-#### Tāyamma makkaḷige haṇṇugaḷannu ______ māḍidaḷu.
+#### Taayamma makkaḷige haṇṇugaḷannu ______ maaḍidaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1580,15 +1580,15 @@ note:
 
 note:
 
-#### Tāyamma makkaḷige haṇṇugaḷannu hañcalu māḍidaḷu.
+#### Taayamma makkaḷige haṇṇugaḷannu hañcalu maaḍidaḷu.
 
 Thayamma proceeded to distribute the fruits to the children.
 
-* ತಾಯಮ್ಮ (tāyamma) – Thayamma
+* ತಾಯಮ್ಮ (taayamma) – Thayamma
 * ಮಕ್ಕಳಿಗೆ (makkaḷige) – to the children
 * ಹಣ್ಣುಗಳನ್ನು (haṇṇugaḷannu) – fruits
 * *ಹಂಚಲು* (hañcalu) – **to distribute / to share**
-* ಮಾಡಿದಳು (māḍidaḷu) – she did / proceeded
+* ಮಾಡಿದಳು (maaḍidaḷu) – she did / proceeded
 
 --
 
@@ -1598,7 +1598,7 @@ Thayamma proceeded to distribute the fruits to the children.
 
 note:
 
-#### Makkaḷu tāyammana praśnege ______ nīḍidaru.
+#### Makkaḷu taayammana praśnege ______ nīḍidaru.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1611,12 +1611,12 @@ note:
 
 note:
 
-#### Makkaḷu tāyammana praśnege uttara nīḍidaru.
+#### Makkaḷu taayammana praśnege uttara nīḍidaru.
 
 The children gave an answer to Thayamma's question.
 
 * ಮಕ್ಕಳು (makkaḷu) – children
-* ತಾಯಮ್ಮನ ಪ್ರಶ್ನೆಗೆ (tāyammana praśnege) – to Thayamma's question
+* ತಾಯಮ್ಮನ ಪ್ರಶ್ನೆಗೆ (taayammana praśnege) – to Thayamma's question
 * *ಉತ್ತರ* (uttara) – **answer / reply**
 * ನೀಡಿದರು (nīḍidaru) – they gave
 
@@ -1658,7 +1658,7 @@ The children said that they had not eaten the fruit.
 
 note:
 
-#### Tāyamma makkaḷige haṇṇugaḷannu ______ māḍalu bayasidaḷu.
+#### Taayamma makkaḷige haṇṇugaḷannu ______ maaḍalu bayasidaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1671,15 +1671,15 @@ note:
 
 note:
 
-#### Tāyamma makkaḷige haṇṇugaḷannu hañcalu māḍalu bayasidaḷu.
+#### Taayamma makkaḷige haṇṇugaḷannu hañcalu maaḍalu bayasidaḷu.
 
 Thayamma wished to distribute the fruits to the children.
 
-* ತಾಯಮ್ಮ (tāyamma) – Thayamma
+* ತಾಯಮ್ಮ (taayamma) – Thayamma
 * ಮಕ್ಕಳಿಗೆ (makkaḷige) – to the children
 * ಹಣ್ಣುಗಳನ್ನು (haṇṇugaḷannu) – fruits
 * *ಹಂಚಲು* (hañcalu) – **to distribute / to share**
-* ಮಾಡಲು ಬಯಸಿದಳು (māḍalu bayasidaḷu) – she wished to do
+* ಮಾಡಲು ಬಯಸಿದಳು (maaḍalu bayasidaḷu) – she wished to do
 
 --
 
@@ -1689,7 +1689,7 @@ Thayamma wished to distribute the fruits to the children.
 
 note:
 
-#### Makkaḷu tāyammana mātannu ______.
+#### Makkaḷu taayammana maatannu ______.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1702,12 +1702,12 @@ note:
 
 note:
 
-#### Makkaḷu tāyammana mātannu kēḷidaru.
+#### Makkaḷu taayammana maatannu kēḷidaru.
 
 The children listened to Thayamma's words.
 
 * ಮಕ್ಕಳು (makkaḷu) – children
-* ತಾಯಮ್ಮನ ಮಾತನ್ನು (tāyammana mātannu) – Thayamma's words
+* ತಾಯಮ್ಮನ ಮಾತನ್ನು (taayammana maatannu) – Thayamma's words
 * *ಕೇಳಿದರು* (kēḷidaru) – **listened to / obeyed**
 
 --
@@ -1718,7 +1718,7 @@ The children listened to Thayamma's words.
 
 note:
 
-#### Tāyamma makkaḷige ______ kēḷidaḷu.
+#### Taayamma makkaḷige ______ kēḷidaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1731,11 +1731,11 @@ note:
 
 note:
 
-#### Tāyamma makkaḷige praśne kēḷidaḷu.
+#### Taayamma makkaḷige praśne kēḷidaḷu.
 
 Thayamma asked the children a question.
 
-* ತಾಯಮ್ಮ (tāyamma) – Thayamma
+* ತಾಯಮ್ಮ (taayamma) – Thayamma
 * ಮಕ್ಕಳಿಗೆ (makkaḷige) – to the children
 * *ಪ್ರಶ್ನೆ* (praśne) – **question**
 * ಕೇಳಿದಳು (kēḷidaḷu) – she asked
@@ -1748,7 +1748,7 @@ Thayamma asked the children a question.
 
 note:
 
-#### Katheyalli ______ mattu makkaḷa bagge hēḷalāgide.
+#### Katheyalli ______ mattu makkaḷa bagge hēḷalaagide.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1757,18 +1757,18 @@ note:
 
 ### ೯. ಕಥೆಯಲ್ಲಿ <u>ತಾಯಮ್ಮ</u><!-- .element class="fragment highlight-blue" --> ಮತ್ತು ಮಕ್ಕಳ ಬಗ್ಗೆ ಹೇಳಲಾಗಿದೆ.
 
-*tāyamma* / **Thayamma**
+*taayamma* / **Thayamma**
 
 note:
 
-#### Katheyalli tāyamma mattu makkaḷa bagge hēḷalāgide.
+#### Katheyalli taayamma mattu makkaḷa bagge hēḷalaagide.
 
 The story tells about Thayamma and the children.
 
 * ಕಥೆಯಲ್ಲಿ (katheyalli) – in the story
-* *ತಾಯಮ್ಮ* (tāyamma) – **Thayamma**
+* *ತಾಯಮ್ಮ* (taayamma) – **Thayamma**
 * ಮತ್ತು ಮಕ್ಕಳ ಬಗ್ಗೆ (mattu makkaḷa bagge) – and about the children
-* ಹೇಳಲಾಗಿದೆ (hēḷalāgide) – it is told / narrated
+* ಹೇಳಲಾಗಿದೆ (hēḷalaagide) – it is told / narrated
 
 --
 
@@ -1778,7 +1778,7 @@ The story tells about Thayamma and the children.
 
 note:
 
-#### Tāyamma makkaḷige haṇṇu ______ mundādaḷu.
+#### Taayamma makkaḷige haṇṇu ______ mundaadaḷu.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1791,15 +1791,15 @@ note:
 
 note:
 
-#### Tāyamma makkaḷige haṇṇu hañcalu mundādaḷu.
+#### Taayamma makkaḷige haṇṇu hañcalu mundaadaḷu.
 
 Thayamma stepped forward to distribute the fruit to the children.
 
-* ತಾಯಮ್ಮ (tāyamma) – Thayamma
+* ತಾಯಮ್ಮ (taayamma) – Thayamma
 * ಮಕ್ಕಳಿಗೆ (makkaḷige) – to the children
 * ಹಣ್ಣು (haṇṇu) – fruit
 * *ಹಂಚಲು* (hañcalu) – **to distribute / to share**
-* ಮುಂದಾದಳು (mundādaḷu) – she stepped forward / proceeded
+* ಮುಂದಾದಳು (mundaadaḷu) – she stepped forward / proceeded
 
 --
 
@@ -1809,7 +1809,7 @@ Thayamma stepped forward to distribute the fruit to the children.
 
 note:
 
-#### Katheyalli ______ haṇṇina bagge hēḷalāgide.
+#### Katheyalli ______ haṇṇina bagge hēḷalaagide.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1818,18 +1818,18 @@ note:
 
 ### ೧೧. ಕಥೆಯಲ್ಲಿ <u>ಸೀತಾಫಲ</u><!-- .element class="fragment highlight-blue" --> ಹಣ್ಣಿನ ಬಗ್ಗೆ ಹೇಳಲಾಗಿದೆ.
 
-*sītāphala* / **custard apple**
+*sītaaphala* / **custard apple**
 
 note:
 
-#### Katheyalli sītāphala haṇṇina bagge hēḷalāgide.
+#### Katheyalli sītaaphala haṇṇina bagge hēḷalaagide.
 
 The story tells about the custard apple fruit.
 
 * ಕಥೆಯಲ್ಲಿ (katheyalli) – in the story
-* *ಸೀತಾಫಲ* (sītāphala) – **custard apple**
+* *ಸೀತಾಫಲ* (sītaaphala) – **custard apple**
 * ಹಣ್ಣಿನ ಬಗ್ಗೆ (haṇṇina bagge) – about the fruit
-* ಹೇಳಲಾಗಿದೆ (hēḷalāgide) – it is told / narrated
+* ಹೇಳಲಾಗಿದೆ (hēḷalaagide) – it is told / narrated
 
 --
 
@@ -1839,7 +1839,7 @@ The story tells about the custard apple fruit.
 
 note:
 
-#### Nāvu itararondige ______ mātanāḍabēku.
+#### Naavu itararondige ______ maatanaaḍabēku.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1848,18 +1848,18 @@ note:
 
 ### ೧೨. ನಾವು ಇತರರೊಂದಿಗೆ <u>ಸತ್ಯವಾಗಿ</u><!-- .element class="fragment highlight-blue" --> ಮಾತನಾಡಬೇಕು.
 
-*satyavāgi* / **truthfully / honestly**
+*satyavaagi* / **truthfully / honestly**
 
 note:
 
-#### Nāvu itararondige satyavāgi mātanāḍabēku.
+#### Naavu itararondige satyavaagi maatanaaḍabēku.
 
 We must speak truthfully with others.
 
-* ನಾವು (nāvu) – we
+* ನಾವು (naavu) – we
 * ಇತರರೊಂದಿಗೆ (itararondige) – with others
-* *ಸತ್ಯವಾಗಿ* (satyavāgi) – **truthfully / honestly**
-* ಮಾತನಾಡಬೇಕು (mātanāḍabēku) – must speak
+* *ಸತ್ಯವಾಗಿ* (satyavaagi) – **truthfully / honestly**
+* ಮಾತನಾಡಬೇಕು (maatanaaḍabēku) – must speak
 
 --
 
@@ -1869,7 +1869,7 @@ We must speak truthfully with others.
 
 note:
 
-#### Nāvu yāvāgalū ______ hēḷabēku.
+#### Naavu yaavaagalū ______ hēḷabēku.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1882,12 +1882,12 @@ note:
 
 note:
 
-#### Nāvu yāvāgalū satya hēḷabēku.
+#### Naavu yaavaagalū satya hēḷabēku.
 
 We must always speak the truth.
 
-* ನಾವು (nāvu) – we
-* ಯಾವಾಗಲೂ (yāvāgalū) – always
+* ನಾವು (naavu) – we
+* ಯಾವಾಗಲೂ (yaavaagalū) – always
 * *ಸತ್ಯ* (satya) – **truth**
 * ಹೇಳಬೇಕು (hēḷabēku) – must tell / speak
 
@@ -1899,7 +1899,7 @@ We must always speak the truth.
 
 note:
 
-#### Satyakke yāvāgalū ______viruttade.
+#### Satyakke yaavaagalū ______viruttade.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1912,12 +1912,12 @@ note:
 
 note:
 
-#### Satyakke yāvāgalū jayaviruttade.
+#### Satyakke yaavaagalū jayaviruttade.
 
 Victory always belongs to the truth.
 
 * ಸತ್ಯಕ್ಕೆ (satyakke) – to the truth
-* ಯಾವಾಗಲೂ (yāvāgalū) – always
+* ಯಾವಾಗಲೂ (yaavaagalū) – always
 * *ಜಯ*ವಿರುತ್ತದೆ (*jaya*viruttade) – there is **victory**
 
 ---
@@ -1972,7 +1972,7 @@ Laddu is sweet.
 
 note:
 
-#### Hāgalakāyi ______
+#### Haagalakaayi ______
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -1985,11 +1985,11 @@ note:
 
 note:
 
-#### Hāgalakāyi kahi.
+#### Haagalakaayi kahi.
 
 Bitter gourd is bitter.
 
-* ಹಾಗಲಕಾಯಿ (hāgalakāyi) – bitter gourd
+* ಹಾಗಲಕಾಯಿ (haagalakaayi) – bitter gourd
 * *ಕಹಿ* (kahi) – **bitter**
 
 --
@@ -2067,16 +2067,16 @@ note:
 
 ### ೫. ಹುಡುಗ <u>ನಗುತ್ತಿದ್ದಾನೆ</u><!-- .element class="fragment highlight-blue" -->.
 
-*naguttiddāne* / **is laughing**
+*naguttiddaane* / **is laughing**
 
 note:
 
-#### Huḍuga naguttiddāne.
+#### Huḍuga naguttiddaane.
 
 The boy is laughing.
 
 * ಹುಡುಗ (huḍuga) – boy
-* *ನಗುತ್ತಿದ್ದಾನೆ* (naguttiddāne) – **is laughing**
+* *ನಗುತ್ತಿದ್ದಾನೆ* (naguttiddaane) – **is laughing**
 
 --
 
@@ -2095,16 +2095,16 @@ note:
 
 ### ೬. ಹುಡುಗಿ <u>ಅಳುತ್ತಿದ್ದಾಳೆ</u><!-- .element class="fragment highlight-blue" -->.
 
-*aḷuttiddāḷe* / **is crying**
+*aḷuttiddaaḷe* / **is crying**
 
 note:
 
-#### Huḍugi aḷuttiddāḷe.
+#### Huḍugi aḷuttiddaaḷe.
 
 The girl is crying.
 
 * ಹುಡುಗಿ (huḍugi) – girl
-* *ಅಳುತ್ತಿದ್ದಾಳೆ* (aḷuttiddāḷe) – **is crying**
+* *ಅಳುತ್ತಿದ್ದಾಳೆ* (aḷuttiddaaḷe) – **is crying**
 
 --
 
@@ -2114,7 +2114,7 @@ The girl is crying.
 
 note:
 
-#### Huḍugi ______ hōguttiddāḷe.
+#### Huḍugi ______ hōguttiddaaḷe.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2127,13 +2127,13 @@ note:
 
 note:
 
-#### Huḍugi mēle hōguttiddāḷe.
+#### Huḍugi mēle hōguttiddaaḷe.
 
 The girl is going up.
 
 * ಹುಡುಗಿ (huḍugi) – girl
 * *ಮೇಲೆ* (mēle) – **up / upstairs / above**
-* ಹೋಗುತ್ತಿದ್ದಾಳೆ (hōguttiddāḷe) – is going
+* ಹೋಗುತ್ತಿದ್ದಾಳೆ (hōguttiddaaḷe) – is going
 
 --
 
@@ -2143,7 +2143,7 @@ The girl is going up.
 
 note:
 
-#### Huḍuga ______ baruttiddāne.
+#### Huḍuga ______ baruttiddaane.
 
 --
 <!-- .slide: data-auto-animate data-transition="slide" data-background-gradient="linear-gradient(to right, #F9A8D4, #D8B4FE, #818CF8)" -->
@@ -2156,13 +2156,13 @@ note:
 
 note:
 
-#### Huḍuga keḷage baruttiddāne.
+#### Huḍuga keḷage baruttiddaane.
 
 The boy is coming down.
 
 * ಹುಡುಗ (huḍuga) – boy
 * *ಕೆಳಗೆ* (keḷage) – **down / downstairs / below**
-* ಬರುತ್ತಿದ್ದಾನೆ (baruttiddāne) – is coming
+* ಬರುತ್ತಿದ್ದಾನೆ (baruttiddaane) – is coming
 
 --
 
