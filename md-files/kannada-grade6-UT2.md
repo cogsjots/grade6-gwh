@@ -142,13 +142,13 @@ note:
 
 note:
 
-|     |          |          |
-| --- | -------- | -------- |
-| ೬   | kiriya   | cikkava  |
-| ೭   | parimaḷa | suvaasane |
+|     |            |            |
+| --- | ---------- | ---------- |
+| ೬   | kiriya     | chikkava   |
+| ೭   | parimaḷa   | suvaasane  |
 | ೮   | kaaṇeyaagu | maayavaagu |
-| ೯   | bēsara   | duḥkha   |
-| ೧೦  | chinte    | yōchane   |
+| ೯   | bēsara     | duḥkha     |
+| ೧೦  | chinte     | yōchane    |
 
 ---
 
