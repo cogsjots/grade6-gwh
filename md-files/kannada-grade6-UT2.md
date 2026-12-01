@@ -246,13 +246,13 @@ The one who saw the custard apple for the first time is Kittu.
 
 ### ೩. ತಾಯಮ್ಮ ಎಷ್ಟು ಸೀತಾಫಲಗಳನ್ನು ಕೊಂಡುಕೊಂಡಳು?
 
-###### Taayamma eṣṭu sītaaphalagaḷannu koṇḍukoṇḍaḷu?
+###### Taayamma eshṭu sītaaphalagaḷannu koṇḍukoṇḍaḷu?
 
 note:
 
 #### How many custard apples did Tayamma buy?
 
-- ಎಷ್ಟು (eṣṭu) – how many
+- ಎಷ್ಟು (eshṭu) – how many
 - ಸೀತಾಫಲಗಳನ್ನು (sītaaphalagaḷannu) – custard apples
 - ಕೊಂಡುಕೊಂಡಳು (koṇḍukoṇḍaḷu) – bought (feminine)
 
@@ -265,7 +265,7 @@ note:
 
 note:
 
-##### Taayamma eṣṭu sītaaphalagaḷannu koṇḍukoṇḍaḷu?
+##### Taayamma eshṭu sītaaphalagaḷannu koṇḍukoṇḍaḷu?
 
 How many custard apples did Tayamma buy?
 
@@ -647,7 +647,7 @@ Antonyms
 |೧.|ಸತ್ಯ|Satya|
 |೨.|ಸಿಹಿ|Sihi|
 |೩.|ಕಿರಿಯ|Kiriya|
-|೪.|ಸಂತೋಷ|Santōṣa|
+|೪.|ಸಂತೋಷ|Santōsha|
 |೫.|ಮೇಲೆ|Mēle|
 |೬.|ಹೊರಗೆ|Horage|
 |೭.|ಸಮಾಧಾನ|Samaadhaana|
@@ -679,7 +679,7 @@ Antonyms
 | ೧.  | ಸತ್ಯ   | Satya     | Truth        | ಅಸತ್ಯ   | Asatya     | Falsehood       |
 | ೨.  | ಸಿಹಿ   | Sihi      | Sweet        | ಕಹಿ     | Kahi       | Bitter          |
 | ೩.  | ಕಿರಿಯ  | Kiriya    | Younger      | ಹಿರಿಯ   | Hiriya     | Elder           |
-| ೪.  | ಸಂತೋಷ  | Santōṣa   | Happiness    | ದುಃಖ    | Duḥkha     | Sadness         |
+| ೪.  | ಸಂತೋಷ  | Santōsha   | Happiness    | ದುಃಖ    | Duḥkha     | Sadness         |
 | ೫.  | ಮೇಲೆ   | Mēle      | Up           | ಕೆಳಗೆ   | Keḷage     | Down            |
 | ೬.  | ಹೊರಗೆ  | Horage    | Outside      | ಒಳಗೆ    | Oḷage      | Inside          |
 | ೭.  | ಸಮಾಧಾನ | Samaadhaana | Satisfaction | ಅಸಮಾಧಾನ | Asamaadhaana | Dissatisfaction |
@@ -975,12 +975,12 @@ note:
 
 note:
 
-##### Haṇṇu tumbaa sihiyaagittu, santōṣagoṇḍanu.
+##### Haṇṇu tumbaa sihiyaagittu, santōshagoṇḍanu.
 
 * **ಹಣ್ಣು** (Haṇṇu) – fruit
 * **ತುಂಬಾ** (Tumbaa) – very / much
 * **ಸಿಹಿಯಾಗಿತ್ತು** (Sihiyaagittu) – was sweet
-* **ಸಂತೋಷಗೊಂಡನು** (Santōṣagoṇḍanu) – became happy / felt delighted
+* **ಸಂತೋಷಗೊಂಡನು** (Santōshagoṇḍanu) – became happy / felt delighted
 
 --
 
@@ -1231,11 +1231,11 @@ note:
 
 note:
 
-##### Adakkaagi nanage cinteyaagideyaṣṭe” endanu.
+##### Adakkaagi nanage cinteyaagideyashṭe” endanu.
 
 * **ಅದಕ್ಕಾಗಿ** (Adakkaagi) – for that / because of that
 * **ನನಗೆ** (Nanage) – to me
-* **ಚಿಂತೆಯಾಗಿದೆಯಷ್ಟೆ** (Cinteyaagideyaṣṭe) – I am just worried
+* **ಚಿಂತೆಯಾಗಿದೆಯಷ್ಟೆ** (Chinteyaagideyashṭe) – I am just worried
 * **ಎಂದನು** (Endanu) – said (he)
 
 --
@@ -1402,10 +1402,10 @@ note:
 
 note:
 
-#### Sajaatīya ottakṣaragaḷu
+#### Sajaatīya ottaksharagaḷu
 
 * **ಸಜಾತೀಯ** (Sajaatīya) – Homogeneous / Same kind
-* **ಒತ್ತಕ್ಷರಗಳು** (ottakṣaragaḷu) – Conjunct consonants / Subscript letters
+* **ಒತ್ತಕ್ಷರಗಳು** (ottaksharagaḷu) – Conjunct consonants / Subscript letters
 
 --
 
@@ -1422,7 +1422,7 @@ note:
 
 note:
 
-#### Sajaatīya ottakṣaragaḷu
+#### Sajaatīya ottaksharagaḷu
 
 Homogeneous Conjuncts
 
@@ -1445,10 +1445,10 @@ Homogeneous Conjuncts
 
 note:
 
-#### Vijaatīya ottakṣaragaḷu
+#### Vijaatīya ottaksharagaḷu
 
 * **ವಿಜಾತೀಯ** (Vijaatīya) – Heterogeneous / Different kind
-* **ಒತ್ತಕ್ಷರಗಳು** (ottakṣaragaḷu) – Conjunct consonants / Subscript letters
+* **ಒತ್ತಕ್ಷರಗಳು** (ottaksharagaḷu) – Conjunct consonants / Subscript letters
 
 --
 
@@ -1464,7 +1464,7 @@ note:
 
 note:
 
-#### Vijaatīya ottakṣaragaḷu
+#### Vijaatīya ottaksharagaḷu
 
 Heterogeneous Conjuncts
 
